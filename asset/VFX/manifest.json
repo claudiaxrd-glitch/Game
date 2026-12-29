@@ -1,0 +1,266 @@
+{
+  "status": "staging only; not uploaded to GitHub",
+  "target_repository": "claudiaxrd-glitch/Game",
+  "target_path": "asset/VFX",
+  "repository_visibility_verified": "private",
+  "total_material_files": 1238,
+  "total_material_bytes": 876698415,
+  "by_source": {
+    "particlefx.studio": {
+      "files": 12,
+      "bytes": 129277166
+    },
+    "pipoya.net/sozai (free materials)": {
+      "files": 1226,
+      "bytes": 747421249
+    }
+  },
+  "by_genre": {
+    "barrier-aura": {
+      "files": 216,
+      "bytes": 33950365,
+      "source_count": 5,
+      "sources": [
+        "aura.zip",
+        "barrier17.zip",
+        "barrier18.zip",
+        "charge15.zip",
+        "charge16.zip"
+      ]
+    },
+    "basic": {
+      "files": 92,
+      "bytes": 6511342,
+      "source_count": 2,
+      "sources": [
+        "basic1.zip",
+        "basic2.zip"
+      ]
+    },
+    "dark": {
+      "files": 34,
+      "bytes": 39081816,
+      "source_count": 4,
+      "sources": [
+        "dark-thorn48.zip",
+        "demon-crystal.zip",
+        "eye52.zip",
+        "horror4.zip"
+      ]
+    },
+    "fire": {
+      "files": 105,
+      "bytes": 56944230,
+      "source_count": 2,
+      "sources": [
+        "flame14.zip",
+        "holy-evil-flame.zip"
+      ]
+    },
+    "holy": {
+      "files": 81,
+      "bytes": 25259694,
+      "source_count": 6,
+      "sources": [
+        "groundlight8.zip",
+        "holy-cross47.zip",
+        "light3.zip",
+        "light5.zip",
+        "lightburst.zip",
+        "redwhite.zip"
+      ]
+    },
+    "ice": {
+      "files": 12,
+      "bytes": 17744360,
+      "source_count": 2,
+      "sources": [
+        "snow.zip",
+        "thunder-ice43.zip"
+      ]
+    },
+    "lightning": {
+      "files": 14,
+      "bytes": 34270155,
+      "source_count": 2,
+      "sources": [
+        "electric53.zip",
+        "sky-laser39.zip"
+      ]
+    },
+    "magic-circle": {
+      "files": 63,
+      "bytes": 52430362,
+      "source_count": 4,
+      "sources": [
+        "bigmagic26.zip",
+        "gate.zip",
+        "hex54.zip",
+        "transfer.zip"
+      ]
+    },
+    "nature": {
+      "files": 95,
+      "bytes": 95762622,
+      "source_count": 4,
+      "sources": [
+        "crystal.zip",
+        "moon.zip",
+        "rose-effect.zip",
+        "star19.zip"
+      ]
+    },
+    "particle": {
+      "files": 248,
+      "bytes": 196892710,
+      "source_count": 9,
+      "sources": [
+        "barrage45.zip",
+        "disc46.zip",
+        "flash38.zip",
+        "hit49.zip",
+        "hitparts.zip",
+        "orb24.zip",
+        "particle33.zip",
+        "particles.zip",
+        "smoke7.zip"
+      ]
+    },
+    "particlefx/barrier-aura": {
+      "files": 1,
+      "bytes": 32686508,
+      "source_count": 1,
+      "sources": [
+        "Blood Moon Aura"
+      ]
+    },
+    "particlefx/dark": {
+      "files": 1,
+      "bytes": 4545546,
+      "source_count": 1,
+      "sources": [
+        "Hypno Gaze"
+      ]
+    },
+    "particlefx/fire": {
+      "files": 1,
+      "bytes": 13367506,
+      "source_count": 1,
+      "sources": [
+        "Soul Fire"
+      ]
+    },
+    "particlefx/holy": {
+      "files": 3,
+      "bytes": 25063585,
+      "source_count": 3,
+      "sources": [
+        "Aegis Shield",
+        "Angelic Wings",
+        "Holy Pillar"
+      ]
+    },
+    "particlefx/ice": {
+      "files": 1,
+      "bytes": 4672130,
+      "source_count": 1,
+      "sources": [
+        "Ice Crystal Growth"
+      ]
+    },
+    "particlefx/lightning": {
+      "files": 1,
+      "bytes": 19522927,
+      "source_count": 1,
+      "sources": [
+        "Thunder God Strike"
+      ]
+    },
+    "particlefx/nature": {
+      "files": 1,
+      "bytes": 4946685,
+      "source_count": 1,
+      "sources": [
+        "Rose Petal Burst"
+      ]
+    },
+    "particlefx/slash": {
+      "files": 1,
+      "bytes": 358675,
+      "source_count": 1,
+      "sources": [
+        "Sword Slash Arc"
+      ]
+    },
+    "particlefx/time-space": {
+      "files": 2,
+      "bytes": 24113604,
+      "source_count": 2,
+      "sources": [
+        "Black Hole Vortex",
+        "Time Stop"
+      ]
+    },
+    "slash": {
+      "files": 156,
+      "bytes": 64209083,
+      "source_count": 8,
+      "sources": [
+        "chain.zip",
+        "claw25.zip",
+        "slash34.zip",
+        "slash35.zip",
+        "slash41.zip",
+        "slash44.zip",
+        "slash48.zip",
+        "slash6.zip"
+      ]
+    },
+    "summon-object": {
+      "files": 74,
+      "bytes": 61967422,
+      "source_count": 2,
+      "sources": [
+        "mystic-obj.zip",
+        "summon.zip"
+      ]
+    },
+    "time-space": {
+      "files": 36,
+      "bytes": 62397088,
+      "source_count": 3,
+      "sources": [
+        "blackhole.zip",
+        "time55.zip",
+        "warp.zip"
+      ]
+    }
+  },
+  "excluded_junk": [
+    {
+      "source_archive": "chain.zip",
+      "original_path": "nae_kusari/BattleEffect/Thumbs.db",
+      "bytes": 100352,
+      "reason": "OS thumbnail/metadata junk"
+    }
+  ],
+  "duplicate_sha256_groups": 21,
+  "duplicate_extra_files": 38,
+  "largest_file": {
+    "source_site": "pipoya.net/sozai (free materials)",
+    "source_archive_or_material": "disc46.zip",
+    "original_path": "戦闘エフェクトアニメ46/png/pipo-btleffect167_1280.png",
+    "staged_path": "particle/disc46/戦闘エフェクトアニメ46/png/pipo-btleffect167_1280.png",
+    "genre": "particle",
+    "bytes": 34902825,
+    "sha256": "615ea120c076e327382f7581bdd42b2baafcee05940b257de730ee98b388bdbf",
+    "filename_encoding": "cp932-recovered",
+    "license_note": "Pipoya free material; keep private/original terms; do not resell as material data"
+  },
+  "notes": [
+    "Original downloads were not deleted or modified.",
+    "Pipoya ZIP inner Japanese names were recovered from CP932 where applicable.",
+    "One Thumbs.db was excluded as OS thumbnail metadata.",
+    "README.md, manifest.csv and manifest.json are not counted in material totals."
+  ]
+}
