@@ -1,0 +1,2561 @@
+{
+ "pages_fetched": [
+  {
+   "url": "https://otologic.jp/",
+   "bytes": 135303
+  },
+  {
+   "url": "https://otologic.jp/free/se/cut01.html",
+   "bytes": 148168
+  },
+  {
+   "url": "https://otologic.jp/free/se/motion-slam01.html",
+   "bytes": 170794
+  },
+  {
+   "url": "https://otologic.jp/free/se/motion-swish01.html",
+   "bytes": 181838
+  },
+  {
+   "url": "https://otologic.jp/free/se/motion-speed-lines01.html",
+   "bytes": 171733
+  },
+  {
+   "url": "https://otologic.jp/free/se/motion-agility01.html",
+   "bytes": 203253
+  },
+  {
+   "url": "https://otologic.jp/free/se/motion-fall01.html",
+   "bytes": 161679
+  },
+  {
+   "url": "https://otologic.jp/free/se/motion-slam01.html",
+   "bytes": 170794
+  },
+  {
+   "url": "https://otologic.jp/free/se/motion-grab01.html",
+   "bytes": 175476
+  },
+  {
+   "url": "https://otologic.jp/free/se/motion-tremble01.html",
+   "bytes": 151929
+  },
+  {
+   "url": "https://otologic.jp/free/se/hit01.html",
+   "bytes": 205425
+  },
+  {
+   "url": "https://otologic.jp/free/se/cut01.html",
+   "bytes": 148168
+  },
+  {
+   "url": "https://otologic.jp/free/se/explosion01.html",
+   "bytes": 165979
+  },
+  {
+   "url": "https://otologic.jp/free/se/guns01.html",
+   "bytes": 140473
+  },
+  {
+   "url": "https://otologic.jp/free/se/electric-shock01.html",
+   "bytes": 158559
+  },
+  {
+   "url": "https://otologic.jp/free/se/fracture01.html",
+   "bytes": 147031
+  }
+ ],
+ "menu": {
+  "モーション": [
+   "アニメモーション",
+   "スイング",
+   "スピード線",
+   "スライド",
+   "俊敏",
+   "倒れる",
+   "叩く",
+   "吹き飛ぶ",
+   "掴む",
+   "落下",
+   "震える",
+   "食べる"
+  ],
+  "攻撃・格闘": [
+   "打撃",
+   "斬る",
+   "爆発",
+   "銃火器",
+   "電撃・ビリビリ",
+   "骨折"
+  ]
+ },
+ "included": {
+  "モーション": [
+   "スイング",
+   "スピード線",
+   "俊敏",
+   "倒れる",
+   "叩く",
+   "掴む",
+   "震える"
+  ],
+  "攻撃・格闘": [
+   "打撃",
+   "斬る",
+   "爆発",
+   "銃火器",
+   "電撃・ビリビリ",
+   "骨折"
+  ]
+ },
+ "excluded": [
+  {
+   "folder": "モーション",
+   "subcategory": "アニメモーション",
+   "url": "https://otologic.jp/free/se/anime-motion03.html"
+  },
+  {
+   "folder": "モーション",
+   "subcategory": "スライド",
+   "url": "https://otologic.jp/free/se/motion-slide01.html"
+  },
+  {
+   "folder": "モーション",
+   "subcategory": "吹き飛ぶ",
+   "url": "https://otologic.jp/free/se/motion-blow-away01.html"
+  },
+  {
+   "folder": "モーション",
+   "subcategory": "落下",
+   "url": "https://otologic.jp/free/se/motion-falling-whistle01.html"
+  },
+  {
+   "folder": "モーション",
+   "subcategory": "食べる",
+   "url": "https://otologic.jp/free/se/motion-eating01.html"
+  }
+ ],
+ "downloads": [
+  "asset/audio/se/otologic/motion/スイング/Motion-Swish01-01.mp3",
+  "asset/audio/se/otologic/motion/スイング/Motion-Swish01-02.mp3",
+  "asset/audio/se/otologic/motion/スイング/Motion-Swish01-03.mp3",
+  "asset/audio/se/otologic/motion/スイング/Motion-Swish01-04.mp3",
+  "asset/audio/se/otologic/motion/スイング/Motion-Swish01-05.mp3",
+  "asset/audio/se/otologic/motion/スイング/Motion-Swish01-06.mp3",
+  "asset/audio/se/otologic/motion/スイング/Motion-Swish01-07.mp3",
+  "asset/audio/se/otologic/motion/スイング/Motion-Swish01-08.mp3",
+  "asset/audio/se/otologic/motion/スイング/Motion-Swish01-09.mp3",
+  "asset/audio/se/otologic/motion/スイング/Motion-Swish01-10.mp3",
+  "asset/audio/se/otologic/motion/スイング/Motion-Swish02-1.mp3",
+  "asset/audio/se/otologic/motion/スイング/Motion-Swish02-2.mp3",
+  "asset/audio/se/otologic/motion/スイング/Motion-Swish02-3.mp3",
+  "asset/audio/se/otologic/motion/スイング/Motion-Swish02-4.mp3",
+  "asset/audio/se/otologic/motion/スイング/Motion-Swish03-1.mp3",
+  "asset/audio/se/otologic/motion/スイング/Motion-Swish03-2.mp3",
+  "asset/audio/se/otologic/motion/スイング/Motion-Swish03-3.mp3",
+  "asset/audio/se/otologic/motion/スイング/Motion-Swish03-4.mp3",
+  "asset/audio/se/otologic/motion/スイング/Motion-Swish03-5.mp3",
+  "asset/audio/se/otologic/motion/スイング/Motion-Swish03-6.mp3",
+  "asset/audio/se/otologic/motion/スイング/Motion-Swish03-7.mp3",
+  "asset/audio/se/otologic/motion/スイング/Motion-Swish03-8.mp3",
+  "asset/audio/se/otologic/motion/スイング/Motion-Swish04-1(Single).mp3",
+  "asset/audio/se/otologic/motion/スイング/Motion-Swish04-2(Single).mp3",
+  "asset/audio/se/otologic/motion/スイング/Motion-Swish04-3(Single).mp3",
+  "asset/audio/se/otologic/motion/スイング/Motion-Swish04-4(Single).mp3",
+  "asset/audio/se/otologic/motion/スイング/Motion-Swish04-5(Single).mp3",
+  "asset/audio/se/otologic/motion/スイング/Motion-Swish04-6(Phrase).mp3",
+  "asset/audio/se/otologic/motion/スイング/Motion-Swish04-7(Phrase).mp3",
+  "asset/audio/se/otologic/motion/スイング/Motion-Swish04-8(Phrase).mp3",
+  "asset/audio/se/otologic/motion/スイング/Motion-Swish04-9(Phrase).mp3",
+  "asset/audio/se/otologic/motion/スイング/Motion-Swish05-1.mp3",
+  "asset/audio/se/otologic/motion/スイング/Motion-Swish05-2.mp3",
+  "asset/audio/se/otologic/motion/スイング/Motion-Swish05-3.mp3",
+  "asset/audio/se/otologic/motion/スイング/Motion-Swish06-1.mp3",
+  "asset/audio/se/otologic/motion/スイング/Motion-Swish06-2.mp3",
+  "asset/audio/se/otologic/motion/スイング/Motion-Swish06-3.mp3",
+  "asset/audio/se/otologic/motion/スイング/Motion-Swish06-4.mp3",
+  "asset/audio/se/otologic/motion/スイング/Motion-Swish07-1.mp3",
+  "asset/audio/se/otologic/motion/スイング/Motion-Swish07-2.mp3",
+  "asset/audio/se/otologic/motion/スイング/Motion-Swish07-3.mp3",
+  "asset/audio/se/otologic/motion/スイング/Motion-Swish07-4.mp3",
+  "asset/audio/se/otologic/motion/スイング/Motion-Swish07-5.mp3",
+  "asset/audio/se/otologic/motion/スイング/Motion-Swish07-6.mp3",
+  "asset/audio/se/otologic/motion/スイング/Motion-Swish07-7.mp3",
+  "asset/audio/se/otologic/motion/スイング/Motion-Swish08-1(Mid-Short).mp3",
+  "asset/audio/se/otologic/motion/スイング/Motion-Swish08-2(Low-Short).mp3",
+  "asset/audio/se/otologic/motion/スイング/Motion-Swish08-3(High-Short).mp3",
+  "asset/audio/se/otologic/motion/スイング/Motion-Swish08-4(Mid-Long).mp3",
+  "asset/audio/se/otologic/motion/スイング/Motion-Swish08-5(Low-Long).mp3",
+  "asset/audio/se/otologic/motion/スイング/Motion-Swish08-6(High-Long).mp3",
+  "asset/audio/se/otologic/motion/スイング/Motion-Swish08-7(Mid-Set).mp3",
+  "asset/audio/se/otologic/motion/スイング/Motion-Swish08-8(Low-Set).mp3",
+  "asset/audio/se/otologic/motion/スイング/Motion-Swish08-9(High-Set).mp3",
+  "asset/audio/se/otologic/motion/スイング/Motion-Swish09-01(Mid-Long).mp3",
+  "asset/audio/se/otologic/motion/スイング/Motion-Swish09-02(Mid-Mid).mp3",
+  "asset/audio/se/otologic/motion/スイング/Motion-Swish09-03(Mid-Short).mp3",
+  "asset/audio/se/otologic/motion/スイング/Motion-Swish09-04(Mid-Single).mp3",
+  "asset/audio/se/otologic/motion/スイング/Motion-Swish09-05(High-Long).mp3",
+  "asset/audio/se/otologic/motion/スイング/Motion-Swish09-06(High-Mid).mp3",
+  "asset/audio/se/otologic/motion/スイング/Motion-Swish09-07(High-Short).mp3",
+  "asset/audio/se/otologic/motion/スイング/Motion-Swish09-08(High-Single).mp3",
+  "asset/audio/se/otologic/motion/スイング/Motion-Swish09-09(Low-Long).mp3",
+  "asset/audio/se/otologic/motion/スイング/Motion-Swish09-10(Low-Mid).mp3",
+  "asset/audio/se/otologic/motion/スイング/Motion-Swish09-11(Low-Short).mp3",
+  "asset/audio/se/otologic/motion/スイング/Motion-Swish09-12(Low-Single).mp3",
+  "asset/audio/se/otologic/motion/スイング/Motion-Swish01-01.mp3",
+  "asset/audio/se/otologic/motion/スイング/Motion-Swish01-02.mp3",
+  "asset/audio/se/otologic/motion/スイング/Motion-Swish01-03.mp3",
+  "asset/audio/se/otologic/motion/スイング/Motion-Swish01-04.mp3",
+  "asset/audio/se/otologic/motion/スイング/Motion-Swish01-05.mp3",
+  "asset/audio/se/otologic/motion/スイング/Motion-Swish01-06.mp3",
+  "asset/audio/se/otologic/motion/スイング/Motion-Swish01-07.mp3",
+  "asset/audio/se/otologic/motion/スイング/Motion-Swish01-08.mp3",
+  "asset/audio/se/otologic/motion/スイング/Motion-Swish01-09.mp3",
+  "asset/audio/se/otologic/motion/スイング/Motion-Swish01-10.mp3",
+  "asset/audio/se/otologic/motion/スイング/Motion-Swish02-1.mp3",
+  "asset/audio/se/otologic/motion/スイング/Motion-Swish02-2.mp3",
+  "asset/audio/se/otologic/motion/スイング/Motion-Swish02-3.mp3",
+  "asset/audio/se/otologic/motion/スイング/Motion-Swish02-4.mp3",
+  "asset/audio/se/otologic/motion/スイング/Motion-Swish03-1.mp3",
+  "asset/audio/se/otologic/motion/スイング/Motion-Swish03-2.mp3",
+  "asset/audio/se/otologic/motion/スイング/Motion-Swish03-3.mp3",
+  "asset/audio/se/otologic/motion/スイング/Motion-Swish03-4.mp3",
+  "asset/audio/se/otologic/motion/スイング/Motion-Swish03-5.mp3",
+  "asset/audio/se/otologic/motion/スイング/Motion-Swish03-6.mp3",
+  "asset/audio/se/otologic/motion/スイング/Motion-Swish03-7.mp3",
+  "asset/audio/se/otologic/motion/スイング/Motion-Swish03-8.mp3",
+  "asset/audio/se/otologic/motion/スイング/Motion-Swish04-1(Single).mp3",
+  "asset/audio/se/otologic/motion/スイング/Motion-Swish04-2(Single).mp3",
+  "asset/audio/se/otologic/motion/スイング/Motion-Swish04-3(Single).mp3",
+  "asset/audio/se/otologic/motion/スイング/Motion-Swish04-4(Single).mp3",
+  "asset/audio/se/otologic/motion/スイング/Motion-Swish04-5(Single).mp3",
+  "asset/audio/se/otologic/motion/スイング/Motion-Swish04-6(Phrase).mp3",
+  "asset/audio/se/otologic/motion/スイング/Motion-Swish04-7(Phrase).mp3",
+  "asset/audio/se/otologic/motion/スイング/Motion-Swish04-8(Phrase).mp3",
+  "asset/audio/se/otologic/motion/スイング/Motion-Swish04-9(Phrase).mp3",
+  "asset/audio/se/otologic/motion/スイング/Motion-Swish05-1.mp3",
+  "asset/audio/se/otologic/motion/スイング/Motion-Swish05-2.mp3",
+  "asset/audio/se/otologic/motion/スイング/Motion-Swish05-3.mp3",
+  "asset/audio/se/otologic/motion/スイング/Motion-Swish06-1.mp3",
+  "asset/audio/se/otologic/motion/スイング/Motion-Swish06-2.mp3",
+  "asset/audio/se/otologic/motion/スイング/Motion-Swish06-3.mp3",
+  "asset/audio/se/otologic/motion/スイング/Motion-Swish06-4.mp3",
+  "asset/audio/se/otologic/motion/スイング/Motion-Swish07-1.mp3",
+  "asset/audio/se/otologic/motion/スイング/Motion-Swish07-2.mp3",
+  "asset/audio/se/otologic/motion/スイング/Motion-Swish07-3.mp3",
+  "asset/audio/se/otologic/motion/スイング/Motion-Swish07-4.mp3",
+  "asset/audio/se/otologic/motion/スイング/Motion-Swish07-5.mp3",
+  "asset/audio/se/otologic/motion/スイング/Motion-Swish07-6.mp3",
+  "asset/audio/se/otologic/motion/スイング/Motion-Swish07-7.mp3",
+  "asset/audio/se/otologic/motion/スイング/Motion-Swish08-1(Mid-Short).mp3",
+  "asset/audio/se/otologic/motion/スイング/Motion-Swish08-2(Low-Short).mp3",
+  "asset/audio/se/otologic/motion/スイング/Motion-Swish08-3(High-Short).mp3",
+  "asset/audio/se/otologic/motion/スイング/Motion-Swish08-4(Mid-Long).mp3",
+  "asset/audio/se/otologic/motion/スイング/Motion-Swish08-5(Low-Long).mp3",
+  "asset/audio/se/otologic/motion/スイング/Motion-Swish08-6(High-Long).mp3",
+  "asset/audio/se/otologic/motion/スイング/Motion-Swish08-7(Mid-Set).mp3",
+  "asset/audio/se/otologic/motion/スイング/Motion-Swish08-8(Low-Set).mp3",
+  "asset/audio/se/otologic/motion/スイング/Motion-Swish08-9(High-Set).mp3",
+  "asset/audio/se/otologic/motion/スイング/Motion-Swish09-01(Mid-Long).mp3",
+  "asset/audio/se/otologic/motion/スイング/Motion-Swish09-02(Mid-Mid).mp3",
+  "asset/audio/se/otologic/motion/スイング/Motion-Swish09-03(Mid-Short).mp3",
+  "asset/audio/se/otologic/motion/スイング/Motion-Swish09-04(Mid-Single).mp3",
+  "asset/audio/se/otologic/motion/スイング/Motion-Swish09-05(High-Long).mp3",
+  "asset/audio/se/otologic/motion/スイング/Motion-Swish09-06(High-Mid).mp3",
+  "asset/audio/se/otologic/motion/スイング/Motion-Swish09-07(High-Short).mp3",
+  "asset/audio/se/otologic/motion/スイング/Motion-Swish09-08(High-Single).mp3",
+  "asset/audio/se/otologic/motion/スイング/Motion-Swish09-09(Low-Long).mp3",
+  "asset/audio/se/otologic/motion/スイング/Motion-Swish09-10(Low-Mid).mp3",
+  "asset/audio/se/otologic/motion/スイング/Motion-Swish09-11(Low-Short).mp3",
+  "asset/audio/se/otologic/motion/スイング/Motion-Swish09-12(Low-Single).mp3",
+  "asset/audio/se/otologic/motion/スピード線/Motion-Speed_Lines01-1(Long).mp3",
+  "asset/audio/se/otologic/motion/スピード線/Motion-Speed_Lines01-2(Mid).mp3",
+  "asset/audio/se/otologic/motion/スピード線/Motion-Speed_Lines01-3(Short).mp3",
+  "asset/audio/se/otologic/motion/スピード線/Motion-Speed_Lines01-4(Long-Delay).mp3",
+  "asset/audio/se/otologic/motion/スピード線/Motion-Speed_Lines02-1(Dry).mp3",
+  "asset/audio/se/otologic/motion/スピード線/Motion-Speed_Lines02-2(Delay).mp3",
+  "asset/audio/se/otologic/motion/スピード線/Motion-Speed_Lines03-1(Long-Delay).mp3",
+  "asset/audio/se/otologic/motion/スピード線/Motion-Speed_Lines03-2(Long).mp3",
+  "asset/audio/se/otologic/motion/スピード線/Motion-Speed_Lines03-3(Short).mp3",
+  "asset/audio/se/otologic/motion/スピード線/Motion-Speed_Lines04-1(Mid).mp3",
+  "asset/audio/se/otologic/motion/スピード線/Motion-Speed_Lines04-2(Long).mp3",
+  "asset/audio/se/otologic/motion/スピード線/Motion-Speed_Lines04-3(Short).mp3",
+  "asset/audio/se/otologic/motion/スピード線/Motion-Speed_Lines04-4(Short).mp3",
+  "asset/audio/se/otologic/motion/スピード線/Motion-Speed_Lines05-1(Low-Short).mp3",
+  "asset/audio/se/otologic/motion/スピード線/Motion-Speed_Lines05-2(Low-Long).mp3",
+  "asset/audio/se/otologic/motion/スピード線/Motion-Speed_Lines05-3(High-Short).mp3",
+  "asset/audio/se/otologic/motion/スピード線/Motion-Speed_Lines05-4(High-Long).mp3",
+  "asset/audio/se/otologic/motion/スピード線/Motion-Speed_Lines06-1(Long).mp3",
+  "asset/audio/se/otologic/motion/スピード線/Motion-Speed_Lines06-2(Short).mp3",
+  "asset/audio/se/otologic/motion/スピード線/Motion-Speed_Lines06-3(Delay).mp3",
+  "asset/audio/se/otologic/motion/スピード線/Motion-Speed_Lines07-1(Long).mp3",
+  "asset/audio/se/otologic/motion/スピード線/Motion-Speed_Lines07-2(Short).mp3",
+  "asset/audio/se/otologic/motion/スピード線/Motion-Speed_Lines07-3(Delay).mp3",
+  "asset/audio/se/otologic/motion/スピード線/Motion-Speed_Lines08-1(Mid).mp3",
+  "asset/audio/se/otologic/motion/スピード線/Motion-Speed_Lines08-2(Short).mp3",
+  "asset/audio/se/otologic/motion/スピード線/Motion-Speed_Lines08-3(Long).mp3",
+  "asset/audio/se/otologic/motion/スピード線/Motion-Speed_Lines09-1(Low-Long).mp3",
+  "asset/audio/se/otologic/motion/スピード線/Motion-Speed_Lines09-2(Low-Short).mp3",
+  "asset/audio/se/otologic/motion/スピード線/Motion-Speed_Lines09-3(High-Long).mp3",
+  "asset/audio/se/otologic/motion/スピード線/Motion-Speed_Lines09-4(High-Short).mp3",
+  "asset/audio/se/otologic/motion/スピード線/Motion-Speed_Lines01-1(Long).mp3",
+  "asset/audio/se/otologic/motion/スピード線/Motion-Speed_Lines01-2(Mid).mp3",
+  "asset/audio/se/otologic/motion/スピード線/Motion-Speed_Lines01-3(Short).mp3",
+  "asset/audio/se/otologic/motion/スピード線/Motion-Speed_Lines01-4(Long-Delay).mp3",
+  "asset/audio/se/otologic/motion/スピード線/Motion-Speed_Lines02-1(Dry).mp3",
+  "asset/audio/se/otologic/motion/スピード線/Motion-Speed_Lines02-2(Delay).mp3",
+  "asset/audio/se/otologic/motion/スピード線/Motion-Speed_Lines03-1(Long-Delay).mp3",
+  "asset/audio/se/otologic/motion/スピード線/Motion-Speed_Lines03-2(Long).mp3",
+  "asset/audio/se/otologic/motion/スピード線/Motion-Speed_Lines03-3(Short).mp3",
+  "asset/audio/se/otologic/motion/スピード線/Motion-Speed_Lines04-1(Mid).mp3",
+  "asset/audio/se/otologic/motion/スピード線/Motion-Speed_Lines04-2(Long).mp3",
+  "asset/audio/se/otologic/motion/スピード線/Motion-Speed_Lines04-3(Short).mp3",
+  "asset/audio/se/otologic/motion/スピード線/Motion-Speed_Lines04-4(Short).mp3",
+  "asset/audio/se/otologic/motion/スピード線/Motion-Speed_Lines05-1(Low-Short).mp3",
+  "asset/audio/se/otologic/motion/スピード線/Motion-Speed_Lines05-2(Low-Long).mp3",
+  "asset/audio/se/otologic/motion/スピード線/Motion-Speed_Lines05-3(High-Short).mp3",
+  "asset/audio/se/otologic/motion/スピード線/Motion-Speed_Lines05-4(High-Long).mp3",
+  "asset/audio/se/otologic/motion/スピード線/Motion-Speed_Lines06-1(Long).mp3",
+  "asset/audio/se/otologic/motion/スピード線/Motion-Speed_Lines06-2(Short).mp3",
+  "asset/audio/se/otologic/motion/スピード線/Motion-Speed_Lines06-3(Delay).mp3",
+  "asset/audio/se/otologic/motion/スピード線/Motion-Speed_Lines07-1(Long).mp3",
+  "asset/audio/se/otologic/motion/スピード線/Motion-Speed_Lines07-2(Short).mp3",
+  "asset/audio/se/otologic/motion/スピード線/Motion-Speed_Lines07-3(Delay).mp3",
+  "asset/audio/se/otologic/motion/スピード線/Motion-Speed_Lines08-1(Mid).mp3",
+  "asset/audio/se/otologic/motion/スピード線/Motion-Speed_Lines08-2(Short).mp3",
+  "asset/audio/se/otologic/motion/スピード線/Motion-Speed_Lines08-3(Long).mp3",
+  "asset/audio/se/otologic/motion/スピード線/Motion-Speed_Lines09-1(Low-Long).mp3",
+  "asset/audio/se/otologic/motion/スピード線/Motion-Speed_Lines09-2(Low-Short).mp3",
+  "asset/audio/se/otologic/motion/スピード線/Motion-Speed_Lines09-3(High-Long).mp3",
+  "asset/audio/se/otologic/motion/スピード線/Motion-Speed_Lines09-4(High-Short).mp3",
+  "asset/audio/se/otologic/motion/俊敏/Motion-Agility01-1(High).mp3",
+  "asset/audio/se/otologic/motion/俊敏/Motion-Agility01-2(Low).mp3",
+  "asset/audio/se/otologic/motion/俊敏/Motion-Agility01-3(High-Delay).mp3",
+  "asset/audio/se/otologic/motion/俊敏/Motion-Agility01-4(Low-Delay).mp3",
+  "asset/audio/se/otologic/motion/俊敏/Motion-Agility02-1(Single).mp3",
+  "asset/audio/se/otologic/motion/俊敏/Motion-Agility02-2(Double).mp3",
+  "asset/audio/se/otologic/motion/俊敏/Motion-Agility02-3(Delay).mp3",
+  "asset/audio/se/otologic/motion/俊敏/Motion-Agility03-1(Short).mp3",
+  "asset/audio/se/otologic/motion/俊敏/Motion-Agility03-2(Long).mp3",
+  "asset/audio/se/otologic/motion/俊敏/Motion-Agility03-3(Delay).mp3",
+  "asset/audio/se/otologic/motion/俊敏/Motion-Agility04-1(Short).mp3",
+  "asset/audio/se/otologic/motion/俊敏/Motion-Agility04-2(Long).mp3",
+  "asset/audio/se/otologic/motion/俊敏/Motion-Agility04-3(Delay).mp3",
+  "asset/audio/se/otologic/motion/俊敏/Motion-Agility05-1.mp3",
+  "asset/audio/se/otologic/motion/俊敏/Motion-Agility05-2.mp3",
+  "asset/audio/se/otologic/motion/俊敏/Motion-Agility05-3.mp3",
+  "asset/audio/se/otologic/motion/俊敏/Motion-Agility05-4.mp3",
+  "asset/audio/se/otologic/motion/俊敏/Motion-Agility06-1(Single).mp3",
+  "asset/audio/se/otologic/motion/俊敏/Motion-Agility06-2(Phrase).mp3",
+  "asset/audio/se/otologic/motion/俊敏/Motion-Agility06-3(Phrase).mp3",
+  "asset/audio/se/otologic/motion/俊敏/Motion-Agility07-1.mp3",
+  "asset/audio/se/otologic/motion/俊敏/Motion-Agility07-2.mp3",
+  "asset/audio/se/otologic/motion/俊敏/Motion-Agility08-1(Mid).mp3",
+  "asset/audio/se/otologic/motion/俊敏/Motion-Agility08-2(Long).mp3",
+  "asset/audio/se/otologic/motion/俊敏/Motion-Agility08-3(Short).mp3",
+  "asset/audio/se/otologic/motion/俊敏/Motion-Agility09-1.mp3",
+  "asset/audio/se/otologic/motion/俊敏/Motion-Agility09-2.mp3",
+  "asset/audio/se/otologic/motion/俊敏/Motion-Agility09-3.mp3",
+  "asset/audio/se/otologic/motion/俊敏/Motion-Agility10-1(Mid).mp3",
+  "asset/audio/se/otologic/motion/俊敏/Motion-Agility10-2(Short).mp3",
+  "asset/audio/se/otologic/motion/俊敏/Motion-Agility10-3(Delay).mp3",
+  "asset/audio/se/otologic/motion/俊敏/Motion-Agility11-1(Short).mp3",
+  "asset/audio/se/otologic/motion/俊敏/Motion-Agility11-2(Long).mp3",
+  "asset/audio/se/otologic/motion/俊敏/Motion-Agility11-3(Short-Delay).mp3",
+  "asset/audio/se/otologic/motion/俊敏/Motion-Agility11-4(Long-Delay).mp3",
+  "asset/audio/se/otologic/motion/俊敏/Motion-Agility12-1(High).mp3",
+  "asset/audio/se/otologic/motion/俊敏/Motion-Agility12-2(Low).mp3",
+  "asset/audio/se/otologic/motion/俊敏/Motion-Agility12-3(High-Reverb).mp3",
+  "asset/audio/se/otologic/motion/俊敏/Motion-Agility12-4(Low-Reverb).mp3",
+  "asset/audio/se/otologic/motion/俊敏/Motion-Agility12-5(High-Delay).mp3",
+  "asset/audio/se/otologic/motion/俊敏/Motion-Agility12-6(Low-Delay).mp3",
+  "asset/audio/se/otologic/motion/俊敏/Motion-Agility13-1(Mid).mp3",
+  "asset/audio/se/otologic/motion/俊敏/Motion-Agility13-2(Short).mp3",
+  "asset/audio/se/otologic/motion/俊敏/Motion-Agility13-3(Long).mp3",
+  "asset/audio/se/otologic/motion/俊敏/Motion-Agility14-1(Mid).mp3",
+  "asset/audio/se/otologic/motion/俊敏/Motion-Agility14-2(Delay).mp3",
+  "asset/audio/se/otologic/motion/俊敏/Motion-Agility14-3(Reverb).mp3",
+  "asset/audio/se/otologic/motion/俊敏/Motion-Agility15-1(Long).mp3",
+  "asset/audio/se/otologic/motion/俊敏/Motion-Agility15-2(Short).mp3",
+  "asset/audio/se/otologic/motion/俊敏/Motion-Agility15-3(Reverb).mp3",
+  "asset/audio/se/otologic/motion/俊敏/Motion-Agility01-1(High).mp3",
+  "asset/audio/se/otologic/motion/俊敏/Motion-Agility01-2(Low).mp3",
+  "asset/audio/se/otologic/motion/俊敏/Motion-Agility01-3(High-Delay).mp3",
+  "asset/audio/se/otologic/motion/俊敏/Motion-Agility01-4(Low-Delay).mp3",
+  "asset/audio/se/otologic/motion/俊敏/Motion-Agility02-1(Single).mp3",
+  "asset/audio/se/otologic/motion/俊敏/Motion-Agility02-2(Double).mp3",
+  "asset/audio/se/otologic/motion/俊敏/Motion-Agility02-3(Delay).mp3",
+  "asset/audio/se/otologic/motion/俊敏/Motion-Agility03-1(Short).mp3",
+  "asset/audio/se/otologic/motion/俊敏/Motion-Agility03-2(Long).mp3",
+  "asset/audio/se/otologic/motion/俊敏/Motion-Agility03-3(Delay).mp3",
+  "asset/audio/se/otologic/motion/俊敏/Motion-Agility04-1(Short).mp3",
+  "asset/audio/se/otologic/motion/俊敏/Motion-Agility04-2(Long).mp3",
+  "asset/audio/se/otologic/motion/俊敏/Motion-Agility04-3(Delay).mp3",
+  "asset/audio/se/otologic/motion/俊敏/Motion-Agility05-1.mp3",
+  "asset/audio/se/otologic/motion/俊敏/Motion-Agility05-2.mp3",
+  "asset/audio/se/otologic/motion/俊敏/Motion-Agility05-3.mp3",
+  "asset/audio/se/otologic/motion/俊敏/Motion-Agility05-4.mp3",
+  "asset/audio/se/otologic/motion/俊敏/Motion-Agility06-1(Single).mp3",
+  "asset/audio/se/otologic/motion/俊敏/Motion-Agility06-2(Phrase).mp3",
+  "asset/audio/se/otologic/motion/俊敏/Motion-Agility06-3(Phrase).mp3",
+  "asset/audio/se/otologic/motion/俊敏/Motion-Agility07-1.mp3",
+  "asset/audio/se/otologic/motion/俊敏/Motion-Agility07-2.mp3",
+  "asset/audio/se/otologic/motion/俊敏/Motion-Agility08-1(Mid).mp3",
+  "asset/audio/se/otologic/motion/俊敏/Motion-Agility08-2(Long).mp3",
+  "asset/audio/se/otologic/motion/俊敏/Motion-Agility08-3(Short).mp3",
+  "asset/audio/se/otologic/motion/俊敏/Motion-Agility09-1.mp3",
+  "asset/audio/se/otologic/motion/俊敏/Motion-Agility09-2.mp3",
+  "asset/audio/se/otologic/motion/俊敏/Motion-Agility09-3.mp3",
+  "asset/audio/se/otologic/motion/俊敏/Motion-Agility10-1(Mid).mp3",
+  "asset/audio/se/otologic/motion/俊敏/Motion-Agility10-2(Short).mp3",
+  "asset/audio/se/otologic/motion/俊敏/Motion-Agility10-3(Delay).mp3",
+  "asset/audio/se/otologic/motion/俊敏/Motion-Agility11-1(Short).mp3",
+  "asset/audio/se/otologic/motion/俊敏/Motion-Agility11-2(Long).mp3",
+  "asset/audio/se/otologic/motion/俊敏/Motion-Agility11-3(Short-Delay).mp3",
+  "asset/audio/se/otologic/motion/俊敏/Motion-Agility11-4(Long-Delay).mp3",
+  "asset/audio/se/otologic/motion/俊敏/Motion-Agility12-1(High).mp3",
+  "asset/audio/se/otologic/motion/俊敏/Motion-Agility12-2(Low).mp3",
+  "asset/audio/se/otologic/motion/俊敏/Motion-Agility12-3(High-Reverb).mp3",
+  "asset/audio/se/otologic/motion/俊敏/Motion-Agility12-4(Low-Reverb).mp3",
+  "asset/audio/se/otologic/motion/俊敏/Motion-Agility12-5(High-Delay).mp3",
+  "asset/audio/se/otologic/motion/俊敏/Motion-Agility12-6(Low-Delay).mp3",
+  "asset/audio/se/otologic/motion/俊敏/Motion-Agility13-1(Mid).mp3",
+  "asset/audio/se/otologic/motion/俊敏/Motion-Agility13-2(Short).mp3",
+  "asset/audio/se/otologic/motion/俊敏/Motion-Agility13-3(Long).mp3",
+  "asset/audio/se/otologic/motion/俊敏/Motion-Agility14-1(Mid).mp3",
+  "asset/audio/se/otologic/motion/俊敏/Motion-Agility14-2(Delay).mp3",
+  "asset/audio/se/otologic/motion/俊敏/Motion-Agility14-3(Reverb).mp3",
+  "asset/audio/se/otologic/motion/俊敏/Motion-Agility15-1(Long).mp3",
+  "asset/audio/se/otologic/motion/俊敏/Motion-Agility15-2(Short).mp3",
+  "asset/audio/se/otologic/motion/俊敏/Motion-Agility15-3(Reverb).mp3",
+  "asset/audio/se/otologic/motion/倒れる/Motion-Fall01-1(Long).mp3",
+  "asset/audio/se/otologic/motion/倒れる/Motion-Fall01-2(Short).mp3",
+  "asset/audio/se/otologic/motion/倒れる/Motion-Fall01-3(Delay).mp3",
+  "asset/audio/se/otologic/motion/倒れる/Motion-Fall02-1(Strong).mp3",
+  "asset/audio/se/otologic/motion/倒れる/Motion-Fall02-2(Strong).mp3",
+  "asset/audio/se/otologic/motion/倒れる/Motion-Fall02-3(Gentle).mp3",
+  "asset/audio/se/otologic/motion/倒れる/Motion-Fall02-4(Gentle).mp3",
+  "asset/audio/se/otologic/motion/倒れる/Motion-Fall03-1(Stumble).mp3",
+  "asset/audio/se/otologic/motion/倒れる/Motion-Fall03-2(Stumble).mp3",
+  "asset/audio/se/otologic/motion/倒れる/Motion-Fall03-3(Single).mp3",
+  "asset/audio/se/otologic/motion/倒れる/Motion-Fall04-1(Stumble-Long).mp3",
+  "asset/audio/se/otologic/motion/倒れる/Motion-Fall04-2(Stumble-Short).mp3",
+  "asset/audio/se/otologic/motion/倒れる/Motion-Fall04-3(Long).mp3",
+  "asset/audio/se/otologic/motion/倒れる/Motion-Fall04-4(Short).mp3",
+  "asset/audio/se/otologic/motion/倒れる/Motion-Fall05-1(Stumble).mp3",
+  "asset/audio/se/otologic/motion/倒れる/Motion-Fall05-2(Stumble).mp3",
+  "asset/audio/se/otologic/motion/倒れる/Motion-Fall05-3(Single).mp3",
+  "asset/audio/se/otologic/motion/倒れる/Motion-Fall06-1(Stumble-Long).mp3",
+  "asset/audio/se/otologic/motion/倒れる/Motion-Fall06-2(Stumble-Short).mp3",
+  "asset/audio/se/otologic/motion/倒れる/Motion-Fall06-3(Long).mp3",
+  "asset/audio/se/otologic/motion/倒れる/Motion-Fall06-4(Short).mp3",
+  "asset/audio/se/otologic/motion/倒れる/Motion-Fall01-1(Long).mp3",
+  "asset/audio/se/otologic/motion/倒れる/Motion-Fall01-2(Short).mp3",
+  "asset/audio/se/otologic/motion/倒れる/Motion-Fall01-3(Delay).mp3",
+  "asset/audio/se/otologic/motion/倒れる/Motion-Fall02-1(Strong).mp3",
+  "asset/audio/se/otologic/motion/倒れる/Motion-Fall02-2(Strong).mp3",
+  "asset/audio/se/otologic/motion/倒れる/Motion-Fall02-3(Gentle).mp3",
+  "asset/audio/se/otologic/motion/倒れる/Motion-Fall02-4(Gentle).mp3",
+  "asset/audio/se/otologic/motion/倒れる/Motion-Fall03-1(Stumble).mp3",
+  "asset/audio/se/otologic/motion/倒れる/Motion-Fall03-2(Stumble).mp3",
+  "asset/audio/se/otologic/motion/倒れる/Motion-Fall03-3(Single).mp3",
+  "asset/audio/se/otologic/motion/倒れる/Motion-Fall04-1(Stumble-Long).mp3",
+  "asset/audio/se/otologic/motion/倒れる/Motion-Fall04-2(Stumble-Short).mp3",
+  "asset/audio/se/otologic/motion/倒れる/Motion-Fall04-3(Long).mp3",
+  "asset/audio/se/otologic/motion/倒れる/Motion-Fall04-4(Short).mp3",
+  "asset/audio/se/otologic/motion/倒れる/Motion-Fall05-1(Stumble).mp3",
+  "asset/audio/se/otologic/motion/倒れる/Motion-Fall05-2(Stumble).mp3",
+  "asset/audio/se/otologic/motion/倒れる/Motion-Fall05-3(Single).mp3",
+  "asset/audio/se/otologic/motion/倒れる/Motion-Fall06-1(Stumble-Long).mp3",
+  "asset/audio/se/otologic/motion/倒れる/Motion-Fall06-2(Stumble-Short).mp3",
+  "asset/audio/se/otologic/motion/倒れる/Motion-Fall06-3(Long).mp3",
+  "asset/audio/se/otologic/motion/倒れる/Motion-Fall06-4(Short).mp3",
+  "asset/audio/se/otologic/motion/叩く/Motion-Slam01-1(Dry).mp3",
+  "asset/audio/se/otologic/motion/叩く/Motion-Slam01-2(Reverb).mp3",
+  "asset/audio/se/otologic/motion/叩く/Motion-Slam02-1.mp3",
+  "asset/audio/se/otologic/motion/叩く/Motion-Slam02-2.mp3",
+  "asset/audio/se/otologic/motion/叩く/Motion-Slam03-1(Dry).mp3",
+  "asset/audio/se/otologic/motion/叩く/Motion-Slam03-2(Dry).mp3",
+  "asset/audio/se/otologic/motion/叩く/Motion-Slam03-3(Reverb).mp3",
+  "asset/audio/se/otologic/motion/叩く/Motion-Slam03-4(Reverb).mp3",
+  "asset/audio/se/otologic/motion/叩く/Motion-Slam04-1(Dry).mp3",
+  "asset/audio/se/otologic/motion/叩く/Motion-Slam04-2(Delay).mp3",
+  "asset/audio/se/otologic/motion/叩く/Motion-Slam04-3(Reverb).mp3",
+  "asset/audio/se/otologic/motion/叩く/Motion-Slam05-1(Strong).mp3",
+  "asset/audio/se/otologic/motion/叩く/Motion-Slam05-2(Gentle).mp3",
+  "asset/audio/se/otologic/motion/叩く/Motion-Slam05-3(Strong).mp3",
+  "asset/audio/se/otologic/motion/叩く/Motion-Slam05-4(Gentle).mp3",
+  "asset/audio/se/otologic/motion/叩く/Motion-Slam06-1(Mid).mp3",
+  "asset/audio/se/otologic/motion/叩く/Motion-Slam06-2(Heavy).mp3",
+  "asset/audio/se/otologic/motion/叩く/Motion-Slam06-3(Light).mp3",
+  "asset/audio/se/otologic/motion/叩く/Motion-Slam07-1(Long).mp3",
+  "asset/audio/se/otologic/motion/叩く/Motion-Slam07-2(Long-Strong).mp3",
+  "asset/audio/se/otologic/motion/叩く/Motion-Slam07-3(Short).mp3",
+  "asset/audio/se/otologic/motion/叩く/Motion-Slam07-4(Short-Strong).mp3",
+  "asset/audio/se/otologic/motion/叩く/Motion-Slam08-1(Dry).mp3",
+  "asset/audio/se/otologic/motion/叩く/Motion-Slam08-2(Reverb).mp3",
+  "asset/audio/se/otologic/motion/叩く/Motion-Slam01-1(Dry).mp3",
+  "asset/audio/se/otologic/motion/叩く/Motion-Slam01-2(Reverb).mp3",
+  "asset/audio/se/otologic/motion/叩く/Motion-Slam02-1.mp3",
+  "asset/audio/se/otologic/motion/叩く/Motion-Slam02-2.mp3",
+  "asset/audio/se/otologic/motion/叩く/Motion-Slam03-1(Dry).mp3",
+  "asset/audio/se/otologic/motion/叩く/Motion-Slam03-2(Dry).mp3",
+  "asset/audio/se/otologic/motion/叩く/Motion-Slam03-3(Reverb).mp3",
+  "asset/audio/se/otologic/motion/叩く/Motion-Slam03-4(Reverb).mp3",
+  "asset/audio/se/otologic/motion/叩く/Motion-Slam04-1(Dry).mp3",
+  "asset/audio/se/otologic/motion/叩く/Motion-Slam04-2(Delay).mp3",
+  "asset/audio/se/otologic/motion/叩く/Motion-Slam04-3(Reverb).mp3",
+  "asset/audio/se/otologic/motion/叩く/Motion-Slam05-1(Strong).mp3",
+  "asset/audio/se/otologic/motion/叩く/Motion-Slam05-2(Gentle).mp3",
+  "asset/audio/se/otologic/motion/叩く/Motion-Slam05-3(Strong).mp3",
+  "asset/audio/se/otologic/motion/叩く/Motion-Slam05-4(Gentle).mp3",
+  "asset/audio/se/otologic/motion/叩く/Motion-Slam06-1(Mid).mp3",
+  "asset/audio/se/otologic/motion/叩く/Motion-Slam06-2(Heavy).mp3",
+  "asset/audio/se/otologic/motion/叩く/Motion-Slam06-3(Light).mp3",
+  "asset/audio/se/otologic/motion/叩く/Motion-Slam07-1(Long).mp3",
+  "asset/audio/se/otologic/motion/叩く/Motion-Slam07-2(Long-Strong).mp3",
+  "asset/audio/se/otologic/motion/叩く/Motion-Slam07-3(Short).mp3",
+  "asset/audio/se/otologic/motion/叩く/Motion-Slam07-4(Short-Strong).mp3",
+  "asset/audio/se/otologic/motion/叩く/Motion-Slam08-1(Dry).mp3",
+  "asset/audio/se/otologic/motion/叩く/Motion-Slam08-2(Reverb).mp3",
+  "asset/audio/se/otologic/motion/掴む/Motion-Grab01-1(Dry).mp3",
+  "asset/audio/se/otologic/motion/掴む/Motion-Grab01-2(Delay).mp3",
+  "asset/audio/se/otologic/motion/掴む/Motion-Grab01-3(Reverb).mp3",
+  "asset/audio/se/otologic/motion/掴む/Motion-Grab02-1(Low).mp3",
+  "asset/audio/se/otologic/motion/掴む/Motion-Grab02-2(High).mp3",
+  "asset/audio/se/otologic/motion/掴む/Motion-Grab02-3(Delay-Low).mp3",
+  "asset/audio/se/otologic/motion/掴む/Motion-Grab02-4(Delay-High).mp3",
+  "asset/audio/se/otologic/motion/掴む/Motion-Grab03-1(Dry).mp3",
+  "asset/audio/se/otologic/motion/掴む/Motion-Grab03-2(Dry).mp3",
+  "asset/audio/se/otologic/motion/掴む/Motion-Grab03-3(Reverb).mp3",
+  "asset/audio/se/otologic/motion/掴む/Motion-Grab04-1(Dry).mp3",
+  "asset/audio/se/otologic/motion/掴む/Motion-Grab04-2(Reverb).mp3",
+  "asset/audio/se/otologic/motion/掴む/Motion-Grab04-3(Delay).mp3",
+  "asset/audio/se/otologic/motion/掴む/Motion-Grab05-1.mp3",
+  "asset/audio/se/otologic/motion/掴む/Motion-Grab05-2.mp3",
+  "asset/audio/se/otologic/motion/掴む/Motion-Grab05-3.mp3",
+  "asset/audio/se/otologic/motion/掴む/Motion-Grab06-1(Dry).mp3",
+  "asset/audio/se/otologic/motion/掴む/Motion-Grab06-2(Dry).mp3",
+  "asset/audio/se/otologic/motion/掴む/Motion-Grab06-3(Reverb).mp3",
+  "asset/audio/se/otologic/motion/掴む/Motion-Grab06-4(Reverb).mp3",
+  "asset/audio/se/otologic/motion/掴む/Motion-Grab07-1(Dry).mp3",
+  "asset/audio/se/otologic/motion/掴む/Motion-Grab07-2(Dry).mp3",
+  "asset/audio/se/otologic/motion/掴む/Motion-Grab07-3(Reverb).mp3",
+  "asset/audio/se/otologic/motion/掴む/Motion-Grab07-4(Reverb).mp3",
+  "asset/audio/se/otologic/motion/掴む/Motion-Grab07-5(Delay).mp3",
+  "asset/audio/se/otologic/motion/掴む/Motion-Grab07-6(Delay).mp3",
+  "asset/audio/se/otologic/motion/掴む/Motion-Grab08-1(Gentle).mp3",
+  "asset/audio/se/otologic/motion/掴む/Motion-Grab08-2(Strong).mp3",
+  "asset/audio/se/otologic/motion/掴む/Motion-Grab08-3(Gentle).mp3",
+  "asset/audio/se/otologic/motion/掴む/Motion-Grab08-4(Strong).mp3",
+  "asset/audio/se/otologic/motion/掴む/Motion-Grab09-1(Gentle).mp3",
+  "asset/audio/se/otologic/motion/掴む/Motion-Grab09-2(Strong).mp3",
+  "asset/audio/se/otologic/motion/掴む/Motion-Grab09-3(Gentle).mp3",
+  "asset/audio/se/otologic/motion/掴む/Motion-Grab09-4(Strong).mp3",
+  "asset/audio/se/otologic/motion/掴む/Motion-Grab01-1(Dry).mp3",
+  "asset/audio/se/otologic/motion/掴む/Motion-Grab01-2(Delay).mp3",
+  "asset/audio/se/otologic/motion/掴む/Motion-Grab01-3(Reverb).mp3",
+  "asset/audio/se/otologic/motion/掴む/Motion-Grab02-1(Low).mp3",
+  "asset/audio/se/otologic/motion/掴む/Motion-Grab02-2(High).mp3",
+  "asset/audio/se/otologic/motion/掴む/Motion-Grab02-3(Delay-Low).mp3",
+  "asset/audio/se/otologic/motion/掴む/Motion-Grab02-4(Delay-High).mp3",
+  "asset/audio/se/otologic/motion/掴む/Motion-Grab03-1(Dry).mp3",
+  "asset/audio/se/otologic/motion/掴む/Motion-Grab03-2(Dry).mp3",
+  "asset/audio/se/otologic/motion/掴む/Motion-Grab03-3(Reverb).mp3",
+  "asset/audio/se/otologic/motion/掴む/Motion-Grab04-1(Dry).mp3",
+  "asset/audio/se/otologic/motion/掴む/Motion-Grab04-2(Reverb).mp3",
+  "asset/audio/se/otologic/motion/掴む/Motion-Grab04-3(Delay).mp3",
+  "asset/audio/se/otologic/motion/掴む/Motion-Grab05-1.mp3",
+  "asset/audio/se/otologic/motion/掴む/Motion-Grab05-2.mp3",
+  "asset/audio/se/otologic/motion/掴む/Motion-Grab05-3.mp3",
+  "asset/audio/se/otologic/motion/掴む/Motion-Grab06-1(Dry).mp3",
+  "asset/audio/se/otologic/motion/掴む/Motion-Grab06-2(Dry).mp3",
+  "asset/audio/se/otologic/motion/掴む/Motion-Grab06-3(Reverb).mp3",
+  "asset/audio/se/otologic/motion/掴む/Motion-Grab06-4(Reverb).mp3",
+  "asset/audio/se/otologic/motion/掴む/Motion-Grab07-1(Dry).mp3",
+  "asset/audio/se/otologic/motion/掴む/Motion-Grab07-2(Dry).mp3",
+  "asset/audio/se/otologic/motion/掴む/Motion-Grab07-3(Reverb).mp3",
+  "asset/audio/se/otologic/motion/掴む/Motion-Grab07-4(Reverb).mp3",
+  "asset/audio/se/otologic/motion/掴む/Motion-Grab07-5(Delay).mp3",
+  "asset/audio/se/otologic/motion/掴む/Motion-Grab07-6(Delay).mp3",
+  "asset/audio/se/otologic/motion/掴む/Motion-Grab08-1(Gentle).mp3",
+  "asset/audio/se/otologic/motion/掴む/Motion-Grab08-2(Strong).mp3",
+  "asset/audio/se/otologic/motion/掴む/Motion-Grab08-3(Gentle).mp3",
+  "asset/audio/se/otologic/motion/掴む/Motion-Grab08-4(Strong).mp3",
+  "asset/audio/se/otologic/motion/掴む/Motion-Grab09-1(Gentle).mp3",
+  "asset/audio/se/otologic/motion/掴む/Motion-Grab09-2(Strong).mp3",
+  "asset/audio/se/otologic/motion/掴む/Motion-Grab09-3(Gentle).mp3",
+  "asset/audio/se/otologic/motion/掴む/Motion-Grab09-4(Strong).mp3",
+  "asset/audio/se/otologic/motion/震える/Motion-Tremble01-1(Fast-Loop).mp3",
+  "asset/audio/se/otologic/motion/震える/Motion-Tremble01-2(Slow-Loop).mp3",
+  "asset/audio/se/otologic/motion/震える/Motion-Tremble02-1(Short).mp3",
+  "asset/audio/se/otologic/motion/震える/Motion-Tremble02-2(Long).mp3",
+  "asset/audio/se/otologic/motion/震える/Motion-Tremble02-3(Loop).mp3",
+  "asset/audio/se/otologic/motion/震える/Motion-Tremble03-1(Short).mp3",
+  "asset/audio/se/otologic/motion/震える/Motion-Tremble03-2(Long).mp3",
+  "asset/audio/se/otologic/motion/震える/Motion-Tremble03-3(Loop).mp3",
+  "asset/audio/se/otologic/motion/震える/Motion-Tremble04-1(Short).mp3",
+  "asset/audio/se/otologic/motion/震える/Motion-Tremble04-2(Long).mp3",
+  "asset/audio/se/otologic/motion/震える/Motion-Tremble04-3(Loop).mp3",
+  "asset/audio/se/otologic/motion/震える/Motion-Tremble01-1(Fast-Loop).mp3",
+  "asset/audio/se/otologic/motion/震える/Motion-Tremble01-2(Slow-Loop).mp3",
+  "asset/audio/se/otologic/motion/震える/Motion-Tremble02-1(Short).mp3",
+  "asset/audio/se/otologic/motion/震える/Motion-Tremble02-2(Long).mp3",
+  "asset/audio/se/otologic/motion/震える/Motion-Tremble02-3(Loop).mp3",
+  "asset/audio/se/otologic/motion/震える/Motion-Tremble03-1(Short).mp3",
+  "asset/audio/se/otologic/motion/震える/Motion-Tremble03-2(Long).mp3",
+  "asset/audio/se/otologic/motion/震える/Motion-Tremble03-3(Loop).mp3",
+  "asset/audio/se/otologic/motion/震える/Motion-Tremble04-1(Short).mp3",
+  "asset/audio/se/otologic/motion/震える/Motion-Tremble04-2(Long).mp3",
+  "asset/audio/se/otologic/motion/震える/Motion-Tremble04-3(Loop).mp3",
+  "asset/audio/se/otologic/attack/打撃/Hit-Block01-1.mp3",
+  "asset/audio/se/otologic/attack/打撃/Hit-Block01-2.mp3",
+  "asset/audio/se/otologic/attack/打撃/Hit-Block02-1(High).mp3",
+  "asset/audio/se/otologic/attack/打撃/Hit-Block02-2(Low).mp3",
+  "asset/audio/se/otologic/attack/打撃/Hit-Block02-3(High).mp3",
+  "asset/audio/se/otologic/attack/打撃/Hit-Block02-4(Low).mp3",
+  "asset/audio/se/otologic/attack/打撃/Hit-Punch01-1.mp3",
+  "asset/audio/se/otologic/attack/打撃/Hit-Punch01-2.mp3",
+  "asset/audio/se/otologic/attack/打撃/Hit-Punch02-1(Dry).mp3",
+  "asset/audio/se/otologic/attack/打撃/Hit-Punch02-2(Dry).mp3",
+  "asset/audio/se/otologic/attack/打撃/Hit-Punch02-3(Dry).mp3",
+  "asset/audio/se/otologic/attack/打撃/Hit-Punch02-4(Dry).mp3",
+  "asset/audio/se/otologic/attack/打撃/Hit-Punch02-5(Delay).mp3",
+  "asset/audio/se/otologic/attack/打撃/Hit-Punch02-6(Delay).mp3",
+  "asset/audio/se/otologic/attack/打撃/Hit-Punch03-1(Dry).mp3",
+  "asset/audio/se/otologic/attack/打撃/Hit-Punch03-2(Dry).mp3",
+  "asset/audio/se/otologic/attack/打撃/Hit-Punch03-3(Dry).mp3",
+  "asset/audio/se/otologic/attack/打撃/Hit-Punch03-4(Delay).mp3",
+  "asset/audio/se/otologic/attack/打撃/Hit-Punch03-5(Reverb).mp3",
+  "asset/audio/se/otologic/attack/打撃/Hit-Punch04-1(Dry).mp3",
+  "asset/audio/se/otologic/attack/打撃/Hit-Punch04-2(Dry).mp3",
+  "asset/audio/se/otologic/attack/打撃/Hit-Punch04-3(Dry).mp3",
+  "asset/audio/se/otologic/attack/打撃/Hit-Punch04-4(Dry).mp3",
+  "asset/audio/se/otologic/attack/打撃/Hit-Punch04-5(Reverb).mp3",
+  "asset/audio/se/otologic/attack/打撃/Hit-Punch04-6(Delay).mp3",
+  "asset/audio/se/otologic/attack/打撃/Hit-Punch05-1(Dry).mp3",
+  "asset/audio/se/otologic/attack/打撃/Hit-Punch05-2(Dry).mp3",
+  "asset/audio/se/otologic/attack/打撃/Hit-Punch05-3(Dry).mp3",
+  "asset/audio/se/otologic/attack/打撃/Hit-Punch05-4(Dry).mp3",
+  "asset/audio/se/otologic/attack/打撃/Hit-Punch05-5(Reverb).mp3",
+  "asset/audio/se/otologic/attack/打撃/Hit-Punch05-6(Delay).mp3",
+  "asset/audio/se/otologic/attack/打撃/Hit-Punch06-1(Dry).mp3",
+  "asset/audio/se/otologic/attack/打撃/Hit-Punch06-2(Dry).mp3",
+  "asset/audio/se/otologic/attack/打撃/Hit-Punch06-3(Dry).mp3",
+  "asset/audio/se/otologic/attack/打撃/Hit-Punch06-4(Dry).mp3",
+  "asset/audio/se/otologic/attack/打撃/Hit-Punch06-5(Reverb).mp3",
+  "asset/audio/se/otologic/attack/打撃/Hit-Punch06-6(Delay).mp3",
+  "asset/audio/se/otologic/attack/打撃/Hit-Punch07-1(Dry).mp3",
+  "asset/audio/se/otologic/attack/打撃/Hit-Punch07-2(Dry).mp3",
+  "asset/audio/se/otologic/attack/打撃/Hit-Punch07-3(Reverb).mp3",
+  "asset/audio/se/otologic/attack/打撃/Hit-Punch07-4(Reverb).mp3",
+  "asset/audio/se/otologic/attack/打撃/Hit-Punch07-5(Delay).mp3",
+  "asset/audio/se/otologic/attack/打撃/Hit-Punch07-6(Delay).mp3",
+  "asset/audio/se/otologic/attack/打撃/Hit-Punch08-1(High).mp3",
+  "asset/audio/se/otologic/attack/打撃/Hit-Punch08-2(Low).mp3",
+  "asset/audio/se/otologic/attack/打撃/Hit-Punch08-3(High).mp3",
+  "asset/audio/se/otologic/attack/打撃/Hit-Punch08-4(Low).mp3",
+  "asset/audio/se/otologic/attack/打撃/Hit-Punch08-5(High-Delay).mp3",
+  "asset/audio/se/otologic/attack/打撃/Hit-Punch08-6(Low-Delay).mp3",
+  "asset/audio/se/otologic/attack/打撃/Hit-Punch08-7(High-Reverb).mp3",
+  "asset/audio/se/otologic/attack/打撃/Hit-Punch08-8(Low-Reverb).mp3",
+  "asset/audio/se/otologic/attack/打撃/Hit-Punch09-1(Low).mp3",
+  "asset/audio/se/otologic/attack/打撃/Hit-Punch09-2(High).mp3",
+  "asset/audio/se/otologic/attack/打撃/Hit-Punch09-3(Low).mp3",
+  "asset/audio/se/otologic/attack/打撃/Hit-Punch09-4(High).mp3",
+  "asset/audio/se/otologic/attack/打撃/Hit-Punch09-5(Low-Reverb).mp3",
+  "asset/audio/se/otologic/attack/打撃/Hit-Punch09-6(High-Reverb).mp3",
+  "asset/audio/se/otologic/attack/打撃/Hit-Punch09-7(Low-Delay).mp3",
+  "asset/audio/se/otologic/attack/打撃/Hit-Punch09-8(High-Delay).mp3",
+  "asset/audio/se/otologic/attack/打撃/Hit-Slap01-1(Dry).mp3",
+  "asset/audio/se/otologic/attack/打撃/Hit-Slap01-2(Dry).mp3",
+  "asset/audio/se/otologic/attack/打撃/Hit-Slap01-3(Dry).mp3",
+  "asset/audio/se/otologic/attack/打撃/Hit-Slap01-4(Dry).mp3",
+  "asset/audio/se/otologic/attack/打撃/Hit-Slap01-5(Reverb).mp3",
+  "asset/audio/se/otologic/attack/打撃/Hit-Slap01-6(Delay).mp3",
+  "asset/audio/se/otologic/attack/打撃/Hit-Slap02-1(Short).mp3",
+  "asset/audio/se/otologic/attack/打撃/Hit-Slap02-2(Long).mp3",
+  "asset/audio/se/otologic/attack/打撃/Hit-Slap02-3(Short).mp3",
+  "asset/audio/se/otologic/attack/打撃/Hit-Slap02-4(Long).mp3",
+  "asset/audio/se/otologic/attack/打撃/Hit-Slap02-5(Short-Delay).mp3",
+  "asset/audio/se/otologic/attack/打撃/Hit-Slap02-6(Long-Delay).mp3",
+  "asset/audio/se/otologic/attack/打撃/Hit-Slap02-7(Short-Reverb).mp3",
+  "asset/audio/se/otologic/attack/打撃/Hit-Slap02-8(Long-Reverb).mp3",
+  "asset/audio/se/otologic/attack/打撃/Hit-Slap03-1(Dry).mp3",
+  "asset/audio/se/otologic/attack/打撃/Hit-Slap03-2(Dry).mp3",
+  "asset/audio/se/otologic/attack/打撃/Hit-Slap03-3(Dry).mp3",
+  "asset/audio/se/otologic/attack/打撃/Hit-Slap03-4(Reverb).mp3",
+  "asset/audio/se/otologic/attack/打撃/Hit-Slap03-5(Delay).mp3",
+  "asset/audio/se/otologic/attack/打撃/Hit-Slap04-1(Dry).mp3",
+  "asset/audio/se/otologic/attack/打撃/Hit-Slap04-2(Dry).mp3",
+  "asset/audio/se/otologic/attack/打撃/Hit-Slap04-3(Dry).mp3",
+  "asset/audio/se/otologic/attack/打撃/Hit-Slap04-4(Delay).mp3",
+  "asset/audio/se/otologic/attack/打撃/Hit-Slap04-5(Reverb).mp3",
+  "asset/audio/se/otologic/attack/打撃/Hit-Block01-1.mp3",
+  "asset/audio/se/otologic/attack/打撃/Hit-Block01-2.mp3",
+  "asset/audio/se/otologic/attack/打撃/Hit-Block02-1(High).mp3",
+  "asset/audio/se/otologic/attack/打撃/Hit-Block02-2(Low).mp3",
+  "asset/audio/se/otologic/attack/打撃/Hit-Block02-3(High).mp3",
+  "asset/audio/se/otologic/attack/打撃/Hit-Block02-4(Low).mp3",
+  "asset/audio/se/otologic/attack/打撃/Hit-Punch01-1.mp3",
+  "asset/audio/se/otologic/attack/打撃/Hit-Punch01-2.mp3",
+  "asset/audio/se/otologic/attack/打撃/Hit-Punch02-1(Dry).mp3",
+  "asset/audio/se/otologic/attack/打撃/Hit-Punch02-2(Dry).mp3",
+  "asset/audio/se/otologic/attack/打撃/Hit-Punch02-3(Dry).mp3",
+  "asset/audio/se/otologic/attack/打撃/Hit-Punch02-4(Dry).mp3",
+  "asset/audio/se/otologic/attack/打撃/Hit-Punch02-5(Delay).mp3",
+  "asset/audio/se/otologic/attack/打撃/Hit-Punch02-6(Delay).mp3",
+  "asset/audio/se/otologic/attack/打撃/Hit-Punch03-1(Dry).mp3",
+  "asset/audio/se/otologic/attack/打撃/Hit-Punch03-2(Dry).mp3",
+  "asset/audio/se/otologic/attack/打撃/Hit-Punch03-3(Dry).mp3",
+  "asset/audio/se/otologic/attack/打撃/Hit-Punch03-4(Delay).mp3",
+  "asset/audio/se/otologic/attack/打撃/Hit-Punch03-5(Reverb).mp3",
+  "asset/audio/se/otologic/attack/打撃/Hit-Punch04-1(Dry).mp3",
+  "asset/audio/se/otologic/attack/打撃/Hit-Punch04-2(Dry).mp3",
+  "asset/audio/se/otologic/attack/打撃/Hit-Punch04-3(Dry).mp3",
+  "asset/audio/se/otologic/attack/打撃/Hit-Punch04-4(Dry).mp3",
+  "asset/audio/se/otologic/attack/打撃/Hit-Punch04-5(Reverb).mp3",
+  "asset/audio/se/otologic/attack/打撃/Hit-Punch04-6(Delay).mp3",
+  "asset/audio/se/otologic/attack/打撃/Hit-Punch05-1(Dry).mp3",
+  "asset/audio/se/otologic/attack/打撃/Hit-Punch05-2(Dry).mp3",
+  "asset/audio/se/otologic/attack/打撃/Hit-Punch05-3(Dry).mp3",
+  "asset/audio/se/otologic/attack/打撃/Hit-Punch05-4(Dry).mp3",
+  "asset/audio/se/otologic/attack/打撃/Hit-Punch05-5(Reverb).mp3",
+  "asset/audio/se/otologic/attack/打撃/Hit-Punch05-6(Delay).mp3",
+  "asset/audio/se/otologic/attack/打撃/Hit-Punch06-1(Dry).mp3",
+  "asset/audio/se/otologic/attack/打撃/Hit-Punch06-2(Dry).mp3",
+  "asset/audio/se/otologic/attack/打撃/Hit-Punch06-3(Dry).mp3",
+  "asset/audio/se/otologic/attack/打撃/Hit-Punch06-4(Dry).mp3",
+  "asset/audio/se/otologic/attack/打撃/Hit-Punch06-5(Reverb).mp3",
+  "asset/audio/se/otologic/attack/打撃/Hit-Punch06-6(Delay).mp3",
+  "asset/audio/se/otologic/attack/打撃/Hit-Punch07-1(Dry).mp3",
+  "asset/audio/se/otologic/attack/打撃/Hit-Punch07-2(Dry).mp3",
+  "asset/audio/se/otologic/attack/打撃/Hit-Punch07-3(Reverb).mp3",
+  "asset/audio/se/otologic/attack/打撃/Hit-Punch07-4(Reverb).mp3",
+  "asset/audio/se/otologic/attack/打撃/Hit-Punch07-5(Delay).mp3",
+  "asset/audio/se/otologic/attack/打撃/Hit-Punch07-6(Delay).mp3",
+  "asset/audio/se/otologic/attack/打撃/Hit-Punch08-1(High).mp3",
+  "asset/audio/se/otologic/attack/打撃/Hit-Punch08-2(Low).mp3",
+  "asset/audio/se/otologic/attack/打撃/Hit-Punch08-3(High).mp3",
+  "asset/audio/se/otologic/attack/打撃/Hit-Punch08-4(Low).mp3",
+  "asset/audio/se/otologic/attack/打撃/Hit-Punch08-5(High-Delay).mp3",
+  "asset/audio/se/otologic/attack/打撃/Hit-Punch08-6(Low-Delay).mp3",
+  "asset/audio/se/otologic/attack/打撃/Hit-Punch08-7(High-Reverb).mp3",
+  "asset/audio/se/otologic/attack/打撃/Hit-Punch08-8(Low-Reverb).mp3",
+  "asset/audio/se/otologic/attack/打撃/Hit-Punch09-1(Low).mp3",
+  "asset/audio/se/otologic/attack/打撃/Hit-Punch09-2(High).mp3",
+  "asset/audio/se/otologic/attack/打撃/Hit-Punch09-3(Low).mp3",
+  "asset/audio/se/otologic/attack/打撃/Hit-Punch09-4(High).mp3",
+  "asset/audio/se/otologic/attack/打撃/Hit-Punch09-5(Low-Reverb).mp3",
+  "asset/audio/se/otologic/attack/打撃/Hit-Punch09-6(High-Reverb).mp3",
+  "asset/audio/se/otologic/attack/打撃/Hit-Punch09-7(Low-Delay).mp3",
+  "asset/audio/se/otologic/attack/打撃/Hit-Punch09-8(High-Delay).mp3",
+  "asset/audio/se/otologic/attack/打撃/Hit-Slap01-1(Dry).mp3",
+  "asset/audio/se/otologic/attack/打撃/Hit-Slap01-2(Dry).mp3",
+  "asset/audio/se/otologic/attack/打撃/Hit-Slap01-3(Dry).mp3",
+  "asset/audio/se/otologic/attack/打撃/Hit-Slap01-4(Dry).mp3",
+  "asset/audio/se/otologic/attack/打撃/Hit-Slap01-5(Reverb).mp3",
+  "asset/audio/se/otologic/attack/打撃/Hit-Slap01-6(Delay).mp3",
+  "asset/audio/se/otologic/attack/打撃/Hit-Slap02-1(Short).mp3",
+  "asset/audio/se/otologic/attack/打撃/Hit-Slap02-2(Long).mp3",
+  "asset/audio/se/otologic/attack/打撃/Hit-Slap02-3(Short).mp3",
+  "asset/audio/se/otologic/attack/打撃/Hit-Slap02-4(Long).mp3",
+  "asset/audio/se/otologic/attack/打撃/Hit-Slap02-5(Short-Delay).mp3",
+  "asset/audio/se/otologic/attack/打撃/Hit-Slap02-6(Long-Delay).mp3",
+  "asset/audio/se/otologic/attack/打撃/Hit-Slap02-7(Short-Reverb).mp3",
+  "asset/audio/se/otologic/attack/打撃/Hit-Slap02-8(Long-Reverb).mp3",
+  "asset/audio/se/otologic/attack/打撃/Hit-Slap03-1(Dry).mp3",
+  "asset/audio/se/otologic/attack/打撃/Hit-Slap03-2(Dry).mp3",
+  "asset/audio/se/otologic/attack/打撃/Hit-Slap03-3(Dry).mp3",
+  "asset/audio/se/otologic/attack/打撃/Hit-Slap03-4(Reverb).mp3",
+  "asset/audio/se/otologic/attack/打撃/Hit-Slap03-5(Delay).mp3",
+  "asset/audio/se/otologic/attack/打撃/Hit-Slap04-1(Dry).mp3",
+  "asset/audio/se/otologic/attack/打撃/Hit-Slap04-2(Dry).mp3",
+  "asset/audio/se/otologic/attack/打撃/Hit-Slap04-3(Dry).mp3",
+  "asset/audio/se/otologic/attack/打撃/Hit-Slap04-4(Delay).mp3",
+  "asset/audio/se/otologic/attack/打撃/Hit-Slap04-5(Reverb).mp3",
+  "asset/audio/se/otologic/attack/斬る/Cut01-1.mp3",
+  "asset/audio/se/otologic/attack/斬る/Cut01-2.mp3",
+  "asset/audio/se/otologic/attack/斬る/Cut01-3.mp3",
+  "asset/audio/se/otologic/attack/斬る/Cut02-1.mp3",
+  "asset/audio/se/otologic/attack/斬る/Cut02-2.mp3",
+  "asset/audio/se/otologic/attack/斬る/Cut02-3.mp3",
+  "asset/audio/se/otologic/attack/斬る/Cut02-4.mp3",
+  "asset/audio/se/otologic/attack/斬る/Cut03-1.mp3",
+  "asset/audio/se/otologic/attack/斬る/Cut03-2.mp3",
+  "asset/audio/se/otologic/attack/斬る/Cut03-3.mp3",
+  "asset/audio/se/otologic/attack/斬る/Cut04-1.mp3",
+  "asset/audio/se/otologic/attack/斬る/Cut04-2.mp3",
+  "asset/audio/se/otologic/attack/斬る/Cut04-3.mp3",
+  "asset/audio/se/otologic/attack/斬る/Cut04-4.mp3",
+  "asset/audio/se/otologic/attack/斬る/Cut01-1.mp3",
+  "asset/audio/se/otologic/attack/斬る/Cut01-2.mp3",
+  "asset/audio/se/otologic/attack/斬る/Cut01-3.mp3",
+  "asset/audio/se/otologic/attack/斬る/Cut02-1.mp3",
+  "asset/audio/se/otologic/attack/斬る/Cut02-2.mp3",
+  "asset/audio/se/otologic/attack/斬る/Cut02-3.mp3",
+  "asset/audio/se/otologic/attack/斬る/Cut02-4.mp3",
+  "asset/audio/se/otologic/attack/斬る/Cut03-1.mp3",
+  "asset/audio/se/otologic/attack/斬る/Cut03-2.mp3",
+  "asset/audio/se/otologic/attack/斬る/Cut03-3.mp3",
+  "asset/audio/se/otologic/attack/斬る/Cut04-1.mp3",
+  "asset/audio/se/otologic/attack/斬る/Cut04-2.mp3",
+  "asset/audio/se/otologic/attack/斬る/Cut04-3.mp3",
+  "asset/audio/se/otologic/attack/斬る/Cut04-4.mp3",
+  "asset/audio/se/otologic/attack/爆発/Explosion01-1(Short).mp3",
+  "asset/audio/se/otologic/attack/爆発/Explosion01-2(Long).mp3",
+  "asset/audio/se/otologic/attack/爆発/Explosion02-1(Long).mp3",
+  "asset/audio/se/otologic/attack/爆発/Explosion02-2(Short).mp3",
+  "asset/audio/se/otologic/attack/爆発/Explosion03-1(Long).mp3",
+  "asset/audio/se/otologic/attack/爆発/Explosion03-2(Short).mp3",
+  "asset/audio/se/otologic/attack/爆発/Explosion04-1(Short).mp3",
+  "asset/audio/se/otologic/attack/爆発/Explosion04-2(Long).mp3",
+  "asset/audio/se/otologic/attack/爆発/Explosion05-1(Short).mp3",
+  "asset/audio/se/otologic/attack/爆発/Explosion05-2(Long).mp3",
+  "asset/audio/se/otologic/attack/爆発/Explosion06-1(Long).mp3",
+  "asset/audio/se/otologic/attack/爆発/Explosion06-2(Short).mp3",
+  "asset/audio/se/otologic/attack/爆発/Explosion06-3(Short-Close).mp3",
+  "asset/audio/se/otologic/attack/爆発/Explosion06-4(Long-Far).mp3",
+  "asset/audio/se/otologic/attack/爆発/Explosion07-1(Dry).mp3",
+  "asset/audio/se/otologic/attack/爆発/Explosion07-2(Close).mp3",
+  "asset/audio/se/otologic/attack/爆発/Explosion07-3(Far).mp3",
+  "asset/audio/se/otologic/attack/爆発/Explosion08-1(Long).mp3",
+  "asset/audio/se/otologic/attack/爆発/Explosion08-2(Short).mp3",
+  "asset/audio/se/otologic/attack/爆発/Explosion08-3(Long-Close).mp3",
+  "asset/audio/se/otologic/attack/爆発/Explosion01-1(Short).mp3",
+  "asset/audio/se/otologic/attack/爆発/Explosion01-2(Long).mp3",
+  "asset/audio/se/otologic/attack/爆発/Explosion02-1(Long).mp3",
+  "asset/audio/se/otologic/attack/爆発/Explosion02-2(Short).mp3",
+  "asset/audio/se/otologic/attack/爆発/Explosion03-1(Long).mp3",
+  "asset/audio/se/otologic/attack/爆発/Explosion03-2(Short).mp3",
+  "asset/audio/se/otologic/attack/爆発/Explosion04-1(Short).mp3",
+  "asset/audio/se/otologic/attack/爆発/Explosion04-2(Long).mp3",
+  "asset/audio/se/otologic/attack/爆発/Explosion05-1(Short).mp3",
+  "asset/audio/se/otologic/attack/爆発/Explosion05-2(Long).mp3",
+  "asset/audio/se/otologic/attack/爆発/Explosion06-1(Long).mp3",
+  "asset/audio/se/otologic/attack/爆発/Explosion06-2(Short).mp3",
+  "asset/audio/se/otologic/attack/爆発/Explosion06-3(Short-Close).mp3",
+  "asset/audio/se/otologic/attack/爆発/Explosion06-4(Long-Far).mp3",
+  "asset/audio/se/otologic/attack/爆発/Explosion07-1(Dry).mp3",
+  "asset/audio/se/otologic/attack/爆発/Explosion07-2(Close).mp3",
+  "asset/audio/se/otologic/attack/爆発/Explosion07-3(Far).mp3",
+  "asset/audio/se/otologic/attack/爆発/Explosion08-1(Long).mp3",
+  "asset/audio/se/otologic/attack/爆発/Explosion08-2(Short).mp3",
+  "asset/audio/se/otologic/attack/爆発/Explosion08-3(Long-Close).mp3",
+  "asset/audio/se/otologic/attack/銃火器/Cannon01-1.mp3",
+  "asset/audio/se/otologic/attack/銃火器/Cannon01-2.mp3",
+  "asset/audio/se/otologic/attack/銃火器/Cannon01-3.mp3",
+  "asset/audio/se/otologic/attack/銃火器/Cannon01-4.mp3",
+  "asset/audio/se/otologic/attack/銃火器/Cannon01-5.mp3",
+  "asset/audio/se/otologic/attack/銃火器/Cannon01-6.mp3",
+  "asset/audio/se/otologic/attack/銃火器/Gunshot01-1.mp3",
+  "asset/audio/se/otologic/attack/銃火器/Gunshot01-2.mp3",
+  "asset/audio/se/otologic/attack/銃火器/Gunshot01-3.mp3",
+  "asset/audio/se/otologic/attack/銃火器/Gunshot01-4.mp3",
+  "asset/audio/se/otologic/attack/銃火器/Cannon01-1.mp3",
+  "asset/audio/se/otologic/attack/銃火器/Cannon01-2.mp3",
+  "asset/audio/se/otologic/attack/銃火器/Cannon01-3.mp3",
+  "asset/audio/se/otologic/attack/銃火器/Cannon01-4.mp3",
+  "asset/audio/se/otologic/attack/銃火器/Cannon01-5.mp3",
+  "asset/audio/se/otologic/attack/銃火器/Cannon01-6.mp3",
+  "asset/audio/se/otologic/attack/銃火器/Gunshot01-1.mp3",
+  "asset/audio/se/otologic/attack/銃火器/Gunshot01-2.mp3",
+  "asset/audio/se/otologic/attack/銃火器/Gunshot01-3.mp3",
+  "asset/audio/se/otologic/attack/銃火器/Gunshot01-4.mp3",
+  "asset/audio/se/otologic/attack/電撃・ビリビリ/Electric_Shock01-1(Long).mp3",
+  "asset/audio/se/otologic/attack/電撃・ビリビリ/Electric_Shock01-2(Mid).mp3",
+  "asset/audio/se/otologic/attack/電撃・ビリビリ/Electric_Shock01-3(Short).mp3",
+  "asset/audio/se/otologic/attack/電撃・ビリビリ/Electric_Shock02-1(Short).mp3",
+  "asset/audio/se/otologic/attack/電撃・ビリビリ/Electric_Shock02-2(Long).mp3",
+  "asset/audio/se/otologic/attack/電撃・ビリビリ/Electric_Shock02-3(Reverb-Short).mp3",
+  "asset/audio/se/otologic/attack/電撃・ビリビリ/Electric_Shock02-4(Reverb-Long).mp3",
+  "asset/audio/se/otologic/attack/電撃・ビリビリ/Electric_Shock03-1(Timbre1-Short).mp3",
+  "asset/audio/se/otologic/attack/電撃・ビリビリ/Electric_Shock03-2(Timbre1-Long).mp3",
+  "asset/audio/se/otologic/attack/電撃・ビリビリ/Electric_Shock03-3(Timbre2-Short).mp3",
+  "asset/audio/se/otologic/attack/電撃・ビリビリ/Electric_Shock03-4(Timbre2-Long).mp3",
+  "asset/audio/se/otologic/attack/電撃・ビリビリ/Electric_Shock03-5(Timbre3-Short).mp3",
+  "asset/audio/se/otologic/attack/電撃・ビリビリ/Electric_Shock03-6(Timbre3-Long).mp3",
+  "asset/audio/se/otologic/attack/電撃・ビリビリ/Electric_Shock04-1(Mid).mp3",
+  "asset/audio/se/otologic/attack/電撃・ビリビリ/Electric_Shock04-2(Long).mp3",
+  "asset/audio/se/otologic/attack/電撃・ビリビリ/Electric_Shock04-3(Short).mp3",
+  "asset/audio/se/otologic/attack/電撃・ビリビリ/Electric_Shock05-1(Long).mp3",
+  "asset/audio/se/otologic/attack/電撃・ビリビリ/Electric_Shock05-2(Mid).mp3",
+  "asset/audio/se/otologic/attack/電撃・ビリビリ/Electric_Shock05-3(Short).mp3",
+  "asset/audio/se/otologic/attack/電撃・ビリビリ/Electric_Shock06-1(Short).mp3",
+  "asset/audio/se/otologic/attack/電撃・ビリビリ/Electric_Shock06-2(Mid).mp3",
+  "asset/audio/se/otologic/attack/電撃・ビリビリ/Electric_Shock06-3(Long).mp3",
+  "asset/audio/se/otologic/attack/電撃・ビリビリ/Electric_Shock01-1(Long).mp3",
+  "asset/audio/se/otologic/attack/電撃・ビリビリ/Electric_Shock01-2(Mid).mp3",
+  "asset/audio/se/otologic/attack/電撃・ビリビリ/Electric_Shock01-3(Short).mp3",
+  "asset/audio/se/otologic/attack/電撃・ビリビリ/Electric_Shock02-1(Short).mp3",
+  "asset/audio/se/otologic/attack/電撃・ビリビリ/Electric_Shock02-2(Long).mp3",
+  "asset/audio/se/otologic/attack/電撃・ビリビリ/Electric_Shock02-3(Reverb-Short).mp3",
+  "asset/audio/se/otologic/attack/電撃・ビリビリ/Electric_Shock02-4(Reverb-Long).mp3",
+  "asset/audio/se/otologic/attack/電撃・ビリビリ/Electric_Shock03-1(Timbre1-Short).mp3",
+  "asset/audio/se/otologic/attack/電撃・ビリビリ/Electric_Shock03-2(Timbre1-Long).mp3",
+  "asset/audio/se/otologic/attack/電撃・ビリビリ/Electric_Shock03-3(Timbre2-Short).mp3",
+  "asset/audio/se/otologic/attack/電撃・ビリビリ/Electric_Shock03-4(Timbre2-Long).mp3",
+  "asset/audio/se/otologic/attack/電撃・ビリビリ/Electric_Shock03-5(Timbre3-Short).mp3",
+  "asset/audio/se/otologic/attack/電撃・ビリビリ/Electric_Shock03-6(Timbre3-Long).mp3",
+  "asset/audio/se/otologic/attack/電撃・ビリビリ/Electric_Shock04-1(Mid).mp3",
+  "asset/audio/se/otologic/attack/電撃・ビリビリ/Electric_Shock04-2(Long).mp3",
+  "asset/audio/se/otologic/attack/電撃・ビリビリ/Electric_Shock04-3(Short).mp3",
+  "asset/audio/se/otologic/attack/電撃・ビリビリ/Electric_Shock05-1(Long).mp3",
+  "asset/audio/se/otologic/attack/電撃・ビリビリ/Electric_Shock05-2(Mid).mp3",
+  "asset/audio/se/otologic/attack/電撃・ビリビリ/Electric_Shock05-3(Short).mp3",
+  "asset/audio/se/otologic/attack/電撃・ビリビリ/Electric_Shock06-1(Short).mp3",
+  "asset/audio/se/otologic/attack/電撃・ビリビリ/Electric_Shock06-2(Mid).mp3",
+  "asset/audio/se/otologic/attack/電撃・ビリビリ/Electric_Shock06-3(Long).mp3",
+  "asset/audio/se/otologic/attack/骨折/Fracture01-1(Dry).mp3",
+  "asset/audio/se/otologic/attack/骨折/Fracture01-2(Dry).mp3",
+  "asset/audio/se/otologic/attack/骨折/Fracture01-3(Reverb).mp3",
+  "asset/audio/se/otologic/attack/骨折/Fracture01-4(Reverb).mp3",
+  "asset/audio/se/otologic/attack/骨折/Fracture01-5(Delay).mp3",
+  "asset/audio/se/otologic/attack/骨折/Fracture01-6(Delay).mp3",
+  "asset/audio/se/otologic/attack/骨折/Fracture02-1(Dry).mp3",
+  "asset/audio/se/otologic/attack/骨折/Fracture02-2(Dry).mp3",
+  "asset/audio/se/otologic/attack/骨折/Fracture02-3(Reverb).mp3",
+  "asset/audio/se/otologic/attack/骨折/Fracture02-4(Reverb).mp3",
+  "asset/audio/se/otologic/attack/骨折/Fracture02-5(Delay).mp3",
+  "asset/audio/se/otologic/attack/骨折/Fracture02-6(Delay).mp3",
+  "asset/audio/se/otologic/attack/骨折/Fracture03-1(Dry).mp3",
+  "asset/audio/se/otologic/attack/骨折/Fracture03-2(Reverb).mp3",
+  "asset/audio/se/otologic/attack/骨折/Fracture03-3(Delay).mp3",
+  "asset/audio/se/otologic/attack/骨折/Fracture01-1(Dry).mp3",
+  "asset/audio/se/otologic/attack/骨折/Fracture01-2(Dry).mp3",
+  "asset/audio/se/otologic/attack/骨折/Fracture01-3(Reverb).mp3",
+  "asset/audio/se/otologic/attack/骨折/Fracture01-4(Reverb).mp3",
+  "asset/audio/se/otologic/attack/骨折/Fracture01-5(Delay).mp3",
+  "asset/audio/se/otologic/attack/骨折/Fracture01-6(Delay).mp3",
+  "asset/audio/se/otologic/attack/骨折/Fracture02-1(Dry).mp3",
+  "asset/audio/se/otologic/attack/骨折/Fracture02-2(Dry).mp3",
+  "asset/audio/se/otologic/attack/骨折/Fracture02-3(Reverb).mp3",
+  "asset/audio/se/otologic/attack/骨折/Fracture02-4(Reverb).mp3",
+  "asset/audio/se/otologic/attack/骨折/Fracture02-5(Delay).mp3",
+  "asset/audio/se/otologic/attack/骨折/Fracture02-6(Delay).mp3",
+  "asset/audio/se/otologic/attack/骨折/Fracture03-1(Dry).mp3",
+  "asset/audio/se/otologic/attack/骨折/Fracture03-2(Reverb).mp3",
+  "asset/audio/se/otologic/attack/骨折/Fracture03-3(Delay).mp3"
+ ],
+ "failures": [],
+ "non_mp3": [],
+ "duplicates": [
+  {
+   "path": "asset/audio/se/otologic/motion/スイング/Motion-Swish01-01.mp3",
+   "same_as": "asset/audio/se/otologic/motion/スイング/Motion-Swish01-01.mp3"
+  },
+  {
+   "path": "asset/audio/se/otologic/motion/スイング/Motion-Swish01-02.mp3",
+   "same_as": "asset/audio/se/otologic/motion/スイング/Motion-Swish01-02.mp3"
+  },
+  {
+   "path": "asset/audio/se/otologic/motion/スイング/Motion-Swish01-03.mp3",
+   "same_as": "asset/audio/se/otologic/motion/スイング/Motion-Swish01-03.mp3"
+  },
+  {
+   "path": "asset/audio/se/otologic/motion/スイング/Motion-Swish01-04.mp3",
+   "same_as": "asset/audio/se/otologic/motion/スイング/Motion-Swish01-04.mp3"
+  },
+  {
+   "path": "asset/audio/se/otologic/motion/スイング/Motion-Swish01-05.mp3",
+   "same_as": "asset/audio/se/otologic/motion/スイング/Motion-Swish01-05.mp3"
+  },
+  {
+   "path": "asset/audio/se/otologic/motion/スイング/Motion-Swish01-06.mp3",
+   "same_as": "asset/audio/se/otologic/motion/スイング/Motion-Swish01-06.mp3"
+  },
+  {
+   "path": "asset/audio/se/otologic/motion/スイング/Motion-Swish01-07.mp3",
+   "same_as": "asset/audio/se/otologic/motion/スイング/Motion-Swish01-07.mp3"
+  },
+  {
+   "path": "asset/audio/se/otologic/motion/スイング/Motion-Swish01-08.mp3",
+   "same_as": "asset/audio/se/otologic/motion/スイング/Motion-Swish01-08.mp3"
+  },
+  {
+   "path": "asset/audio/se/otologic/motion/スイング/Motion-Swish01-09.mp3",
+   "same_as": "asset/audio/se/otologic/motion/スイング/Motion-Swish01-09.mp3"
+  },
+  {
+   "path": "asset/audio/se/otologic/motion/スイング/Motion-Swish01-10.mp3",
+   "same_as": "asset/audio/se/otologic/motion/スイング/Motion-Swish01-10.mp3"
+  },
+  {
+   "path": "asset/audio/se/otologic/motion/スイング/Motion-Swish02-1.mp3",
+   "same_as": "asset/audio/se/otologic/motion/スイング/Motion-Swish02-1.mp3"
+  },
+  {
+   "path": "asset/audio/se/otologic/motion/スイング/Motion-Swish02-2.mp3",
+   "same_as": "asset/audio/se/otologic/motion/スイング/Motion-Swish02-2.mp3"
+  },
+  {
+   "path": "asset/audio/se/otologic/motion/スイング/Motion-Swish02-3.mp3",
+   "same_as": "asset/audio/se/otologic/motion/スイング/Motion-Swish02-3.mp3"
+  },
+  {
+   "path": "asset/audio/se/otologic/motion/スイング/Motion-Swish02-4.mp3",
+   "same_as": "asset/audio/se/otologic/motion/スイング/Motion-Swish02-4.mp3"
+  },
+  {
+   "path": "asset/audio/se/otologic/motion/スイング/Motion-Swish03-1.mp3",
+   "same_as": "asset/audio/se/otologic/motion/スイング/Motion-Swish03-1.mp3"
+  },
+  {
+   "path": "asset/audio/se/otologic/motion/スイング/Motion-Swish03-2.mp3",
+   "same_as": "asset/audio/se/otologic/motion/スイング/Motion-Swish03-2.mp3"
+  },
+  {
+   "path": "asset/audio/se/otologic/motion/スイング/Motion-Swish03-3.mp3",
+   "same_as": "asset/audio/se/otologic/motion/スイング/Motion-Swish03-3.mp3"
+  },
+  {
+   "path": "asset/audio/se/otologic/motion/スイング/Motion-Swish03-4.mp3",
+   "same_as": "asset/audio/se/otologic/motion/スイング/Motion-Swish03-4.mp3"
+  },
+  {
+   "path": "asset/audio/se/otologic/motion/スイング/Motion-Swish03-5.mp3",
+   "same_as": "asset/audio/se/otologic/motion/スイング/Motion-Swish03-5.mp3"
+  },
+  {
+   "path": "asset/audio/se/otologic/motion/スイング/Motion-Swish03-6.mp3",
+   "same_as": "asset/audio/se/otologic/motion/スイング/Motion-Swish03-6.mp3"
+  },
+  {
+   "path": "asset/audio/se/otologic/motion/スイング/Motion-Swish03-7.mp3",
+   "same_as": "asset/audio/se/otologic/motion/スイング/Motion-Swish03-7.mp3"
+  },
+  {
+   "path": "asset/audio/se/otologic/motion/スイング/Motion-Swish03-8.mp3",
+   "same_as": "asset/audio/se/otologic/motion/スイング/Motion-Swish03-8.mp3"
+  },
+  {
+   "path": "asset/audio/se/otologic/motion/スイング/Motion-Swish04-1(Single).mp3",
+   "same_as": "asset/audio/se/otologic/motion/スイング/Motion-Swish04-1(Single).mp3"
+  },
+  {
+   "path": "asset/audio/se/otologic/motion/スイング/Motion-Swish04-2(Single).mp3",
+   "same_as": "asset/audio/se/otologic/motion/スイング/Motion-Swish04-2(Single).mp3"
+  },
+  {
+   "path": "asset/audio/se/otologic/motion/スイング/Motion-Swish04-3(Single).mp3",
+   "same_as": "asset/audio/se/otologic/motion/スイング/Motion-Swish04-3(Single).mp3"
+  },
+  {
+   "path": "asset/audio/se/otologic/motion/スイング/Motion-Swish04-4(Single).mp3",
+   "same_as": "asset/audio/se/otologic/motion/スイング/Motion-Swish04-4(Single).mp3"
+  },
+  {
+   "path": "asset/audio/se/otologic/motion/スイング/Motion-Swish04-5(Single).mp3",
+   "same_as": "asset/audio/se/otologic/motion/スイング/Motion-Swish04-5(Single).mp3"
+  },
+  {
+   "path": "asset/audio/se/otologic/motion/スイング/Motion-Swish04-6(Phrase).mp3",
+   "same_as": "asset/audio/se/otologic/motion/スイング/Motion-Swish04-6(Phrase).mp3"
+  },
+  {
+   "path": "asset/audio/se/otologic/motion/スイング/Motion-Swish04-7(Phrase).mp3",
+   "same_as": "asset/audio/se/otologic/motion/スイング/Motion-Swish04-7(Phrase).mp3"
+  },
+  {
+   "path": "asset/audio/se/otologic/motion/スイング/Motion-Swish04-8(Phrase).mp3",
+   "same_as": "asset/audio/se/otologic/motion/スイング/Motion-Swish04-8(Phrase).mp3"
+  },
+  {
+   "path": "asset/audio/se/otologic/motion/スイング/Motion-Swish04-9(Phrase).mp3",
+   "same_as": "asset/audio/se/otologic/motion/スイング/Motion-Swish04-9(Phrase).mp3"
+  },
+  {
+   "path": "asset/audio/se/otologic/motion/スイング/Motion-Swish05-1.mp3",
+   "same_as": "asset/audio/se/otologic/motion/スイング/Motion-Swish05-1.mp3"
+  },
+  {
+   "path": "asset/audio/se/otologic/motion/スイング/Motion-Swish05-2.mp3",
+   "same_as": "asset/audio/se/otologic/motion/スイング/Motion-Swish05-2.mp3"
+  },
+  {
+   "path": "asset/audio/se/otologic/motion/スイング/Motion-Swish05-3.mp3",
+   "same_as": "asset/audio/se/otologic/motion/スイング/Motion-Swish05-3.mp3"
+  },
+  {
+   "path": "asset/audio/se/otologic/motion/スイング/Motion-Swish06-1.mp3",
+   "same_as": "asset/audio/se/otologic/motion/スイング/Motion-Swish06-1.mp3"
+  },
+  {
+   "path": "asset/audio/se/otologic/motion/スイング/Motion-Swish06-2.mp3",
+   "same_as": "asset/audio/se/otologic/motion/スイング/Motion-Swish06-2.mp3"
+  },
+  {
+   "path": "asset/audio/se/otologic/motion/スイング/Motion-Swish06-3.mp3",
+   "same_as": "asset/audio/se/otologic/motion/スイング/Motion-Swish06-3.mp3"
+  },
+  {
+   "path": "asset/audio/se/otologic/motion/スイング/Motion-Swish06-4.mp3",
+   "same_as": "asset/audio/se/otologic/motion/スイング/Motion-Swish06-4.mp3"
+  },
+  {
+   "path": "asset/audio/se/otologic/motion/スイング/Motion-Swish07-1.mp3",
+   "same_as": "asset/audio/se/otologic/motion/スイング/Motion-Swish07-1.mp3"
+  },
+  {
+   "path": "asset/audio/se/otologic/motion/スイング/Motion-Swish07-2.mp3",
+   "same_as": "asset/audio/se/otologic/motion/スイング/Motion-Swish07-2.mp3"
+  },
+  {
+   "path": "asset/audio/se/otologic/motion/スイング/Motion-Swish07-3.mp3",
+   "same_as": "asset/audio/se/otologic/motion/スイング/Motion-Swish07-3.mp3"
+  },
+  {
+   "path": "asset/audio/se/otologic/motion/スイング/Motion-Swish07-4.mp3",
+   "same_as": "asset/audio/se/otologic/motion/スイング/Motion-Swish07-4.mp3"
+  },
+  {
+   "path": "asset/audio/se/otologic/motion/スイング/Motion-Swish07-5.mp3",
+   "same_as": "asset/audio/se/otologic/motion/スイング/Motion-Swish07-5.mp3"
+  },
+  {
+   "path": "asset/audio/se/otologic/motion/スイング/Motion-Swish07-6.mp3",
+   "same_as": "asset/audio/se/otologic/motion/スイング/Motion-Swish07-6.mp3"
+  },
+  {
+   "path": "asset/audio/se/otologic/motion/スイング/Motion-Swish07-7.mp3",
+   "same_as": "asset/audio/se/otologic/motion/スイング/Motion-Swish07-7.mp3"
+  },
+  {
+   "path": "asset/audio/se/otologic/motion/スイング/Motion-Swish08-1(Mid-Short).mp3",
+   "same_as": "asset/audio/se/otologic/motion/スイング/Motion-Swish08-1(Mid-Short).mp3"
+  },
+  {
+   "path": "asset/audio/se/otologic/motion/スイング/Motion-Swish08-2(Low-Short).mp3",
+   "same_as": "asset/audio/se/otologic/motion/スイング/Motion-Swish08-2(Low-Short).mp3"
+  },
+  {
+   "path": "asset/audio/se/otologic/motion/スイング/Motion-Swish08-3(High-Short).mp3",
+   "same_as": "asset/audio/se/otologic/motion/スイング/Motion-Swish08-3(High-Short).mp3"
+  },
+  {
+   "path": "asset/audio/se/otologic/motion/スイング/Motion-Swish08-4(Mid-Long).mp3",
+   "same_as": "asset/audio/se/otologic/motion/スイング/Motion-Swish08-4(Mid-Long).mp3"
+  },
+  {
+   "path": "asset/audio/se/otologic/motion/スイング/Motion-Swish08-5(Low-Long).mp3",
+   "same_as": "asset/audio/se/otologic/motion/スイング/Motion-Swish08-5(Low-Long).mp3"
+  },
+  {
+   "path": "asset/audio/se/otologic/motion/スイング/Motion-Swish08-6(High-Long).mp3",
+   "same_as": "asset/audio/se/otologic/motion/スイング/Motion-Swish08-6(High-Long).mp3"
+  },
+  {
+   "path": "asset/audio/se/otologic/motion/スイング/Motion-Swish08-7(Mid-Set).mp3",
+   "same_as": "asset/audio/se/otologic/motion/スイング/Motion-Swish08-7(Mid-Set).mp3"
+  },
+  {
+   "path": "asset/audio/se/otologic/motion/スイング/Motion-Swish08-8(Low-Set).mp3",
+   "same_as": "asset/audio/se/otologic/motion/スイング/Motion-Swish08-8(Low-Set).mp3"
+  },
+  {
+   "path": "asset/audio/se/otologic/motion/スイング/Motion-Swish08-9(High-Set).mp3",
+   "same_as": "asset/audio/se/otologic/motion/スイング/Motion-Swish08-9(High-Set).mp3"
+  },
+  {
+   "path": "asset/audio/se/otologic/motion/スイング/Motion-Swish09-01(Mid-Long).mp3",
+   "same_as": "asset/audio/se/otologic/motion/スイング/Motion-Swish09-01(Mid-Long).mp3"
+  },
+  {
+   "path": "asset/audio/se/otologic/motion/スイング/Motion-Swish09-02(Mid-Mid).mp3",
+   "same_as": "asset/audio/se/otologic/motion/スイング/Motion-Swish09-02(Mid-Mid).mp3"
+  },
+  {
+   "path": "asset/audio/se/otologic/motion/スイング/Motion-Swish09-03(Mid-Short).mp3",
+   "same_as": "asset/audio/se/otologic/motion/スイング/Motion-Swish09-03(Mid-Short).mp3"
+  },
+  {
+   "path": "asset/audio/se/otologic/motion/スイング/Motion-Swish09-04(Mid-Single).mp3",
+   "same_as": "asset/audio/se/otologic/motion/スイング/Motion-Swish09-04(Mid-Single).mp3"
+  },
+  {
+   "path": "asset/audio/se/otologic/motion/スイング/Motion-Swish09-05(High-Long).mp3",
+   "same_as": "asset/audio/se/otologic/motion/スイング/Motion-Swish09-05(High-Long).mp3"
+  },
+  {
+   "path": "asset/audio/se/otologic/motion/スイング/Motion-Swish09-06(High-Mid).mp3",
+   "same_as": "asset/audio/se/otologic/motion/スイング/Motion-Swish09-06(High-Mid).mp3"
+  },
+  {
+   "path": "asset/audio/se/otologic/motion/スイング/Motion-Swish09-07(High-Short).mp3",
+   "same_as": "asset/audio/se/otologic/motion/スイング/Motion-Swish09-07(High-Short).mp3"
+  },
+  {
+   "path": "asset/audio/se/otologic/motion/スイング/Motion-Swish09-08(High-Single).mp3",
+   "same_as": "asset/audio/se/otologic/motion/スイング/Motion-Swish09-08(High-Single).mp3"
+  },
+  {
+   "path": "asset/audio/se/otologic/motion/スイング/Motion-Swish09-09(Low-Long).mp3",
+   "same_as": "asset/audio/se/otologic/motion/スイング/Motion-Swish09-09(Low-Long).mp3"
+  },
+  {
+   "path": "asset/audio/se/otologic/motion/スイング/Motion-Swish09-10(Low-Mid).mp3",
+   "same_as": "asset/audio/se/otologic/motion/スイング/Motion-Swish09-10(Low-Mid).mp3"
+  },
+  {
+   "path": "asset/audio/se/otologic/motion/スイング/Motion-Swish09-11(Low-Short).mp3",
+   "same_as": "asset/audio/se/otologic/motion/スイング/Motion-Swish09-11(Low-Short).mp3"
+  },
+  {
+   "path": "asset/audio/se/otologic/motion/スイング/Motion-Swish09-12(Low-Single).mp3",
+   "same_as": "asset/audio/se/otologic/motion/スイング/Motion-Swish09-12(Low-Single).mp3"
+  },
+  {
+   "path": "asset/audio/se/otologic/motion/スピード線/Motion-Speed_Lines01-1(Long).mp3",
+   "same_as": "asset/audio/se/otologic/motion/スピード線/Motion-Speed_Lines01-1(Long).mp3"
+  },
+  {
+   "path": "asset/audio/se/otologic/motion/スピード線/Motion-Speed_Lines01-2(Mid).mp3",
+   "same_as": "asset/audio/se/otologic/motion/スピード線/Motion-Speed_Lines01-2(Mid).mp3"
+  },
+  {
+   "path": "asset/audio/se/otologic/motion/スピード線/Motion-Speed_Lines01-3(Short).mp3",
+   "same_as": "asset/audio/se/otologic/motion/スピード線/Motion-Speed_Lines01-3(Short).mp3"
+  },
+  {
+   "path": "asset/audio/se/otologic/motion/スピード線/Motion-Speed_Lines01-4(Long-Delay).mp3",
+   "same_as": "asset/audio/se/otologic/motion/スピード線/Motion-Speed_Lines01-4(Long-Delay).mp3"
+  },
+  {
+   "path": "asset/audio/se/otologic/motion/スピード線/Motion-Speed_Lines02-1(Dry).mp3",
+   "same_as": "asset/audio/se/otologic/motion/スピード線/Motion-Speed_Lines02-1(Dry).mp3"
+  },
+  {
+   "path": "asset/audio/se/otologic/motion/スピード線/Motion-Speed_Lines02-2(Delay).mp3",
+   "same_as": "asset/audio/se/otologic/motion/スピード線/Motion-Speed_Lines02-2(Delay).mp3"
+  },
+  {
+   "path": "asset/audio/se/otologic/motion/スピード線/Motion-Speed_Lines03-1(Long-Delay).mp3",
+   "same_as": "asset/audio/se/otologic/motion/スピード線/Motion-Speed_Lines03-1(Long-Delay).mp3"
+  },
+  {
+   "path": "asset/audio/se/otologic/motion/スピード線/Motion-Speed_Lines03-2(Long).mp3",
+   "same_as": "asset/audio/se/otologic/motion/スピード線/Motion-Speed_Lines03-2(Long).mp3"
+  },
+  {
+   "path": "asset/audio/se/otologic/motion/スピード線/Motion-Speed_Lines03-3(Short).mp3",
+   "same_as": "asset/audio/se/otologic/motion/スピード線/Motion-Speed_Lines03-3(Short).mp3"
+  },
+  {
+   "path": "asset/audio/se/otologic/motion/スピード線/Motion-Speed_Lines04-1(Mid).mp3",
+   "same_as": "asset/audio/se/otologic/motion/スピード線/Motion-Speed_Lines04-1(Mid).mp3"
+  },
+  {
+   "path": "asset/audio/se/otologic/motion/スピード線/Motion-Speed_Lines04-2(Long).mp3",
+   "same_as": "asset/audio/se/otologic/motion/スピード線/Motion-Speed_Lines04-2(Long).mp3"
+  },
+  {
+   "path": "asset/audio/se/otologic/motion/スピード線/Motion-Speed_Lines04-3(Short).mp3",
+   "same_as": "asset/audio/se/otologic/motion/スピード線/Motion-Speed_Lines04-3(Short).mp3"
+  },
+  {
+   "path": "asset/audio/se/otologic/motion/スピード線/Motion-Speed_Lines04-4(Short).mp3",
+   "same_as": "asset/audio/se/otologic/motion/スピード線/Motion-Speed_Lines04-4(Short).mp3"
+  },
+  {
+   "path": "asset/audio/se/otologic/motion/スピード線/Motion-Speed_Lines05-1(Low-Short).mp3",
+   "same_as": "asset/audio/se/otologic/motion/スピード線/Motion-Speed_Lines05-1(Low-Short).mp3"
+  },
+  {
+   "path": "asset/audio/se/otologic/motion/スピード線/Motion-Speed_Lines05-2(Low-Long).mp3",
+   "same_as": "asset/audio/se/otologic/motion/スピード線/Motion-Speed_Lines05-2(Low-Long).mp3"
+  },
+  {
+   "path": "asset/audio/se/otologic/motion/スピード線/Motion-Speed_Lines05-3(High-Short).mp3",
+   "same_as": "asset/audio/se/otologic/motion/スピード線/Motion-Speed_Lines05-3(High-Short).mp3"
+  },
+  {
+   "path": "asset/audio/se/otologic/motion/スピード線/Motion-Speed_Lines05-4(High-Long).mp3",
+   "same_as": "asset/audio/se/otologic/motion/スピード線/Motion-Speed_Lines05-4(High-Long).mp3"
+  },
+  {
+   "path": "asset/audio/se/otologic/motion/スピード線/Motion-Speed_Lines06-1(Long).mp3",
+   "same_as": "asset/audio/se/otologic/motion/スピード線/Motion-Speed_Lines06-1(Long).mp3"
+  },
+  {
+   "path": "asset/audio/se/otologic/motion/スピード線/Motion-Speed_Lines06-2(Short).mp3",
+   "same_as": "asset/audio/se/otologic/motion/スピード線/Motion-Speed_Lines06-2(Short).mp3"
+  },
+  {
+   "path": "asset/audio/se/otologic/motion/スピード線/Motion-Speed_Lines06-3(Delay).mp3",
+   "same_as": "asset/audio/se/otologic/motion/スピード線/Motion-Speed_Lines06-3(Delay).mp3"
+  },
+  {
+   "path": "asset/audio/se/otologic/motion/スピード線/Motion-Speed_Lines07-1(Long).mp3",
+   "same_as": "asset/audio/se/otologic/motion/スピード線/Motion-Speed_Lines07-1(Long).mp3"
+  },
+  {
+   "path": "asset/audio/se/otologic/motion/スピード線/Motion-Speed_Lines07-2(Short).mp3",
+   "same_as": "asset/audio/se/otologic/motion/スピード線/Motion-Speed_Lines07-2(Short).mp3"
+  },
+  {
+   "path": "asset/audio/se/otologic/motion/スピード線/Motion-Speed_Lines07-3(Delay).mp3",
+   "same_as": "asset/audio/se/otologic/motion/スピード線/Motion-Speed_Lines07-3(Delay).mp3"
+  },
+  {
+   "path": "asset/audio/se/otologic/motion/スピード線/Motion-Speed_Lines08-1(Mid).mp3",
+   "same_as": "asset/audio/se/otologic/motion/スピード線/Motion-Speed_Lines08-1(Mid).mp3"
+  },
+  {
+   "path": "asset/audio/se/otologic/motion/スピード線/Motion-Speed_Lines08-2(Short).mp3",
+   "same_as": "asset/audio/se/otologic/motion/スピード線/Motion-Speed_Lines08-2(Short).mp3"
+  },
+  {
+   "path": "asset/audio/se/otologic/motion/スピード線/Motion-Speed_Lines08-3(Long).mp3",
+   "same_as": "asset/audio/se/otologic/motion/スピード線/Motion-Speed_Lines08-3(Long).mp3"
+  },
+  {
+   "path": "asset/audio/se/otologic/motion/スピード線/Motion-Speed_Lines09-1(Low-Long).mp3",
+   "same_as": "asset/audio/se/otologic/motion/スピード線/Motion-Speed_Lines09-1(Low-Long).mp3"
+  },
+  {
+   "path": "asset/audio/se/otologic/motion/スピード線/Motion-Speed_Lines09-2(Low-Short).mp3",
+   "same_as": "asset/audio/se/otologic/motion/スピード線/Motion-Speed_Lines09-2(Low-Short).mp3"
+  },
+  {
+   "path": "asset/audio/se/otologic/motion/スピード線/Motion-Speed_Lines09-3(High-Long).mp3",
+   "same_as": "asset/audio/se/otologic/motion/スピード線/Motion-Speed_Lines09-3(High-Long).mp3"
+  },
+  {
+   "path": "asset/audio/se/otologic/motion/スピード線/Motion-Speed_Lines09-4(High-Short).mp3",
+   "same_as": "asset/audio/se/otologic/motion/スピード線/Motion-Speed_Lines09-4(High-Short).mp3"
+  },
+  {
+   "path": "asset/audio/se/otologic/motion/俊敏/Motion-Agility01-1(High).mp3",
+   "same_as": "asset/audio/se/otologic/motion/俊敏/Motion-Agility01-1(High).mp3"
+  },
+  {
+   "path": "asset/audio/se/otologic/motion/俊敏/Motion-Agility01-2(Low).mp3",
+   "same_as": "asset/audio/se/otologic/motion/俊敏/Motion-Agility01-2(Low).mp3"
+  },
+  {
+   "path": "asset/audio/se/otologic/motion/俊敏/Motion-Agility01-3(High-Delay).mp3",
+   "same_as": "asset/audio/se/otologic/motion/俊敏/Motion-Agility01-3(High-Delay).mp3"
+  },
+  {
+   "path": "asset/audio/se/otologic/motion/俊敏/Motion-Agility01-4(Low-Delay).mp3",
+   "same_as": "asset/audio/se/otologic/motion/俊敏/Motion-Agility01-4(Low-Delay).mp3"
+  },
+  {
+   "path": "asset/audio/se/otologic/motion/俊敏/Motion-Agility02-1(Single).mp3",
+   "same_as": "asset/audio/se/otologic/motion/俊敏/Motion-Agility02-1(Single).mp3"
+  },
+  {
+   "path": "asset/audio/se/otologic/motion/俊敏/Motion-Agility02-2(Double).mp3",
+   "same_as": "asset/audio/se/otologic/motion/俊敏/Motion-Agility02-2(Double).mp3"
+  },
+  {
+   "path": "asset/audio/se/otologic/motion/俊敏/Motion-Agility02-3(Delay).mp3",
+   "same_as": "asset/audio/se/otologic/motion/俊敏/Motion-Agility02-3(Delay).mp3"
+  },
+  {
+   "path": "asset/audio/se/otologic/motion/俊敏/Motion-Agility03-1(Short).mp3",
+   "same_as": "asset/audio/se/otologic/motion/俊敏/Motion-Agility03-1(Short).mp3"
+  },
+  {
+   "path": "asset/audio/se/otologic/motion/俊敏/Motion-Agility03-2(Long).mp3",
+   "same_as": "asset/audio/se/otologic/motion/俊敏/Motion-Agility03-2(Long).mp3"
+  },
+  {
+   "path": "asset/audio/se/otologic/motion/俊敏/Motion-Agility03-3(Delay).mp3",
+   "same_as": "asset/audio/se/otologic/motion/俊敏/Motion-Agility03-3(Delay).mp3"
+  },
+  {
+   "path": "asset/audio/se/otologic/motion/俊敏/Motion-Agility04-1(Short).mp3",
+   "same_as": "asset/audio/se/otologic/motion/俊敏/Motion-Agility04-1(Short).mp3"
+  },
+  {
+   "path": "asset/audio/se/otologic/motion/俊敏/Motion-Agility04-2(Long).mp3",
+   "same_as": "asset/audio/se/otologic/motion/俊敏/Motion-Agility04-2(Long).mp3"
+  },
+  {
+   "path": "asset/audio/se/otologic/motion/俊敏/Motion-Agility04-3(Delay).mp3",
+   "same_as": "asset/audio/se/otologic/motion/俊敏/Motion-Agility04-3(Delay).mp3"
+  },
+  {
+   "path": "asset/audio/se/otologic/motion/俊敏/Motion-Agility05-1.mp3",
+   "same_as": "asset/audio/se/otologic/motion/俊敏/Motion-Agility05-1.mp3"
+  },
+  {
+   "path": "asset/audio/se/otologic/motion/俊敏/Motion-Agility05-2.mp3",
+   "same_as": "asset/audio/se/otologic/motion/俊敏/Motion-Agility05-2.mp3"
+  },
+  {
+   "path": "asset/audio/se/otologic/motion/俊敏/Motion-Agility05-3.mp3",
+   "same_as": "asset/audio/se/otologic/motion/俊敏/Motion-Agility05-3.mp3"
+  },
+  {
+   "path": "asset/audio/se/otologic/motion/俊敏/Motion-Agility05-4.mp3",
+   "same_as": "asset/audio/se/otologic/motion/俊敏/Motion-Agility05-4.mp3"
+  },
+  {
+   "path": "asset/audio/se/otologic/motion/俊敏/Motion-Agility06-1(Single).mp3",
+   "same_as": "asset/audio/se/otologic/motion/俊敏/Motion-Agility06-1(Single).mp3"
+  },
+  {
+   "path": "asset/audio/se/otologic/motion/俊敏/Motion-Agility06-2(Phrase).mp3",
+   "same_as": "asset/audio/se/otologic/motion/俊敏/Motion-Agility06-2(Phrase).mp3"
+  },
+  {
+   "path": "asset/audio/se/otologic/motion/俊敏/Motion-Agility06-3(Phrase).mp3",
+   "same_as": "asset/audio/se/otologic/motion/俊敏/Motion-Agility06-3(Phrase).mp3"
+  },
+  {
+   "path": "asset/audio/se/otologic/motion/俊敏/Motion-Agility07-1.mp3",
+   "same_as": "asset/audio/se/otologic/motion/俊敏/Motion-Agility07-1.mp3"
+  },
+  {
+   "path": "asset/audio/se/otologic/motion/俊敏/Motion-Agility07-2.mp3",
+   "same_as": "asset/audio/se/otologic/motion/俊敏/Motion-Agility07-2.mp3"
+  },
+  {
+   "path": "asset/audio/se/otologic/motion/俊敏/Motion-Agility08-1(Mid).mp3",
+   "same_as": "asset/audio/se/otologic/motion/俊敏/Motion-Agility08-1(Mid).mp3"
+  },
+  {
+   "path": "asset/audio/se/otologic/motion/俊敏/Motion-Agility08-2(Long).mp3",
+   "same_as": "asset/audio/se/otologic/motion/俊敏/Motion-Agility08-2(Long).mp3"
+  },
+  {
+   "path": "asset/audio/se/otologic/motion/俊敏/Motion-Agility08-3(Short).mp3",
+   "same_as": "asset/audio/se/otologic/motion/俊敏/Motion-Agility08-3(Short).mp3"
+  },
+  {
+   "path": "asset/audio/se/otologic/motion/俊敏/Motion-Agility09-1.mp3",
+   "same_as": "asset/audio/se/otologic/motion/俊敏/Motion-Agility09-1.mp3"
+  },
+  {
+   "path": "asset/audio/se/otologic/motion/俊敏/Motion-Agility09-2.mp3",
+   "same_as": "asset/audio/se/otologic/motion/俊敏/Motion-Agility09-2.mp3"
+  },
+  {
+   "path": "asset/audio/se/otologic/motion/俊敏/Motion-Agility09-3.mp3",
+   "same_as": "asset/audio/se/otologic/motion/俊敏/Motion-Agility09-3.mp3"
+  },
+  {
+   "path": "asset/audio/se/otologic/motion/俊敏/Motion-Agility10-1(Mid).mp3",
+   "same_as": "asset/audio/se/otologic/motion/俊敏/Motion-Agility10-1(Mid).mp3"
+  },
+  {
+   "path": "asset/audio/se/otologic/motion/俊敏/Motion-Agility10-2(Short).mp3",
+   "same_as": "asset/audio/se/otologic/motion/俊敏/Motion-Agility10-2(Short).mp3"
+  },
+  {
+   "path": "asset/audio/se/otologic/motion/俊敏/Motion-Agility10-3(Delay).mp3",
+   "same_as": "asset/audio/se/otologic/motion/俊敏/Motion-Agility10-3(Delay).mp3"
+  },
+  {
+   "path": "asset/audio/se/otologic/motion/俊敏/Motion-Agility11-1(Short).mp3",
+   "same_as": "asset/audio/se/otologic/motion/俊敏/Motion-Agility11-1(Short).mp3"
+  },
+  {
+   "path": "asset/audio/se/otologic/motion/俊敏/Motion-Agility11-2(Long).mp3",
+   "same_as": "asset/audio/se/otologic/motion/俊敏/Motion-Agility11-2(Long).mp3"
+  },
+  {
+   "path": "asset/audio/se/otologic/motion/俊敏/Motion-Agility11-3(Short-Delay).mp3",
+   "same_as": "asset/audio/se/otologic/motion/俊敏/Motion-Agility11-3(Short-Delay).mp3"
+  },
+  {
+   "path": "asset/audio/se/otologic/motion/俊敏/Motion-Agility11-4(Long-Delay).mp3",
+   "same_as": "asset/audio/se/otologic/motion/俊敏/Motion-Agility11-4(Long-Delay).mp3"
+  },
+  {
+   "path": "asset/audio/se/otologic/motion/俊敏/Motion-Agility12-1(High).mp3",
+   "same_as": "asset/audio/se/otologic/motion/俊敏/Motion-Agility12-1(High).mp3"
+  },
+  {
+   "path": "asset/audio/se/otologic/motion/俊敏/Motion-Agility12-2(Low).mp3",
+   "same_as": "asset/audio/se/otologic/motion/俊敏/Motion-Agility12-2(Low).mp3"
+  },
+  {
+   "path": "asset/audio/se/otologic/motion/俊敏/Motion-Agility12-3(High-Reverb).mp3",
+   "same_as": "asset/audio/se/otologic/motion/俊敏/Motion-Agility12-3(High-Reverb).mp3"
+  },
+  {
+   "path": "asset/audio/se/otologic/motion/俊敏/Motion-Agility12-4(Low-Reverb).mp3",
+   "same_as": "asset/audio/se/otologic/motion/俊敏/Motion-Agility12-4(Low-Reverb).mp3"
+  },
+  {
+   "path": "asset/audio/se/otologic/motion/俊敏/Motion-Agility12-5(High-Delay).mp3",
+   "same_as": "asset/audio/se/otologic/motion/俊敏/Motion-Agility12-5(High-Delay).mp3"
+  },
+  {
+   "path": "asset/audio/se/otologic/motion/俊敏/Motion-Agility12-6(Low-Delay).mp3",
+   "same_as": "asset/audio/se/otologic/motion/俊敏/Motion-Agility12-6(Low-Delay).mp3"
+  },
+  {
+   "path": "asset/audio/se/otologic/motion/俊敏/Motion-Agility13-1(Mid).mp3",
+   "same_as": "asset/audio/se/otologic/motion/俊敏/Motion-Agility13-1(Mid).mp3"
+  },
+  {
+   "path": "asset/audio/se/otologic/motion/俊敏/Motion-Agility13-2(Short).mp3",
+   "same_as": "asset/audio/se/otologic/motion/俊敏/Motion-Agility13-2(Short).mp3"
+  },
+  {
+   "path": "asset/audio/se/otologic/motion/俊敏/Motion-Agility13-3(Long).mp3",
+   "same_as": "asset/audio/se/otologic/motion/俊敏/Motion-Agility13-3(Long).mp3"
+  },
+  {
+   "path": "asset/audio/se/otologic/motion/俊敏/Motion-Agility14-1(Mid).mp3",
+   "same_as": "asset/audio/se/otologic/motion/俊敏/Motion-Agility14-1(Mid).mp3"
+  },
+  {
+   "path": "asset/audio/se/otologic/motion/俊敏/Motion-Agility14-2(Delay).mp3",
+   "same_as": "asset/audio/se/otologic/motion/俊敏/Motion-Agility14-2(Delay).mp3"
+  },
+  {
+   "path": "asset/audio/se/otologic/motion/俊敏/Motion-Agility14-3(Reverb).mp3",
+   "same_as": "asset/audio/se/otologic/motion/俊敏/Motion-Agility14-3(Reverb).mp3"
+  },
+  {
+   "path": "asset/audio/se/otologic/motion/俊敏/Motion-Agility15-1(Long).mp3",
+   "same_as": "asset/audio/se/otologic/motion/俊敏/Motion-Agility15-1(Long).mp3"
+  },
+  {
+   "path": "asset/audio/se/otologic/motion/俊敏/Motion-Agility15-2(Short).mp3",
+   "same_as": "asset/audio/se/otologic/motion/俊敏/Motion-Agility15-2(Short).mp3"
+  },
+  {
+   "path": "asset/audio/se/otologic/motion/俊敏/Motion-Agility15-3(Reverb).mp3",
+   "same_as": "asset/audio/se/otologic/motion/俊敏/Motion-Agility15-3(Reverb).mp3"
+  },
+  {
+   "path": "asset/audio/se/otologic/motion/倒れる/Motion-Fall01-1(Long).mp3",
+   "same_as": "asset/audio/se/otologic/motion/倒れる/Motion-Fall01-1(Long).mp3"
+  },
+  {
+   "path": "asset/audio/se/otologic/motion/倒れる/Motion-Fall01-2(Short).mp3",
+   "same_as": "asset/audio/se/otologic/motion/倒れる/Motion-Fall01-2(Short).mp3"
+  },
+  {
+   "path": "asset/audio/se/otologic/motion/倒れる/Motion-Fall01-3(Delay).mp3",
+   "same_as": "asset/audio/se/otologic/motion/倒れる/Motion-Fall01-3(Delay).mp3"
+  },
+  {
+   "path": "asset/audio/se/otologic/motion/倒れる/Motion-Fall02-1(Strong).mp3",
+   "same_as": "asset/audio/se/otologic/motion/倒れる/Motion-Fall02-1(Strong).mp3"
+  },
+  {
+   "path": "asset/audio/se/otologic/motion/倒れる/Motion-Fall02-2(Strong).mp3",
+   "same_as": "asset/audio/se/otologic/motion/倒れる/Motion-Fall02-2(Strong).mp3"
+  },
+  {
+   "path": "asset/audio/se/otologic/motion/倒れる/Motion-Fall02-3(Gentle).mp3",
+   "same_as": "asset/audio/se/otologic/motion/倒れる/Motion-Fall02-3(Gentle).mp3"
+  },
+  {
+   "path": "asset/audio/se/otologic/motion/倒れる/Motion-Fall02-4(Gentle).mp3",
+   "same_as": "asset/audio/se/otologic/motion/倒れる/Motion-Fall02-4(Gentle).mp3"
+  },
+  {
+   "path": "asset/audio/se/otologic/motion/倒れる/Motion-Fall03-1(Stumble).mp3",
+   "same_as": "asset/audio/se/otologic/motion/倒れる/Motion-Fall03-1(Stumble).mp3"
+  },
+  {
+   "path": "asset/audio/se/otologic/motion/倒れる/Motion-Fall03-2(Stumble).mp3",
+   "same_as": "asset/audio/se/otologic/motion/倒れる/Motion-Fall03-2(Stumble).mp3"
+  },
+  {
+   "path": "asset/audio/se/otologic/motion/倒れる/Motion-Fall03-3(Single).mp3",
+   "same_as": "asset/audio/se/otologic/motion/倒れる/Motion-Fall03-3(Single).mp3"
+  },
+  {
+   "path": "asset/audio/se/otologic/motion/倒れる/Motion-Fall04-1(Stumble-Long).mp3",
+   "same_as": "asset/audio/se/otologic/motion/倒れる/Motion-Fall04-1(Stumble-Long).mp3"
+  },
+  {
+   "path": "asset/audio/se/otologic/motion/倒れる/Motion-Fall04-2(Stumble-Short).mp3",
+   "same_as": "asset/audio/se/otologic/motion/倒れる/Motion-Fall04-2(Stumble-Short).mp3"
+  },
+  {
+   "path": "asset/audio/se/otologic/motion/倒れる/Motion-Fall04-3(Long).mp3",
+   "same_as": "asset/audio/se/otologic/motion/倒れる/Motion-Fall04-3(Long).mp3"
+  },
+  {
+   "path": "asset/audio/se/otologic/motion/倒れる/Motion-Fall04-4(Short).mp3",
+   "same_as": "asset/audio/se/otologic/motion/倒れる/Motion-Fall04-4(Short).mp3"
+  },
+  {
+   "path": "asset/audio/se/otologic/motion/倒れる/Motion-Fall05-1(Stumble).mp3",
+   "same_as": "asset/audio/se/otologic/motion/倒れる/Motion-Fall05-1(Stumble).mp3"
+  },
+  {
+   "path": "asset/audio/se/otologic/motion/倒れる/Motion-Fall05-2(Stumble).mp3",
+   "same_as": "asset/audio/se/otologic/motion/倒れる/Motion-Fall05-2(Stumble).mp3"
+  },
+  {
+   "path": "asset/audio/se/otologic/motion/倒れる/Motion-Fall05-3(Single).mp3",
+   "same_as": "asset/audio/se/otologic/motion/倒れる/Motion-Fall05-3(Single).mp3"
+  },
+  {
+   "path": "asset/audio/se/otologic/motion/倒れる/Motion-Fall06-1(Stumble-Long).mp3",
+   "same_as": "asset/audio/se/otologic/motion/倒れる/Motion-Fall06-1(Stumble-Long).mp3"
+  },
+  {
+   "path": "asset/audio/se/otologic/motion/倒れる/Motion-Fall06-2(Stumble-Short).mp3",
+   "same_as": "asset/audio/se/otologic/motion/倒れる/Motion-Fall06-2(Stumble-Short).mp3"
+  },
+  {
+   "path": "asset/audio/se/otologic/motion/倒れる/Motion-Fall06-3(Long).mp3",
+   "same_as": "asset/audio/se/otologic/motion/倒れる/Motion-Fall06-3(Long).mp3"
+  },
+  {
+   "path": "asset/audio/se/otologic/motion/倒れる/Motion-Fall06-4(Short).mp3",
+   "same_as": "asset/audio/se/otologic/motion/倒れる/Motion-Fall06-4(Short).mp3"
+  },
+  {
+   "path": "asset/audio/se/otologic/motion/叩く/Motion-Slam01-1(Dry).mp3",
+   "same_as": "asset/audio/se/otologic/motion/叩く/Motion-Slam01-1(Dry).mp3"
+  },
+  {
+   "path": "asset/audio/se/otologic/motion/叩く/Motion-Slam01-2(Reverb).mp3",
+   "same_as": "asset/audio/se/otologic/motion/叩く/Motion-Slam01-2(Reverb).mp3"
+  },
+  {
+   "path": "asset/audio/se/otologic/motion/叩く/Motion-Slam02-1.mp3",
+   "same_as": "asset/audio/se/otologic/motion/叩く/Motion-Slam02-1.mp3"
+  },
+  {
+   "path": "asset/audio/se/otologic/motion/叩く/Motion-Slam02-2.mp3",
+   "same_as": "asset/audio/se/otologic/motion/叩く/Motion-Slam02-2.mp3"
+  },
+  {
+   "path": "asset/audio/se/otologic/motion/叩く/Motion-Slam03-1(Dry).mp3",
+   "same_as": "asset/audio/se/otologic/motion/叩く/Motion-Slam03-1(Dry).mp3"
+  },
+  {
+   "path": "asset/audio/se/otologic/motion/叩く/Motion-Slam03-2(Dry).mp3",
+   "same_as": "asset/audio/se/otologic/motion/叩く/Motion-Slam03-2(Dry).mp3"
+  },
+  {
+   "path": "asset/audio/se/otologic/motion/叩く/Motion-Slam03-3(Reverb).mp3",
+   "same_as": "asset/audio/se/otologic/motion/叩く/Motion-Slam03-3(Reverb).mp3"
+  },
+  {
+   "path": "asset/audio/se/otologic/motion/叩く/Motion-Slam03-4(Reverb).mp3",
+   "same_as": "asset/audio/se/otologic/motion/叩く/Motion-Slam03-4(Reverb).mp3"
+  },
+  {
+   "path": "asset/audio/se/otologic/motion/叩く/Motion-Slam04-1(Dry).mp3",
+   "same_as": "asset/audio/se/otologic/motion/叩く/Motion-Slam04-1(Dry).mp3"
+  },
+  {
+   "path": "asset/audio/se/otologic/motion/叩く/Motion-Slam04-2(Delay).mp3",
+   "same_as": "asset/audio/se/otologic/motion/叩く/Motion-Slam04-2(Delay).mp3"
+  },
+  {
+   "path": "asset/audio/se/otologic/motion/叩く/Motion-Slam04-3(Reverb).mp3",
+   "same_as": "asset/audio/se/otologic/motion/叩く/Motion-Slam04-3(Reverb).mp3"
+  },
+  {
+   "path": "asset/audio/se/otologic/motion/叩く/Motion-Slam05-1(Strong).mp3",
+   "same_as": "asset/audio/se/otologic/motion/叩く/Motion-Slam05-1(Strong).mp3"
+  },
+  {
+   "path": "asset/audio/se/otologic/motion/叩く/Motion-Slam05-2(Gentle).mp3",
+   "same_as": "asset/audio/se/otologic/motion/叩く/Motion-Slam05-2(Gentle).mp3"
+  },
+  {
+   "path": "asset/audio/se/otologic/motion/叩く/Motion-Slam05-3(Strong).mp3",
+   "same_as": "asset/audio/se/otologic/motion/叩く/Motion-Slam05-3(Strong).mp3"
+  },
+  {
+   "path": "asset/audio/se/otologic/motion/叩く/Motion-Slam05-4(Gentle).mp3",
+   "same_as": "asset/audio/se/otologic/motion/叩く/Motion-Slam05-4(Gentle).mp3"
+  },
+  {
+   "path": "asset/audio/se/otologic/motion/叩く/Motion-Slam06-1(Mid).mp3",
+   "same_as": "asset/audio/se/otologic/motion/叩く/Motion-Slam06-1(Mid).mp3"
+  },
+  {
+   "path": "asset/audio/se/otologic/motion/叩く/Motion-Slam06-2(Heavy).mp3",
+   "same_as": "asset/audio/se/otologic/motion/叩く/Motion-Slam06-2(Heavy).mp3"
+  },
+  {
+   "path": "asset/audio/se/otologic/motion/叩く/Motion-Slam06-3(Light).mp3",
+   "same_as": "asset/audio/se/otologic/motion/叩く/Motion-Slam06-3(Light).mp3"
+  },
+  {
+   "path": "asset/audio/se/otologic/motion/叩く/Motion-Slam07-1(Long).mp3",
+   "same_as": "asset/audio/se/otologic/motion/叩く/Motion-Slam07-1(Long).mp3"
+  },
+  {
+   "path": "asset/audio/se/otologic/motion/叩く/Motion-Slam07-2(Long-Strong).mp3",
+   "same_as": "asset/audio/se/otologic/motion/叩く/Motion-Slam07-2(Long-Strong).mp3"
+  },
+  {
+   "path": "asset/audio/se/otologic/motion/叩く/Motion-Slam07-3(Short).mp3",
+   "same_as": "asset/audio/se/otologic/motion/叩く/Motion-Slam07-3(Short).mp3"
+  },
+  {
+   "path": "asset/audio/se/otologic/motion/叩く/Motion-Slam07-4(Short-Strong).mp3",
+   "same_as": "asset/audio/se/otologic/motion/叩く/Motion-Slam07-4(Short-Strong).mp3"
+  },
+  {
+   "path": "asset/audio/se/otologic/motion/叩く/Motion-Slam08-1(Dry).mp3",
+   "same_as": "asset/audio/se/otologic/motion/叩く/Motion-Slam08-1(Dry).mp3"
+  },
+  {
+   "path": "asset/audio/se/otologic/motion/叩く/Motion-Slam08-2(Reverb).mp3",
+   "same_as": "asset/audio/se/otologic/motion/叩く/Motion-Slam08-2(Reverb).mp3"
+  },
+  {
+   "path": "asset/audio/se/otologic/motion/掴む/Motion-Grab01-1(Dry).mp3",
+   "same_as": "asset/audio/se/otologic/motion/掴む/Motion-Grab01-1(Dry).mp3"
+  },
+  {
+   "path": "asset/audio/se/otologic/motion/掴む/Motion-Grab01-2(Delay).mp3",
+   "same_as": "asset/audio/se/otologic/motion/掴む/Motion-Grab01-2(Delay).mp3"
+  },
+  {
+   "path": "asset/audio/se/otologic/motion/掴む/Motion-Grab01-3(Reverb).mp3",
+   "same_as": "asset/audio/se/otologic/motion/掴む/Motion-Grab01-3(Reverb).mp3"
+  },
+  {
+   "path": "asset/audio/se/otologic/motion/掴む/Motion-Grab02-1(Low).mp3",
+   "same_as": "asset/audio/se/otologic/motion/掴む/Motion-Grab02-1(Low).mp3"
+  },
+  {
+   "path": "asset/audio/se/otologic/motion/掴む/Motion-Grab02-2(High).mp3",
+   "same_as": "asset/audio/se/otologic/motion/掴む/Motion-Grab02-2(High).mp3"
+  },
+  {
+   "path": "asset/audio/se/otologic/motion/掴む/Motion-Grab02-3(Delay-Low).mp3",
+   "same_as": "asset/audio/se/otologic/motion/掴む/Motion-Grab02-3(Delay-Low).mp3"
+  },
+  {
+   "path": "asset/audio/se/otologic/motion/掴む/Motion-Grab02-4(Delay-High).mp3",
+   "same_as": "asset/audio/se/otologic/motion/掴む/Motion-Grab02-4(Delay-High).mp3"
+  },
+  {
+   "path": "asset/audio/se/otologic/motion/掴む/Motion-Grab03-1(Dry).mp3",
+   "same_as": "asset/audio/se/otologic/motion/掴む/Motion-Grab03-1(Dry).mp3"
+  },
+  {
+   "path": "asset/audio/se/otologic/motion/掴む/Motion-Grab03-2(Dry).mp3",
+   "same_as": "asset/audio/se/otologic/motion/掴む/Motion-Grab03-2(Dry).mp3"
+  },
+  {
+   "path": "asset/audio/se/otologic/motion/掴む/Motion-Grab03-3(Reverb).mp3",
+   "same_as": "asset/audio/se/otologic/motion/掴む/Motion-Grab03-3(Reverb).mp3"
+  },
+  {
+   "path": "asset/audio/se/otologic/motion/掴む/Motion-Grab04-1(Dry).mp3",
+   "same_as": "asset/audio/se/otologic/motion/掴む/Motion-Grab04-1(Dry).mp3"
+  },
+  {
+   "path": "asset/audio/se/otologic/motion/掴む/Motion-Grab04-2(Reverb).mp3",
+   "same_as": "asset/audio/se/otologic/motion/掴む/Motion-Grab04-2(Reverb).mp3"
+  },
+  {
+   "path": "asset/audio/se/otologic/motion/掴む/Motion-Grab04-3(Delay).mp3",
+   "same_as": "asset/audio/se/otologic/motion/掴む/Motion-Grab04-3(Delay).mp3"
+  },
+  {
+   "path": "asset/audio/se/otologic/motion/掴む/Motion-Grab05-1.mp3",
+   "same_as": "asset/audio/se/otologic/motion/掴む/Motion-Grab05-1.mp3"
+  },
+  {
+   "path": "asset/audio/se/otologic/motion/掴む/Motion-Grab05-2.mp3",
+   "same_as": "asset/audio/se/otologic/motion/掴む/Motion-Grab05-2.mp3"
+  },
+  {
+   "path": "asset/audio/se/otologic/motion/掴む/Motion-Grab05-3.mp3",
+   "same_as": "asset/audio/se/otologic/motion/掴む/Motion-Grab05-3.mp3"
+  },
+  {
+   "path": "asset/audio/se/otologic/motion/掴む/Motion-Grab06-1(Dry).mp3",
+   "same_as": "asset/audio/se/otologic/motion/掴む/Motion-Grab06-1(Dry).mp3"
+  },
+  {
+   "path": "asset/audio/se/otologic/motion/掴む/Motion-Grab06-2(Dry).mp3",
+   "same_as": "asset/audio/se/otologic/motion/掴む/Motion-Grab06-2(Dry).mp3"
+  },
+  {
+   "path": "asset/audio/se/otologic/motion/掴む/Motion-Grab06-3(Reverb).mp3",
+   "same_as": "asset/audio/se/otologic/motion/掴む/Motion-Grab06-3(Reverb).mp3"
+  },
+  {
+   "path": "asset/audio/se/otologic/motion/掴む/Motion-Grab06-4(Reverb).mp3",
+   "same_as": "asset/audio/se/otologic/motion/掴む/Motion-Grab06-4(Reverb).mp3"
+  },
+  {
+   "path": "asset/audio/se/otologic/motion/掴む/Motion-Grab07-1(Dry).mp3",
+   "same_as": "asset/audio/se/otologic/motion/掴む/Motion-Grab07-1(Dry).mp3"
+  },
+  {
+   "path": "asset/audio/se/otologic/motion/掴む/Motion-Grab07-2(Dry).mp3",
+   "same_as": "asset/audio/se/otologic/motion/掴む/Motion-Grab07-2(Dry).mp3"
+  },
+  {
+   "path": "asset/audio/se/otologic/motion/掴む/Motion-Grab07-3(Reverb).mp3",
+   "same_as": "asset/audio/se/otologic/motion/掴む/Motion-Grab07-3(Reverb).mp3"
+  },
+  {
+   "path": "asset/audio/se/otologic/motion/掴む/Motion-Grab07-4(Reverb).mp3",
+   "same_as": "asset/audio/se/otologic/motion/掴む/Motion-Grab07-4(Reverb).mp3"
+  },
+  {
+   "path": "asset/audio/se/otologic/motion/掴む/Motion-Grab07-5(Delay).mp3",
+   "same_as": "asset/audio/se/otologic/motion/掴む/Motion-Grab07-5(Delay).mp3"
+  },
+  {
+   "path": "asset/audio/se/otologic/motion/掴む/Motion-Grab07-6(Delay).mp3",
+   "same_as": "asset/audio/se/otologic/motion/掴む/Motion-Grab07-6(Delay).mp3"
+  },
+  {
+   "path": "asset/audio/se/otologic/motion/掴む/Motion-Grab08-1(Gentle).mp3",
+   "same_as": "asset/audio/se/otologic/motion/掴む/Motion-Grab08-1(Gentle).mp3"
+  },
+  {
+   "path": "asset/audio/se/otologic/motion/掴む/Motion-Grab08-2(Strong).mp3",
+   "same_as": "asset/audio/se/otologic/motion/掴む/Motion-Grab08-2(Strong).mp3"
+  },
+  {
+   "path": "asset/audio/se/otologic/motion/掴む/Motion-Grab08-3(Gentle).mp3",
+   "same_as": "asset/audio/se/otologic/motion/掴む/Motion-Grab08-3(Gentle).mp3"
+  },
+  {
+   "path": "asset/audio/se/otologic/motion/掴む/Motion-Grab08-4(Strong).mp3",
+   "same_as": "asset/audio/se/otologic/motion/掴む/Motion-Grab08-4(Strong).mp3"
+  },
+  {
+   "path": "asset/audio/se/otologic/motion/掴む/Motion-Grab09-1(Gentle).mp3",
+   "same_as": "asset/audio/se/otologic/motion/掴む/Motion-Grab09-1(Gentle).mp3"
+  },
+  {
+   "path": "asset/audio/se/otologic/motion/掴む/Motion-Grab09-2(Strong).mp3",
+   "same_as": "asset/audio/se/otologic/motion/掴む/Motion-Grab09-2(Strong).mp3"
+  },
+  {
+   "path": "asset/audio/se/otologic/motion/掴む/Motion-Grab09-3(Gentle).mp3",
+   "same_as": "asset/audio/se/otologic/motion/掴む/Motion-Grab09-3(Gentle).mp3"
+  },
+  {
+   "path": "asset/audio/se/otologic/motion/掴む/Motion-Grab09-4(Strong).mp3",
+   "same_as": "asset/audio/se/otologic/motion/掴む/Motion-Grab09-4(Strong).mp3"
+  },
+  {
+   "path": "asset/audio/se/otologic/motion/震える/Motion-Tremble01-1(Fast-Loop).mp3",
+   "same_as": "asset/audio/se/otologic/motion/震える/Motion-Tremble01-1(Fast-Loop).mp3"
+  },
+  {
+   "path": "asset/audio/se/otologic/motion/震える/Motion-Tremble01-2(Slow-Loop).mp3",
+   "same_as": "asset/audio/se/otologic/motion/震える/Motion-Tremble01-2(Slow-Loop).mp3"
+  },
+  {
+   "path": "asset/audio/se/otologic/motion/震える/Motion-Tremble02-1(Short).mp3",
+   "same_as": "asset/audio/se/otologic/motion/震える/Motion-Tremble02-1(Short).mp3"
+  },
+  {
+   "path": "asset/audio/se/otologic/motion/震える/Motion-Tremble02-2(Long).mp3",
+   "same_as": "asset/audio/se/otologic/motion/震える/Motion-Tremble02-2(Long).mp3"
+  },
+  {
+   "path": "asset/audio/se/otologic/motion/震える/Motion-Tremble02-3(Loop).mp3",
+   "same_as": "asset/audio/se/otologic/motion/震える/Motion-Tremble02-3(Loop).mp3"
+  },
+  {
+   "path": "asset/audio/se/otologic/motion/震える/Motion-Tremble03-1(Short).mp3",
+   "same_as": "asset/audio/se/otologic/motion/震える/Motion-Tremble03-1(Short).mp3"
+  },
+  {
+   "path": "asset/audio/se/otologic/motion/震える/Motion-Tremble03-2(Long).mp3",
+   "same_as": "asset/audio/se/otologic/motion/震える/Motion-Tremble03-2(Long).mp3"
+  },
+  {
+   "path": "asset/audio/se/otologic/motion/震える/Motion-Tremble03-3(Loop).mp3",
+   "same_as": "asset/audio/se/otologic/motion/震える/Motion-Tremble03-3(Loop).mp3"
+  },
+  {
+   "path": "asset/audio/se/otologic/motion/震える/Motion-Tremble04-1(Short).mp3",
+   "same_as": "asset/audio/se/otologic/motion/震える/Motion-Tremble04-1(Short).mp3"
+  },
+  {
+   "path": "asset/audio/se/otologic/motion/震える/Motion-Tremble04-2(Long).mp3",
+   "same_as": "asset/audio/se/otologic/motion/震える/Motion-Tremble04-2(Long).mp3"
+  },
+  {
+   "path": "asset/audio/se/otologic/motion/震える/Motion-Tremble04-3(Loop).mp3",
+   "same_as": "asset/audio/se/otologic/motion/震える/Motion-Tremble04-3(Loop).mp3"
+  },
+  {
+   "path": "asset/audio/se/otologic/attack/打撃/Hit-Block01-1.mp3",
+   "same_as": "asset/audio/se/otologic/attack/打撃/Hit-Block01-1.mp3"
+  },
+  {
+   "path": "asset/audio/se/otologic/attack/打撃/Hit-Block01-2.mp3",
+   "same_as": "asset/audio/se/otologic/attack/打撃/Hit-Block01-2.mp3"
+  },
+  {
+   "path": "asset/audio/se/otologic/attack/打撃/Hit-Block02-1(High).mp3",
+   "same_as": "asset/audio/se/otologic/attack/打撃/Hit-Block02-1(High).mp3"
+  },
+  {
+   "path": "asset/audio/se/otologic/attack/打撃/Hit-Block02-2(Low).mp3",
+   "same_as": "asset/audio/se/otologic/attack/打撃/Hit-Block02-2(Low).mp3"
+  },
+  {
+   "path": "asset/audio/se/otologic/attack/打撃/Hit-Block02-3(High).mp3",
+   "same_as": "asset/audio/se/otologic/attack/打撃/Hit-Block02-3(High).mp3"
+  },
+  {
+   "path": "asset/audio/se/otologic/attack/打撃/Hit-Block02-4(Low).mp3",
+   "same_as": "asset/audio/se/otologic/attack/打撃/Hit-Block02-4(Low).mp3"
+  },
+  {
+   "path": "asset/audio/se/otologic/attack/打撃/Hit-Punch01-1.mp3",
+   "same_as": "asset/audio/se/otologic/attack/打撃/Hit-Punch01-1.mp3"
+  },
+  {
+   "path": "asset/audio/se/otologic/attack/打撃/Hit-Punch01-2.mp3",
+   "same_as": "asset/audio/se/otologic/attack/打撃/Hit-Punch01-2.mp3"
+  },
+  {
+   "path": "asset/audio/se/otologic/attack/打撃/Hit-Punch02-1(Dry).mp3",
+   "same_as": "asset/audio/se/otologic/attack/打撃/Hit-Punch02-1(Dry).mp3"
+  },
+  {
+   "path": "asset/audio/se/otologic/attack/打撃/Hit-Punch02-2(Dry).mp3",
+   "same_as": "asset/audio/se/otologic/attack/打撃/Hit-Punch02-2(Dry).mp3"
+  },
+  {
+   "path": "asset/audio/se/otologic/attack/打撃/Hit-Punch02-3(Dry).mp3",
+   "same_as": "asset/audio/se/otologic/attack/打撃/Hit-Punch02-3(Dry).mp3"
+  },
+  {
+   "path": "asset/audio/se/otologic/attack/打撃/Hit-Punch02-4(Dry).mp3",
+   "same_as": "asset/audio/se/otologic/attack/打撃/Hit-Punch02-4(Dry).mp3"
+  },
+  {
+   "path": "asset/audio/se/otologic/attack/打撃/Hit-Punch02-5(Delay).mp3",
+   "same_as": "asset/audio/se/otologic/attack/打撃/Hit-Punch02-5(Delay).mp3"
+  },
+  {
+   "path": "asset/audio/se/otologic/attack/打撃/Hit-Punch02-6(Delay).mp3",
+   "same_as": "asset/audio/se/otologic/attack/打撃/Hit-Punch02-6(Delay).mp3"
+  },
+  {
+   "path": "asset/audio/se/otologic/attack/打撃/Hit-Punch03-1(Dry).mp3",
+   "same_as": "asset/audio/se/otologic/attack/打撃/Hit-Punch03-1(Dry).mp3"
+  },
+  {
+   "path": "asset/audio/se/otologic/attack/打撃/Hit-Punch03-2(Dry).mp3",
+   "same_as": "asset/audio/se/otologic/attack/打撃/Hit-Punch03-2(Dry).mp3"
+  },
+  {
+   "path": "asset/audio/se/otologic/attack/打撃/Hit-Punch03-3(Dry).mp3",
+   "same_as": "asset/audio/se/otologic/attack/打撃/Hit-Punch03-3(Dry).mp3"
+  },
+  {
+   "path": "asset/audio/se/otologic/attack/打撃/Hit-Punch03-4(Delay).mp3",
+   "same_as": "asset/audio/se/otologic/attack/打撃/Hit-Punch03-4(Delay).mp3"
+  },
+  {
+   "path": "asset/audio/se/otologic/attack/打撃/Hit-Punch03-5(Reverb).mp3",
+   "same_as": "asset/audio/se/otologic/attack/打撃/Hit-Punch03-5(Reverb).mp3"
+  },
+  {
+   "path": "asset/audio/se/otologic/attack/打撃/Hit-Punch04-1(Dry).mp3",
+   "same_as": "asset/audio/se/otologic/attack/打撃/Hit-Punch04-1(Dry).mp3"
+  },
+  {
+   "path": "asset/audio/se/otologic/attack/打撃/Hit-Punch04-2(Dry).mp3",
+   "same_as": "asset/audio/se/otologic/attack/打撃/Hit-Punch04-2(Dry).mp3"
+  },
+  {
+   "path": "asset/audio/se/otologic/attack/打撃/Hit-Punch04-3(Dry).mp3",
+   "same_as": "asset/audio/se/otologic/attack/打撃/Hit-Punch04-3(Dry).mp3"
+  },
+  {
+   "path": "asset/audio/se/otologic/attack/打撃/Hit-Punch04-4(Dry).mp3",
+   "same_as": "asset/audio/se/otologic/attack/打撃/Hit-Punch04-4(Dry).mp3"
+  },
+  {
+   "path": "asset/audio/se/otologic/attack/打撃/Hit-Punch04-5(Reverb).mp3",
+   "same_as": "asset/audio/se/otologic/attack/打撃/Hit-Punch04-5(Reverb).mp3"
+  },
+  {
+   "path": "asset/audio/se/otologic/attack/打撃/Hit-Punch04-6(Delay).mp3",
+   "same_as": "asset/audio/se/otologic/attack/打撃/Hit-Punch04-6(Delay).mp3"
+  },
+  {
+   "path": "asset/audio/se/otologic/attack/打撃/Hit-Punch05-1(Dry).mp3",
+   "same_as": "asset/audio/se/otologic/attack/打撃/Hit-Punch05-1(Dry).mp3"
+  },
+  {
+   "path": "asset/audio/se/otologic/attack/打撃/Hit-Punch05-2(Dry).mp3",
+   "same_as": "asset/audio/se/otologic/attack/打撃/Hit-Punch05-2(Dry).mp3"
+  },
+  {
+   "path": "asset/audio/se/otologic/attack/打撃/Hit-Punch05-3(Dry).mp3",
+   "same_as": "asset/audio/se/otologic/attack/打撃/Hit-Punch05-3(Dry).mp3"
+  },
+  {
+   "path": "asset/audio/se/otologic/attack/打撃/Hit-Punch05-4(Dry).mp3",
+   "same_as": "asset/audio/se/otologic/attack/打撃/Hit-Punch05-4(Dry).mp3"
+  },
+  {
+   "path": "asset/audio/se/otologic/attack/打撃/Hit-Punch05-5(Reverb).mp3",
+   "same_as": "asset/audio/se/otologic/attack/打撃/Hit-Punch05-5(Reverb).mp3"
+  },
+  {
+   "path": "asset/audio/se/otologic/attack/打撃/Hit-Punch05-6(Delay).mp3",
+   "same_as": "asset/audio/se/otologic/attack/打撃/Hit-Punch05-6(Delay).mp3"
+  },
+  {
+   "path": "asset/audio/se/otologic/attack/打撃/Hit-Punch06-1(Dry).mp3",
+   "same_as": "asset/audio/se/otologic/attack/打撃/Hit-Punch06-1(Dry).mp3"
+  },
+  {
+   "path": "asset/audio/se/otologic/attack/打撃/Hit-Punch06-2(Dry).mp3",
+   "same_as": "asset/audio/se/otologic/attack/打撃/Hit-Punch06-2(Dry).mp3"
+  },
+  {
+   "path": "asset/audio/se/otologic/attack/打撃/Hit-Punch06-3(Dry).mp3",
+   "same_as": "asset/audio/se/otologic/attack/打撃/Hit-Punch06-3(Dry).mp3"
+  },
+  {
+   "path": "asset/audio/se/otologic/attack/打撃/Hit-Punch06-4(Dry).mp3",
+   "same_as": "asset/audio/se/otologic/attack/打撃/Hit-Punch06-4(Dry).mp3"
+  },
+  {
+   "path": "asset/audio/se/otologic/attack/打撃/Hit-Punch06-5(Reverb).mp3",
+   "same_as": "asset/audio/se/otologic/attack/打撃/Hit-Punch06-5(Reverb).mp3"
+  },
+  {
+   "path": "asset/audio/se/otologic/attack/打撃/Hit-Punch06-6(Delay).mp3",
+   "same_as": "asset/audio/se/otologic/attack/打撃/Hit-Punch06-6(Delay).mp3"
+  },
+  {
+   "path": "asset/audio/se/otologic/attack/打撃/Hit-Punch07-1(Dry).mp3",
+   "same_as": "asset/audio/se/otologic/attack/打撃/Hit-Punch07-1(Dry).mp3"
+  },
+  {
+   "path": "asset/audio/se/otologic/attack/打撃/Hit-Punch07-2(Dry).mp3",
+   "same_as": "asset/audio/se/otologic/attack/打撃/Hit-Punch07-2(Dry).mp3"
+  },
+  {
+   "path": "asset/audio/se/otologic/attack/打撃/Hit-Punch07-3(Reverb).mp3",
+   "same_as": "asset/audio/se/otologic/attack/打撃/Hit-Punch07-3(Reverb).mp3"
+  },
+  {
+   "path": "asset/audio/se/otologic/attack/打撃/Hit-Punch07-4(Reverb).mp3",
+   "same_as": "asset/audio/se/otologic/attack/打撃/Hit-Punch07-4(Reverb).mp3"
+  },
+  {
+   "path": "asset/audio/se/otologic/attack/打撃/Hit-Punch07-5(Delay).mp3",
+   "same_as": "asset/audio/se/otologic/attack/打撃/Hit-Punch07-5(Delay).mp3"
+  },
+  {
+   "path": "asset/audio/se/otologic/attack/打撃/Hit-Punch07-6(Delay).mp3",
+   "same_as": "asset/audio/se/otologic/attack/打撃/Hit-Punch07-6(Delay).mp3"
+  },
+  {
+   "path": "asset/audio/se/otologic/attack/打撃/Hit-Punch08-1(High).mp3",
+   "same_as": "asset/audio/se/otologic/attack/打撃/Hit-Punch08-1(High).mp3"
+  },
+  {
+   "path": "asset/audio/se/otologic/attack/打撃/Hit-Punch08-2(Low).mp3",
+   "same_as": "asset/audio/se/otologic/attack/打撃/Hit-Punch08-2(Low).mp3"
+  },
+  {
+   "path": "asset/audio/se/otologic/attack/打撃/Hit-Punch08-3(High).mp3",
+   "same_as": "asset/audio/se/otologic/attack/打撃/Hit-Punch08-3(High).mp3"
+  },
+  {
+   "path": "asset/audio/se/otologic/attack/打撃/Hit-Punch08-4(Low).mp3",
+   "same_as": "asset/audio/se/otologic/attack/打撃/Hit-Punch08-4(Low).mp3"
+  },
+  {
+   "path": "asset/audio/se/otologic/attack/打撃/Hit-Punch08-5(High-Delay).mp3",
+   "same_as": "asset/audio/se/otologic/attack/打撃/Hit-Punch08-5(High-Delay).mp3"
+  },
+  {
+   "path": "asset/audio/se/otologic/attack/打撃/Hit-Punch08-6(Low-Delay).mp3",
+   "same_as": "asset/audio/se/otologic/attack/打撃/Hit-Punch08-6(Low-Delay).mp3"
+  },
+  {
+   "path": "asset/audio/se/otologic/attack/打撃/Hit-Punch08-7(High-Reverb).mp3",
+   "same_as": "asset/audio/se/otologic/attack/打撃/Hit-Punch08-7(High-Reverb).mp3"
+  },
+  {
+   "path": "asset/audio/se/otologic/attack/打撃/Hit-Punch08-8(Low-Reverb).mp3",
+   "same_as": "asset/audio/se/otologic/attack/打撃/Hit-Punch08-8(Low-Reverb).mp3"
+  },
+  {
+   "path": "asset/audio/se/otologic/attack/打撃/Hit-Punch09-1(Low).mp3",
+   "same_as": "asset/audio/se/otologic/attack/打撃/Hit-Punch09-1(Low).mp3"
+  },
+  {
+   "path": "asset/audio/se/otologic/attack/打撃/Hit-Punch09-2(High).mp3",
+   "same_as": "asset/audio/se/otologic/attack/打撃/Hit-Punch09-2(High).mp3"
+  },
+  {
+   "path": "asset/audio/se/otologic/attack/打撃/Hit-Punch09-3(Low).mp3",
+   "same_as": "asset/audio/se/otologic/attack/打撃/Hit-Punch09-3(Low).mp3"
+  },
+  {
+   "path": "asset/audio/se/otologic/attack/打撃/Hit-Punch09-4(High).mp3",
+   "same_as": "asset/audio/se/otologic/attack/打撃/Hit-Punch09-4(High).mp3"
+  },
+  {
+   "path": "asset/audio/se/otologic/attack/打撃/Hit-Punch09-5(Low-Reverb).mp3",
+   "same_as": "asset/audio/se/otologic/attack/打撃/Hit-Punch09-5(Low-Reverb).mp3"
+  },
+  {
+   "path": "asset/audio/se/otologic/attack/打撃/Hit-Punch09-6(High-Reverb).mp3",
+   "same_as": "asset/audio/se/otologic/attack/打撃/Hit-Punch09-6(High-Reverb).mp3"
+  },
+  {
+   "path": "asset/audio/se/otologic/attack/打撃/Hit-Punch09-7(Low-Delay).mp3",
+   "same_as": "asset/audio/se/otologic/attack/打撃/Hit-Punch09-7(Low-Delay).mp3"
+  },
+  {
+   "path": "asset/audio/se/otologic/attack/打撃/Hit-Punch09-8(High-Delay).mp3",
+   "same_as": "asset/audio/se/otologic/attack/打撃/Hit-Punch09-8(High-Delay).mp3"
+  },
+  {
+   "path": "asset/audio/se/otologic/attack/打撃/Hit-Slap01-1(Dry).mp3",
+   "same_as": "asset/audio/se/otologic/attack/打撃/Hit-Slap01-1(Dry).mp3"
+  },
+  {
+   "path": "asset/audio/se/otologic/attack/打撃/Hit-Slap01-2(Dry).mp3",
+   "same_as": "asset/audio/se/otologic/attack/打撃/Hit-Slap01-2(Dry).mp3"
+  },
+  {
+   "path": "asset/audio/se/otologic/attack/打撃/Hit-Slap01-3(Dry).mp3",
+   "same_as": "asset/audio/se/otologic/attack/打撃/Hit-Slap01-3(Dry).mp3"
+  },
+  {
+   "path": "asset/audio/se/otologic/attack/打撃/Hit-Slap01-4(Dry).mp3",
+   "same_as": "asset/audio/se/otologic/attack/打撃/Hit-Slap01-4(Dry).mp3"
+  },
+  {
+   "path": "asset/audio/se/otologic/attack/打撃/Hit-Slap01-5(Reverb).mp3",
+   "same_as": "asset/audio/se/otologic/attack/打撃/Hit-Slap01-5(Reverb).mp3"
+  },
+  {
+   "path": "asset/audio/se/otologic/attack/打撃/Hit-Slap01-6(Delay).mp3",
+   "same_as": "asset/audio/se/otologic/attack/打撃/Hit-Slap01-6(Delay).mp3"
+  },
+  {
+   "path": "asset/audio/se/otologic/attack/打撃/Hit-Slap02-1(Short).mp3",
+   "same_as": "asset/audio/se/otologic/attack/打撃/Hit-Slap02-1(Short).mp3"
+  },
+  {
+   "path": "asset/audio/se/otologic/attack/打撃/Hit-Slap02-2(Long).mp3",
+   "same_as": "asset/audio/se/otologic/attack/打撃/Hit-Slap02-2(Long).mp3"
+  },
+  {
+   "path": "asset/audio/se/otologic/attack/打撃/Hit-Slap02-3(Short).mp3",
+   "same_as": "asset/audio/se/otologic/attack/打撃/Hit-Slap02-3(Short).mp3"
+  },
+  {
+   "path": "asset/audio/se/otologic/attack/打撃/Hit-Slap02-4(Long).mp3",
+   "same_as": "asset/audio/se/otologic/attack/打撃/Hit-Slap02-4(Long).mp3"
+  },
+  {
+   "path": "asset/audio/se/otologic/attack/打撃/Hit-Slap02-5(Short-Delay).mp3",
+   "same_as": "asset/audio/se/otologic/attack/打撃/Hit-Slap02-5(Short-Delay).mp3"
+  },
+  {
+   "path": "asset/audio/se/otologic/attack/打撃/Hit-Slap02-6(Long-Delay).mp3",
+   "same_as": "asset/audio/se/otologic/attack/打撃/Hit-Slap02-6(Long-Delay).mp3"
+  },
+  {
+   "path": "asset/audio/se/otologic/attack/打撃/Hit-Slap02-7(Short-Reverb).mp3",
+   "same_as": "asset/audio/se/otologic/attack/打撃/Hit-Slap02-7(Short-Reverb).mp3"
+  },
+  {
+   "path": "asset/audio/se/otologic/attack/打撃/Hit-Slap02-8(Long-Reverb).mp3",
+   "same_as": "asset/audio/se/otologic/attack/打撃/Hit-Slap02-8(Long-Reverb).mp3"
+  },
+  {
+   "path": "asset/audio/se/otologic/attack/打撃/Hit-Slap03-1(Dry).mp3",
+   "same_as": "asset/audio/se/otologic/attack/打撃/Hit-Slap03-1(Dry).mp3"
+  },
+  {
+   "path": "asset/audio/se/otologic/attack/打撃/Hit-Slap03-2(Dry).mp3",
+   "same_as": "asset/audio/se/otologic/attack/打撃/Hit-Slap03-2(Dry).mp3"
+  },
+  {
+   "path": "asset/audio/se/otologic/attack/打撃/Hit-Slap03-3(Dry).mp3",
+   "same_as": "asset/audio/se/otologic/attack/打撃/Hit-Slap03-3(Dry).mp3"
+  },
+  {
+   "path": "asset/audio/se/otologic/attack/打撃/Hit-Slap03-4(Reverb).mp3",
+   "same_as": "asset/audio/se/otologic/attack/打撃/Hit-Slap03-4(Reverb).mp3"
+  },
+  {
+   "path": "asset/audio/se/otologic/attack/打撃/Hit-Slap03-5(Delay).mp3",
+   "same_as": "asset/audio/se/otologic/attack/打撃/Hit-Slap03-5(Delay).mp3"
+  },
+  {
+   "path": "asset/audio/se/otologic/attack/打撃/Hit-Slap04-1(Dry).mp3",
+   "same_as": "asset/audio/se/otologic/attack/打撃/Hit-Slap04-1(Dry).mp3"
+  },
+  {
+   "path": "asset/audio/se/otologic/attack/打撃/Hit-Slap04-2(Dry).mp3",
+   "same_as": "asset/audio/se/otologic/attack/打撃/Hit-Slap04-2(Dry).mp3"
+  },
+  {
+   "path": "asset/audio/se/otologic/attack/打撃/Hit-Slap04-3(Dry).mp3",
+   "same_as": "asset/audio/se/otologic/attack/打撃/Hit-Slap04-3(Dry).mp3"
+  },
+  {
+   "path": "asset/audio/se/otologic/attack/打撃/Hit-Slap04-4(Delay).mp3",
+   "same_as": "asset/audio/se/otologic/attack/打撃/Hit-Slap04-4(Delay).mp3"
+  },
+  {
+   "path": "asset/audio/se/otologic/attack/打撃/Hit-Slap04-5(Reverb).mp3",
+   "same_as": "asset/audio/se/otologic/attack/打撃/Hit-Slap04-5(Reverb).mp3"
+  },
+  {
+   "path": "asset/audio/se/otologic/attack/斬る/Cut01-1.mp3",
+   "same_as": "asset/audio/se/otologic/attack/斬る/Cut01-1.mp3"
+  },
+  {
+   "path": "asset/audio/se/otologic/attack/斬る/Cut01-2.mp3",
+   "same_as": "asset/audio/se/otologic/attack/斬る/Cut01-2.mp3"
+  },
+  {
+   "path": "asset/audio/se/otologic/attack/斬る/Cut01-3.mp3",
+   "same_as": "asset/audio/se/otologic/attack/斬る/Cut01-3.mp3"
+  },
+  {
+   "path": "asset/audio/se/otologic/attack/斬る/Cut02-1.mp3",
+   "same_as": "asset/audio/se/otologic/attack/斬る/Cut02-1.mp3"
+  },
+  {
+   "path": "asset/audio/se/otologic/attack/斬る/Cut02-2.mp3",
+   "same_as": "asset/audio/se/otologic/attack/斬る/Cut02-2.mp3"
+  },
+  {
+   "path": "asset/audio/se/otologic/attack/斬る/Cut02-3.mp3",
+   "same_as": "asset/audio/se/otologic/attack/斬る/Cut02-3.mp3"
+  },
+  {
+   "path": "asset/audio/se/otologic/attack/斬る/Cut02-4.mp3",
+   "same_as": "asset/audio/se/otologic/attack/斬る/Cut02-4.mp3"
+  },
+  {
+   "path": "asset/audio/se/otologic/attack/斬る/Cut03-1.mp3",
+   "same_as": "asset/audio/se/otologic/attack/斬る/Cut03-1.mp3"
+  },
+  {
+   "path": "asset/audio/se/otologic/attack/斬る/Cut03-2.mp3",
+   "same_as": "asset/audio/se/otologic/attack/斬る/Cut03-2.mp3"
+  },
+  {
+   "path": "asset/audio/se/otologic/attack/斬る/Cut03-3.mp3",
+   "same_as": "asset/audio/se/otologic/attack/斬る/Cut03-3.mp3"
+  },
+  {
+   "path": "asset/audio/se/otologic/attack/斬る/Cut04-1.mp3",
+   "same_as": "asset/audio/se/otologic/attack/斬る/Cut04-1.mp3"
+  },
+  {
+   "path": "asset/audio/se/otologic/attack/斬る/Cut04-2.mp3",
+   "same_as": "asset/audio/se/otologic/attack/斬る/Cut04-2.mp3"
+  },
+  {
+   "path": "asset/audio/se/otologic/attack/斬る/Cut04-3.mp3",
+   "same_as": "asset/audio/se/otologic/attack/斬る/Cut04-3.mp3"
+  },
+  {
+   "path": "asset/audio/se/otologic/attack/斬る/Cut04-4.mp3",
+   "same_as": "asset/audio/se/otologic/attack/斬る/Cut04-4.mp3"
+  },
+  {
+   "path": "asset/audio/se/otologic/attack/爆発/Explosion01-1(Short).mp3",
+   "same_as": "asset/audio/se/otologic/attack/爆発/Explosion01-1(Short).mp3"
+  },
+  {
+   "path": "asset/audio/se/otologic/attack/爆発/Explosion01-2(Long).mp3",
+   "same_as": "asset/audio/se/otologic/attack/爆発/Explosion01-2(Long).mp3"
+  },
+  {
+   "path": "asset/audio/se/otologic/attack/爆発/Explosion02-1(Long).mp3",
+   "same_as": "asset/audio/se/otologic/attack/爆発/Explosion02-1(Long).mp3"
+  },
+  {
+   "path": "asset/audio/se/otologic/attack/爆発/Explosion02-2(Short).mp3",
+   "same_as": "asset/audio/se/otologic/attack/爆発/Explosion02-2(Short).mp3"
+  },
+  {
+   "path": "asset/audio/se/otologic/attack/爆発/Explosion03-1(Long).mp3",
+   "same_as": "asset/audio/se/otologic/attack/爆発/Explosion03-1(Long).mp3"
+  },
+  {
+   "path": "asset/audio/se/otologic/attack/爆発/Explosion03-2(Short).mp3",
+   "same_as": "asset/audio/se/otologic/attack/爆発/Explosion03-2(Short).mp3"
+  },
+  {
+   "path": "asset/audio/se/otologic/attack/爆発/Explosion04-1(Short).mp3",
+   "same_as": "asset/audio/se/otologic/attack/爆発/Explosion04-1(Short).mp3"
+  },
+  {
+   "path": "asset/audio/se/otologic/attack/爆発/Explosion04-2(Long).mp3",
+   "same_as": "asset/audio/se/otologic/attack/爆発/Explosion04-2(Long).mp3"
+  },
+  {
+   "path": "asset/audio/se/otologic/attack/爆発/Explosion05-1(Short).mp3",
+   "same_as": "asset/audio/se/otologic/attack/爆発/Explosion05-1(Short).mp3"
+  },
+  {
+   "path": "asset/audio/se/otologic/attack/爆発/Explosion05-2(Long).mp3",
+   "same_as": "asset/audio/se/otologic/attack/爆発/Explosion05-2(Long).mp3"
+  },
+  {
+   "path": "asset/audio/se/otologic/attack/爆発/Explosion06-1(Long).mp3",
+   "same_as": "asset/audio/se/otologic/attack/爆発/Explosion06-1(Long).mp3"
+  },
+  {
+   "path": "asset/audio/se/otologic/attack/爆発/Explosion06-2(Short).mp3",
+   "same_as": "asset/audio/se/otologic/attack/爆発/Explosion06-2(Short).mp3"
+  },
+  {
+   "path": "asset/audio/se/otologic/attack/爆発/Explosion06-3(Short-Close).mp3",
+   "same_as": "asset/audio/se/otologic/attack/爆発/Explosion06-3(Short-Close).mp3"
+  },
+  {
+   "path": "asset/audio/se/otologic/attack/爆発/Explosion06-4(Long-Far).mp3",
+   "same_as": "asset/audio/se/otologic/attack/爆発/Explosion06-4(Long-Far).mp3"
+  },
+  {
+   "path": "asset/audio/se/otologic/attack/爆発/Explosion07-1(Dry).mp3",
+   "same_as": "asset/audio/se/otologic/attack/爆発/Explosion07-1(Dry).mp3"
+  },
+  {
+   "path": "asset/audio/se/otologic/attack/爆発/Explosion07-2(Close).mp3",
+   "same_as": "asset/audio/se/otologic/attack/爆発/Explosion07-2(Close).mp3"
+  },
+  {
+   "path": "asset/audio/se/otologic/attack/爆発/Explosion07-3(Far).mp3",
+   "same_as": "asset/audio/se/otologic/attack/爆発/Explosion07-3(Far).mp3"
+  },
+  {
+   "path": "asset/audio/se/otologic/attack/爆発/Explosion08-1(Long).mp3",
+   "same_as": "asset/audio/se/otologic/attack/爆発/Explosion08-1(Long).mp3"
+  },
+  {
+   "path": "asset/audio/se/otologic/attack/爆発/Explosion08-2(Short).mp3",
+   "same_as": "asset/audio/se/otologic/attack/爆発/Explosion08-2(Short).mp3"
+  },
+  {
+   "path": "asset/audio/se/otologic/attack/爆発/Explosion08-3(Long-Close).mp3",
+   "same_as": "asset/audio/se/otologic/attack/爆発/Explosion08-3(Long-Close).mp3"
+  },
+  {
+   "path": "asset/audio/se/otologic/attack/銃火器/Cannon01-1.mp3",
+   "same_as": "asset/audio/se/otologic/attack/銃火器/Cannon01-1.mp3"
+  },
+  {
+   "path": "asset/audio/se/otologic/attack/銃火器/Cannon01-2.mp3",
+   "same_as": "asset/audio/se/otologic/attack/銃火器/Cannon01-2.mp3"
+  },
+  {
+   "path": "asset/audio/se/otologic/attack/銃火器/Cannon01-3.mp3",
+   "same_as": "asset/audio/se/otologic/attack/銃火器/Cannon01-3.mp3"
+  },
+  {
+   "path": "asset/audio/se/otologic/attack/銃火器/Cannon01-4.mp3",
+   "same_as": "asset/audio/se/otologic/attack/銃火器/Cannon01-4.mp3"
+  },
+  {
+   "path": "asset/audio/se/otologic/attack/銃火器/Cannon01-5.mp3",
+   "same_as": "asset/audio/se/otologic/attack/銃火器/Cannon01-5.mp3"
+  },
+  {
+   "path": "asset/audio/se/otologic/attack/銃火器/Cannon01-6.mp3",
+   "same_as": "asset/audio/se/otologic/attack/銃火器/Cannon01-6.mp3"
+  },
+  {
+   "path": "asset/audio/se/otologic/attack/銃火器/Gunshot01-1.mp3",
+   "same_as": "asset/audio/se/otologic/attack/銃火器/Gunshot01-1.mp3"
+  },
+  {
+   "path": "asset/audio/se/otologic/attack/銃火器/Gunshot01-2.mp3",
+   "same_as": "asset/audio/se/otologic/attack/銃火器/Gunshot01-2.mp3"
+  },
+  {
+   "path": "asset/audio/se/otologic/attack/銃火器/Gunshot01-3.mp3",
+   "same_as": "asset/audio/se/otologic/attack/銃火器/Gunshot01-3.mp3"
+  },
+  {
+   "path": "asset/audio/se/otologic/attack/銃火器/Gunshot01-4.mp3",
+   "same_as": "asset/audio/se/otologic/attack/銃火器/Gunshot01-4.mp3"
+  },
+  {
+   "path": "asset/audio/se/otologic/attack/電撃・ビリビリ/Electric_Shock01-1(Long).mp3",
+   "same_as": "asset/audio/se/otologic/attack/電撃・ビリビリ/Electric_Shock01-1(Long).mp3"
+  },
+  {
+   "path": "asset/audio/se/otologic/attack/電撃・ビリビリ/Electric_Shock01-2(Mid).mp3",
+   "same_as": "asset/audio/se/otologic/attack/電撃・ビリビリ/Electric_Shock01-2(Mid).mp3"
+  },
+  {
+   "path": "asset/audio/se/otologic/attack/電撃・ビリビリ/Electric_Shock01-3(Short).mp3",
+   "same_as": "asset/audio/se/otologic/attack/電撃・ビリビリ/Electric_Shock01-3(Short).mp3"
+  },
+  {
+   "path": "asset/audio/se/otologic/attack/電撃・ビリビリ/Electric_Shock02-1(Short).mp3",
+   "same_as": "asset/audio/se/otologic/attack/電撃・ビリビリ/Electric_Shock02-1(Short).mp3"
+  },
+  {
+   "path": "asset/audio/se/otologic/attack/電撃・ビリビリ/Electric_Shock02-2(Long).mp3",
+   "same_as": "asset/audio/se/otologic/attack/電撃・ビリビリ/Electric_Shock02-2(Long).mp3"
+  },
+  {
+   "path": "asset/audio/se/otologic/attack/電撃・ビリビリ/Electric_Shock02-3(Reverb-Short).mp3",
+   "same_as": "asset/audio/se/otologic/attack/電撃・ビリビリ/Electric_Shock02-3(Reverb-Short).mp3"
+  },
+  {
+   "path": "asset/audio/se/otologic/attack/電撃・ビリビリ/Electric_Shock02-4(Reverb-Long).mp3",
+   "same_as": "asset/audio/se/otologic/attack/電撃・ビリビリ/Electric_Shock02-4(Reverb-Long).mp3"
+  },
+  {
+   "path": "asset/audio/se/otologic/attack/電撃・ビリビリ/Electric_Shock03-1(Timbre1-Short).mp3",
+   "same_as": "asset/audio/se/otologic/attack/電撃・ビリビリ/Electric_Shock03-1(Timbre1-Short).mp3"
+  },
+  {
+   "path": "asset/audio/se/otologic/attack/電撃・ビリビリ/Electric_Shock03-2(Timbre1-Long).mp3",
+   "same_as": "asset/audio/se/otologic/attack/電撃・ビリビリ/Electric_Shock03-2(Timbre1-Long).mp3"
+  },
+  {
+   "path": "asset/audio/se/otologic/attack/電撃・ビリビリ/Electric_Shock03-3(Timbre2-Short).mp3",
+   "same_as": "asset/audio/se/otologic/attack/電撃・ビリビリ/Electric_Shock03-3(Timbre2-Short).mp3"
+  },
+  {
+   "path": "asset/audio/se/otologic/attack/電撃・ビリビリ/Electric_Shock03-4(Timbre2-Long).mp3",
+   "same_as": "asset/audio/se/otologic/attack/電撃・ビリビリ/Electric_Shock03-4(Timbre2-Long).mp3"
+  },
+  {
+   "path": "asset/audio/se/otologic/attack/電撃・ビリビリ/Electric_Shock03-5(Timbre3-Short).mp3",
+   "same_as": "asset/audio/se/otologic/attack/電撃・ビリビリ/Electric_Shock03-5(Timbre3-Short).mp3"
+  },
+  {
+   "path": "asset/audio/se/otologic/attack/電撃・ビリビリ/Electric_Shock03-6(Timbre3-Long).mp3",
+   "same_as": "asset/audio/se/otologic/attack/電撃・ビリビリ/Electric_Shock03-6(Timbre3-Long).mp3"
+  },
+  {
+   "path": "asset/audio/se/otologic/attack/電撃・ビリビリ/Electric_Shock04-1(Mid).mp3",
+   "same_as": "asset/audio/se/otologic/attack/電撃・ビリビリ/Electric_Shock04-1(Mid).mp3"
+  },
+  {
+   "path": "asset/audio/se/otologic/attack/電撃・ビリビリ/Electric_Shock04-2(Long).mp3",
+   "same_as": "asset/audio/se/otologic/attack/電撃・ビリビリ/Electric_Shock04-2(Long).mp3"
+  },
+  {
+   "path": "asset/audio/se/otologic/attack/電撃・ビリビリ/Electric_Shock04-3(Short).mp3",
+   "same_as": "asset/audio/se/otologic/attack/電撃・ビリビリ/Electric_Shock04-3(Short).mp3"
+  },
+  {
+   "path": "asset/audio/se/otologic/attack/電撃・ビリビリ/Electric_Shock05-1(Long).mp3",
+   "same_as": "asset/audio/se/otologic/attack/電撃・ビリビリ/Electric_Shock05-1(Long).mp3"
+  },
+  {
+   "path": "asset/audio/se/otologic/attack/電撃・ビリビリ/Electric_Shock05-2(Mid).mp3",
+   "same_as": "asset/audio/se/otologic/attack/電撃・ビリビリ/Electric_Shock05-2(Mid).mp3"
+  },
+  {
+   "path": "asset/audio/se/otologic/attack/電撃・ビリビリ/Electric_Shock05-3(Short).mp3",
+   "same_as": "asset/audio/se/otologic/attack/電撃・ビリビリ/Electric_Shock05-3(Short).mp3"
+  },
+  {
+   "path": "asset/audio/se/otologic/attack/電撃・ビリビリ/Electric_Shock06-1(Short).mp3",
+   "same_as": "asset/audio/se/otologic/attack/電撃・ビリビリ/Electric_Shock06-1(Short).mp3"
+  },
+  {
+   "path": "asset/audio/se/otologic/attack/電撃・ビリビリ/Electric_Shock06-2(Mid).mp3",
+   "same_as": "asset/audio/se/otologic/attack/電撃・ビリビリ/Electric_Shock06-2(Mid).mp3"
+  },
+  {
+   "path": "asset/audio/se/otologic/attack/電撃・ビリビリ/Electric_Shock06-3(Long).mp3",
+   "same_as": "asset/audio/se/otologic/attack/電撃・ビリビリ/Electric_Shock06-3(Long).mp3"
+  },
+  {
+   "path": "asset/audio/se/otologic/attack/骨折/Fracture01-1(Dry).mp3",
+   "same_as": "asset/audio/se/otologic/attack/骨折/Fracture01-1(Dry).mp3"
+  },
+  {
+   "path": "asset/audio/se/otologic/attack/骨折/Fracture01-2(Dry).mp3",
+   "same_as": "asset/audio/se/otologic/attack/骨折/Fracture01-2(Dry).mp3"
+  },
+  {
+   "path": "asset/audio/se/otologic/attack/骨折/Fracture01-3(Reverb).mp3",
+   "same_as": "asset/audio/se/otologic/attack/骨折/Fracture01-3(Reverb).mp3"
+  },
+  {
+   "path": "asset/audio/se/otologic/attack/骨折/Fracture01-4(Reverb).mp3",
+   "same_as": "asset/audio/se/otologic/attack/骨折/Fracture01-4(Reverb).mp3"
+  },
+  {
+   "path": "asset/audio/se/otologic/attack/骨折/Fracture01-5(Delay).mp3",
+   "same_as": "asset/audio/se/otologic/attack/骨折/Fracture01-5(Delay).mp3"
+  },
+  {
+   "path": "asset/audio/se/otologic/attack/骨折/Fracture01-6(Delay).mp3",
+   "same_as": "asset/audio/se/otologic/attack/骨折/Fracture01-6(Delay).mp3"
+  },
+  {
+   "path": "asset/audio/se/otologic/attack/骨折/Fracture02-1(Dry).mp3",
+   "same_as": "asset/audio/se/otologic/attack/骨折/Fracture02-1(Dry).mp3"
+  },
+  {
+   "path": "asset/audio/se/otologic/attack/骨折/Fracture02-2(Dry).mp3",
+   "same_as": "asset/audio/se/otologic/attack/骨折/Fracture02-2(Dry).mp3"
+  },
+  {
+   "path": "asset/audio/se/otologic/attack/骨折/Fracture02-3(Reverb).mp3",
+   "same_as": "asset/audio/se/otologic/attack/骨折/Fracture02-3(Reverb).mp3"
+  },
+  {
+   "path": "asset/audio/se/otologic/attack/骨折/Fracture02-4(Reverb).mp3",
+   "same_as": "asset/audio/se/otologic/attack/骨折/Fracture02-4(Reverb).mp3"
+  },
+  {
+   "path": "asset/audio/se/otologic/attack/骨折/Fracture02-5(Delay).mp3",
+   "same_as": "asset/audio/se/otologic/attack/骨折/Fracture02-5(Delay).mp3"
+  },
+  {
+   "path": "asset/audio/se/otologic/attack/骨折/Fracture02-6(Delay).mp3",
+   "same_as": "asset/audio/se/otologic/attack/骨折/Fracture02-6(Delay).mp3"
+  },
+  {
+   "path": "asset/audio/se/otologic/attack/骨折/Fracture03-1(Dry).mp3",
+   "same_as": "asset/audio/se/otologic/attack/骨折/Fracture03-1(Dry).mp3"
+  },
+  {
+   "path": "asset/audio/se/otologic/attack/骨折/Fracture03-2(Reverb).mp3",
+   "same_as": "asset/audio/se/otologic/attack/骨折/Fracture03-2(Reverb).mp3"
+  },
+  {
+   "path": "asset/audio/se/otologic/attack/骨折/Fracture03-3(Delay).mp3",
+   "same_as": "asset/audio/se/otologic/attack/骨折/Fracture03-3(Delay).mp3"
+  }
+ ],
+ "total_files": 800,
+ "total_bytes": 26741008,
+ "by_category": {
+  "攻撃・格闘/打撃": 166,
+  "攻撃・格闘/斬る": 28,
+  "攻撃・格闘/爆発": 40,
+  "攻撃・格闘/銃火器": 20,
+  "攻撃・格闘/電撃・ビリビリ": 44,
+  "攻撃・格闘/骨折": 30,
+  "モーション/スイング": 132,
+  "モーション/スピード線": 60,
+  "モーション/俊敏": 100,
+  "モーション/倒れる": 42,
+  "モーション/叩く": 48,
+  "モーション/掴む": 68,
+  "モーション/震える": 22
+ }
+}
