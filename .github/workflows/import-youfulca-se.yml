@@ -1,0 +1,96 @@
+name: Import Youfulca SE assets
+on:
+  push:
+    paths:
+      - ".github/workflows/import-youfulca-se.yml"
+permissions:
+  contents: write
+jobs:
+  import:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0
+      - name: Download SE assets from youfulca.com and verify against manifest
+        run: |
+          python3 - <<'PY'
+          import csv, hashlib, io, os, urllib.request, zipfile
+
+          UPLOADS = "https://youfulca.com/wp-content/uploads/2022/08/"
+          # category zip -> (zip sha256, extracted top dir, dest dir)
+          ZIPS = {
+              "battle_sfx.zip": ("63fa038309bbee559440e4a272355ddde67ed31627f4f2eb2c1f81de1432ec8b", "battle_sfx_wav", "battle_sfx"),
+              "environmental_sfx.zip": ("69a7ccdbf6d1b94d60183dfaaba22e680a51b49ab51bdb779d4b2e0e276e63f4", "environmental_sfx", "environmental_sfx"),
+              "horror_sfx.zip": ("200d7eae2187c7ba6bfa99ebc428067dcce82bc1892088d0d60e9f0339d5aa67", "horror_sfx", "horror_sfx"),
+              "human_sfx.zip": ("959ce4ba4ca41b43efec27351606a374d2e8dfe6109e69ac04268880f2383409", "human_sfx", "human_sfx"),
+              "rpgmaker_systemSE.zip": ("e76d6094d6125dd383b900575e2b5077f4f2d11dfdcf4207afaebcf6053fa36e", "rpgmaker_systemSE", "rpgmaker_system"),
+          }
+          # Individual downloads that are not inside any zip.
+          INDIVIDUAL = {
+              "squashy-sticky_loop.ogg": ("6104023fedb8f0e547aea540708942088fc5627b6d9872c7e58f89e7e2ae224b", "asset/audio/se/horror_sfx/ogg/squashy-sticky_loop.ogg"),
+              "telephone_loop.ogg": ("b731b64c01c81e0d0c9534a1d3c507e2fbd98f78bda82ec4f44db8260200933d", "asset/audio/se/human_sfx/ogg/telephone_loop.ogg"),
+              "HeartBeat-slow_loop.ogg": ("73ea15cf67c0c384838052b1df542fc2bf5660c6873f62133f7372cc599e58f7", "asset/audio/se/human_sfx/ogg/HeartBeat-slow_loop.ogg"),
+          }
+
+          def fetch(name):
+              req = urllib.request.Request(UPLOADS + name, headers={"User-Agent": "Mozilla/5.0"})
+              return urllib.request.urlopen(req, timeout=120).read()
+
+          def write(path, data):
+              os.makedirs(os.path.dirname(path), exist_ok=True)
+              with open(path, "wb") as f:
+                  f.write(data)
+
+          for zip_name, (sha, top, dest) in ZIPS.items():
+              data = fetch(zip_name)
+              assert hashlib.sha256(data).hexdigest() == sha, f"sha mismatch {zip_name}"
+              with zipfile.ZipFile(io.BytesIO(data)) as z:
+                  for info in z.infolist():
+                      if info.is_dir():
+                          continue
+                      rel = info.filename
+                      assert rel.startswith(top + "/"), rel
+                      rel = rel[len(top) + 1:]
+                      raw = z.read(info)
+                      if rel.endswith(".txt"):
+                          write(f"asset/audio/se/{dest}/ファイルについて.txt",
+                                raw.decode("shift_jis").encode("utf-8"))
+                          continue
+                      if "/" not in rel and rel.endswith(".wav"):
+                          rel = "wav/" + rel
+                      write(f"asset/audio/se/{dest}/{rel}", raw)
+              print("imported", zip_name)
+
+          for name, (sha, dest) in INDIVIDUAL.items():
+              data = fetch(name)
+              assert hashlib.sha256(data).hexdigest() == sha, f"sha mismatch {name}"
+              write(dest, data)
+              print("imported", name)
+
+          # Verify every manifest row exists with the recorded hash.
+          with open("asset/audio/se/manifest.csv", encoding="utf-8") as f:
+              rows = list(csv.DictReader(f))
+          for row in rows:
+              data = open(row["path"], "rb").read()
+              assert len(data) == int(row["bytes"]), row["path"]
+              assert hashlib.sha256(data).hexdigest() == row["sha256"], row["path"]
+          print(f"verified {len(rows)} files against manifest.csv")
+          PY
+      - name: Commit assets and remove this workflow
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git rm -q .github/workflows/import-youfulca-se.yml
+          git add asset/audio/se
+          git commit -m "Add Youfulca SE assets (asset/audio/se)"
+          # A parallel asset import may advance main while this runs;
+          # rebase onto the latest main and retry instead of force-pushing.
+          for i in 1 2 3 4 5; do
+            if git push origin HEAD:main; then exit 0; fi
+            git fetch origin main
+            git rebase origin/main
+            sleep 10
+          done
+          git push origin HEAD:main
