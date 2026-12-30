@@ -1,0 +1,40 @@
+key,file,frames,motif,secondary,shape,material,note
+sierra_blood:main,skill_sierra_blood_main.webp,8,claw,rose,flurry,"PVFX Foundry melee/shadow-claw (CC0, nerijs itch.io) tinted",白紅血・血爪連撃
+sierra_blood:trans0,skill_sierra_blood_trans0.webp,8,claw,slasharc,flurry,"Magnific upklyak sword slash set 35496115 (Free, attribution required) cropped/tinted",渇望の爪
+jin_fireblade:main,skill_jin_fireblade_main.webp,8,katana,flame,arcWave,"PVFX Foundry melee/iaijutsu-sheathe-flash (CC0, nerijs itch.io) tinted",炎刀・暁の斬波
+jin_thunderblade:act0,skill_jin_thunderblade_act0.webp,8,windblade,lightning,flurry,pipoya particle/speedline36/戦闘エフェクトアニメ36/m減色前/pipo-btleffect148c.png (GitHub asset/VFX),雷刀・疾風斬
+jin_thunderblade:trans0,skill_jin_thunderblade_trans0.webp,8,katana,slasharc,iaido,"Magnific upklyak sword slash set 35496115 (Free, attribution required) cropped/tinted",神速の閃斬
+jin_odachi:main,skill_jin_odachi_main.webp,8,katana,slasharc,arcHeavy,"Magnific upklyak sword slash set 35496115 (Free, attribution required) cropped/tinted",大太刀・崩し斬り
+jin_odachi:act0,skill_jin_odachi_act0.webp,8,katana,slasharc,arc,"Magnific upklyak sword slash set 35496115 (Free, attribution required) cropped/tinted",大太刀・大薙ぎ
+jin_odachi:act2,skill_jin_odachi_act2.webp,8,katana,slasharc,dash,"Magnific upklyak sword slash set 35496115 (Free, attribution required) cropped/tinted",大太刀・突進斬り
+jin_odachi:cap,skill_jin_odachi_cap.webp,8,katana,slasharc,lineBig,"Magnific upklyak sword slash set 35496115 (Free, attribution required) cropped/tinted",大太刀奥義・理崩し天断
+jin_odachi:trans0,skill_jin_odachi_trans0.webp,8,katana,talisman,arcHeavy,"Magnific upklyak sword slash set 35496115 (Free, attribution required) cropped/tinted",格上殺しの一刀
+jin_odachi:trans1,skill_jin_odachi_trans1.webp,8,katana,talisman,arcHeavy,"PVFX Foundry melee/sword-combo (CC0, nerijs itch.io) tinted",薙ぎ払いの一刀
+jin_odachi:wps,skill_jin_odachi_wps.webp,8,slasharc,slasharc,trig:eliteBoss,"Magnific upklyak sword slash set 35496115 (Free, attribution required) cropped/tinted",格上断ち
+valeria_clawtail:act2,skill_valeria_clawtail_act2.webp,8,claw,slasharc,dash,"PVFX Foundry melee/shadow-claw (CC0, nerijs itch.io) tinted",裂爪・踏み込み
+valeria_clawtail:cap,skill_valeria_clawtail_cap.webp,8,claw,slasharc,arcBig,"Magnific upklyak sword slash set 35496115 (Free, attribution required) cropped/tinted",裂爪奥義・全てを引き裂く
+valeria_clawtail:wps,skill_valeria_clawtail_wps.webp,8,claw,slasharc,trig:bleeding,"Magnific upklyak sword slash set 35496115 (Free, attribution required) cropped/tinted",裂傷連鎖
+valeria_hound:main,skill_valeria_hound_main.webp,8,claw,fist,clawFlurry,"Magnific upklyak sword slash set 35496115 (Free, attribution required) cropped/tinted",猟犬の裂爪
+levia_dragon:main,skill_levia_dragon_main.webp,8,claw,fist,flurry,pipoya slash/claw25/戦闘エフェクトアニメ25/m/pipo-btleffect121.png (GitHub asset/VFX),竜爪・連打
+levia_dragon:act3,skill_levia_dragon_act3.webp,8,claw,fist,arcWide,"PVFX Foundry melee/dual-claw-rend (CC0, nerijs itch.io) tinted",竜爪・大薙ぎ
+levia_dragon:summon,skill_levia_dragon_summon.webp,8,claw,fist,summon,"Magnific upklyak sword slash set 35496115 (Free, attribution required) cropped/tinted",瘴気の眷属竜召喚
+levia_dragon:cap,skill_levia_dragon_cap.webp,8,claw,fist,novaBig,"Magnific upklyak sword slash set 35496115 (Free, attribution required) cropped/tinted",竜体奥義・ネクロミアズマリヴァイア
+levia_dragon:trans0,skill_levia_dragon_trans0.webp,8,claw,shockwave,flurry,"PVFX Foundry melee/dual-claw-rend (CC0, nerijs itch.io) tinted",連打の竜爪
+levia_dragon:trans1,skill_levia_dragon_trans1.webp,8,claw,shockwave,flurry,"Magnific upklyak sword slash set 35496115 (Free, attribution required) cropped/tinted",一撃の竜爪
+levia_dragon:toggle,skill_levia_dragon_toggle.webp,10,claw,fist,field,"Magnific upklyak sword slash set 35496115 (Free, attribution required) cropped/tinted",竜の静寂
+hit:slash,hit_slash.webp,5,slasharc,,wps,"Magnific upklyak sword slash set 35496115 (Free, attribution required) cropped/tinted",slash hit
+sys:roll,sys_roll.webp,8,windblade,,dash,"Magnific upklyak sword slash set 35496115 (Free, attribution required) cropped/tinted",roll
+slasharc:fire,enemy_slasharc_fire.webp,5,slasharc,,nova,"PVFX Foundry melee/heavy-cleave (CC0, nerijs itch.io) tinted",enemy motif
+slasharc:ice,enemy_slasharc_ice.webp,5,slasharc,,nova,"Magnific upklyak sword slash set 35496115 (Free, attribution required) cropped/tinted",enemy motif
+slasharc:lightning,enemy_slasharc_lightning.webp,5,slasharc,,nova,ParticleFX sword-slash-arc (GitHub asset/VFX/particlefx),enemy motif
+slasharc:light,enemy_slasharc_light.webp,5,slasharc,,nova,"Magnific upklyak sword slash set 35496115 (Free, attribution required) cropped/tinted",enemy motif
+slasharc:dark,enemy_slasharc_dark.webp,5,slasharc,,nova,"Magnific upklyak sword slash set 35496115 (Free, attribution required) cropped/tinted",enemy motif
+slasharc:poison,enemy_slasharc_poison.webp,5,slasharc,,nova,"Magnific upklyak sword slash set 35496115 (Free, attribution required) cropped/tinted",enemy motif
+slasharc:arcane,enemy_slasharc_arcane.webp,5,slasharc,,nova,"Magnific upklyak sword slash set 35496115 (Free, attribution required) cropped/tinted",enemy motif
+claw:fire,enemy_claw_fire.webp,5,claw,,nova,"Magnific upklyak sword slash set 35496115 (Free, attribution required) cropped/tinted",enemy motif
+claw:ice,enemy_claw_ice.webp,5,claw,,nova,"Magnific upklyak sword slash set 35496115 (Free, attribution required) cropped/tinted",enemy motif
+claw:lightning,enemy_claw_lightning.webp,5,claw,,nova,"PVFX Foundry melee/shadow-claw (CC0, nerijs itch.io) tinted",enemy motif
+claw:light,enemy_claw_light.webp,5,claw,,nova,"Magnific upklyak sword slash set 35496115 (Free, attribution required) cropped/tinted",enemy motif
+claw:dark,enemy_claw_dark.webp,5,claw,,nova,"PVFX Foundry melee/shadow-claw (CC0, nerijs itch.io) tinted",enemy motif
+claw:poison,enemy_claw_poison.webp,5,claw,,nova,"PVFX Foundry melee/dual-claw-rend (CC0, nerijs itch.io) tinted",enemy motif
+claw:arcane,enemy_claw_arcane.webp,5,claw,,nova,pipoya slash/claw25/戦闘エフェクトアニメ25/m/pipo-btleffect124.png (GitHub asset/VFX),enemy motif

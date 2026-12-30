@@ -1,0 +1,15 @@
+key,file,frames,motif,secondary,shape,material,note
+jin_fireblade:act0,skill_jin_fireblade_act0.webp,8,whirlwind,flame,arc,"Magnific upklyak tornado vortex 57171644 (Free, attribution required) cropped/tinted",炎刀・旋風斬
+jin_thunderblade:act2,skill_jin_thunderblade_act2.webp,8,whirlwind,lightning,arc,"Magnific upklyak tornado vortex 57171644 (Free, attribution required) cropped/tinted",雷刀・回転斬
+shia_fist:act0,skill_shia_fist_act0.webp,8,whirlwind,shockwave,arc,"Magnific upklyak tornado vortex 57171644 (Free, attribution required) cropped/tinted",黒拳・旋風脚
+rei_naginata:act0,skill_rei_naginata_act0.webp,8,whirlwind,slasharc,arc,"PVFX Foundry wind/tornado (CC0, nerijs itch.io) tinted",夕月薙刀・旋風
+valeria_clawtail:act0,skill_valeria_clawtail_act0.webp,8,whirlwind,slasharc,arc,"Magnific upklyak tornado vortex 57171644 (Free, attribution required) cropped/tinted",裂爪・旋風
+valeria_clawtail:act4,skill_valeria_clawtail_act4.webp,8,whirlwind,slasharc,nova,"Magnific upklyak tornado vortex 57171644 (Free, attribution required) cropped/tinted",裂爪・大旋風
+levia_spikes:cap,skill_levia_spikes_cap.webp,8,whirlwind,thorn,novaBig,pipoya slash/slash48/戦闘エフェクトアニメ13/640×480/pipo-btleffect088a.png (GitHub asset/VFX),棘翼奥義・朽翼の嵐
+whirlwind:fire,enemy_whirlwind_fire.webp,5,whirlwind,,nova,"Magnific upklyak tornado vortex 57171644 (Free, attribution required) cropped/tinted",enemy motif
+whirlwind:ice,enemy_whirlwind_ice.webp,5,whirlwind,,nova,"PVFX Foundry melee/whirlwind-cyclone-slash (CC0, nerijs itch.io) tinted",enemy motif
+whirlwind:lightning,enemy_whirlwind_lightning.webp,5,whirlwind,,nova,"PVFX Foundry melee/whirlwind-cyclone-slash (CC0, nerijs itch.io) tinted",enemy motif
+whirlwind:light,enemy_whirlwind_light.webp,5,whirlwind,,nova,"PVFX Foundry wind/whirlwind (CC0, nerijs itch.io) tinted",enemy motif
+whirlwind:dark,enemy_whirlwind_dark.webp,5,whirlwind,,nova,"Magnific upklyak tornado vortex 57171644 (Free, attribution required) cropped/tinted",enemy motif
+whirlwind:poison,enemy_whirlwind_poison.webp,5,whirlwind,,nova,"PVFX Foundry wind/cyclone-launch (CC0, nerijs itch.io) tinted",enemy motif
+whirlwind:arcane,enemy_whirlwind_arcane.webp,5,whirlwind,,nova,"PVFX Foundry wind/cyclone-launch (CC0, nerijs itch.io) tinted",enemy motif

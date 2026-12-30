@@ -1,0 +1,580 @@
+key,file,frames,motif,secondary,shape,material,note
+sierra_seian:main,skill_sierra_seian_main.webp,8,cross,starfield,cross,"PVFX Foundry melee/x-slash (CC0, nerijs itch.io) tinted",聖闇十字・双極光条
+sierra_seian:act0,skill_sierra_seian_act0.webp,8,heal,starfield,heal,"PVFX Foundry holy/holy-heal (CC0, nerijs itch.io) tinted",治癒と蝕みの祈り
+sierra_seian:act1,skill_sierra_seian_act1.webp,8,cross,starfield,placed,"PVFX Foundry melee/x-slash (CC0, nerijs itch.io) tinted",浄化と堕落の十字
+sierra_seian:act2,skill_sierra_seian_act2.webp,8,magiccircle,starfield,ring,"PVFX Foundry arcane/magic-circle (CC0, nerijs itch.io) tinted",聖闇の審判円
+sierra_seian:act3,skill_sierra_seian_act3.webp,8,chain,starfield,chain,"PVFX Foundry shadow/spectral-chains (CC0, nerijs itch.io) tinted",蝕みの連鎖
+sierra_seian:act4,skill_sierra_seian_act4.webp,8,bell,starfield,rain,"PVFX Foundry holy/sacred-bell-ring (CC0, nerijs itch.io) tinted",大聖堂と深淵の鐘
+sierra_seian:summon,skill_sierra_seian_summon.webp,8,bat,starfield,summon,"PVFX Foundry summons/familiar-poof (CC0, nerijs itch.io) tinted",白蝙蝠召喚
+sierra_seian:cap,skill_sierra_seian_cap.webp,8,cross,starfield,crossBig,"PVFX Foundry melee/x-slash (CC0, nerijs itch.io) tinted",聖闇十字・リヒテルの裁き
+sierra_seian:trans0,skill_sierra_seian_trans0.webp,8,cross,vortex,cross,"PVFX Foundry melee/x-slash (CC0, nerijs itch.io) tinted",聖女の十字
+sierra_seian:wps,skill_sierra_seian_wps.webp,8,cross,starfield,trig:ailmented,"PVFX Foundry melee/x-slash (CC0, nerijs itch.io) tinted",双極の残光
+sierra_frost:main,skill_sierra_frost_main.webp,8,rose,icecrystal,fan,"PVFX Foundry ambient/cherry-petals (CC0, nerijs itch.io) tinted",氷薔薇の散華
+sierra_frost:act0,skill_sierra_frost_act0.webp,8,rose,icecrystal,field,"PVFX Foundry wind/petal-gust (CC0, nerijs itch.io) tinted",氷結薔薇園
+sierra_frost:act1,skill_sierra_frost_act1.webp,8,icecrystal,icecrystal,payoffDetonate,"PVFX Foundry ice/cryo-crystal-ring (CC0, nerijs itch.io) tinted",凍結爆発
+sierra_frost:act2,skill_sierra_frost_act2.webp,8,thorn,icecrystal,flurryProj,"PVFX Foundry nature/earth-spike (CC0, nerijs itch.io) tinted",氷槍連射
+sierra_frost:act3,skill_sierra_frost_act3.webp,8,snowstorm,icecrystal,nova,"PVFX Foundry ice/blizzard (CC0, nerijs itch.io) tinted",絶対零度の吹雪
+sierra_frost:act4,skill_sierra_frost_act4.webp,8,rose,icecrystal,placed,"PVFX Foundry wind/petal-gust (CC0, nerijs itch.io) tinted",氷晶の大薔薇
+sierra_frost:cap,skill_sierra_frost_cap.webp,8,snowstorm,icecrystal,fieldBig,"PVFX Foundry ice/blizzard (CC0, nerijs itch.io) tinted",白の世界
+sierra_frost:trans0,skill_sierra_frost_trans0.webp,8,petals,orb,fan,"PVFX Foundry wind/petal-gust (CC0, nerijs itch.io) tinted",散華の極み
+sierra_frost:trans1,skill_sierra_frost_trans1.webp,8,rose,orb,fan,"PVFX Foundry ambient/cherry-petals (CC0, nerijs itch.io) tinted",一輪の氷薔薇
+sierra_frost:wps,skill_sierra_frost_wps.webp,8,icecrystal,icecrystal,trig:frozen,"PVFX Foundry ice/ice-shatter (CC0, nerijs itch.io) tinted",氷砕き
+sierra_blood:main,skill_sierra_blood_main.webp,8,claw,rose,flurry,"PVFX Foundry melee/shadow-claw (CC0, nerijs itch.io) tinted",白紅血・血爪連撃
+sierra_blood:act0,skill_sierra_blood_act0.webp,8,rose,rose,arc,"PVFX Foundry ambient/cherry-petals (CC0, nerijs itch.io) tinted",血薔薇乱舞
+sierra_blood:act2,skill_sierra_blood_act2.webp,8,rose,rose,payoffDetonate,"PVFX Foundry wind/petal-gust (CC0, nerijs itch.io) tinted",血薔薇の開花
+sierra_blood:act3,skill_sierra_blood_act3.webp,8,moon,rose,placed,"PVFX Foundry ambient/starfield-twinkle (CC0, nerijs itch.io) tinted",血月落とし
+sierra_blood:act4,skill_sierra_blood_act4.webp,8,blood,rose,heal,"PVFX Foundry shadow/blood-nova (CC0, nerijs itch.io) tinted",血の供宴
+sierra_blood:cap,skill_sierra_blood_cap.webp,8,rose,rose,novaBig,"PVFX Foundry wind/petal-gust (CC0, nerijs itch.io) tinted",血薔薇大爆発・真祖の渇望
+sierra_blood:trans1,skill_sierra_blood_trans1.webp,8,rose,slasharc,flurry,"PVFX Foundry ambient/cherry-petals (CC0, nerijs itch.io) tinted",薔薇園の爪
+sierra_blood:toggle,skill_sierra_blood_toggle.webp,10,blood,rose,field,"PVFX Foundry shadow/blood-nova (CC0, nerijs itch.io) tinted",白紅血の渇望
+sierra_blood:wps,skill_sierra_blood_wps.webp,8,blood,rose,trig:bleeding,"PVFX Foundry shadow/blood-nova (CC0, nerijs itch.io) tinted",血脈の逆流
+sierra_eyes:main,skill_sierra_eyes_main.webp,8,eye,petals,beam,"PVFX Foundry telegraphs/lock-on-reticle (CC0, nerijs itch.io) tinted",凝視の貫通光線
+sierra_eyes:act0,skill_sierra_eyes_act0.webp,8,eye,petals,placed,"PVFX Foundry shadow/doom-mark (CC0, nerijs itch.io) tinted",魔眼・深淵凝視
+sierra_eyes:act1,skill_sierra_eyes_act1.webp,8,eye,petals,curse,"PVFX Foundry telegraphs/lock-on-reticle (CC0, nerijs itch.io) tinted",拘束の魔眼
+sierra_eyes:act2,skill_sierra_eyes_act2.webp,8,eye,petals,dash,"PVFX Foundry telegraphs/lock-on-reticle (CC0, nerijs itch.io) tinted",魔眼・瞬きの刃
+sierra_eyes:act3,skill_sierra_eyes_act3.webp,8,target,petals,execute,"PVFX Foundry telegraphs/lock-on-reticle (CC0, nerijs itch.io) tinted",弱点穿ち
+sierra_eyes:act4,skill_sierra_eyes_act4.webp,8,barrier,petals,barrier,"PVFX Foundry arcane/mana-shield (CC0, nerijs itch.io) tinted",魔眼・反射結界
+sierra_eyes:cap,skill_sierra_eyes_cap.webp,8,eye,petals,novaBig,"PVFX Foundry shadow/doom-mark (CC0, nerijs itch.io) tinted",魔眼・万象看破
+sierra_eyes:trans0,skill_sierra_eyes_trans0.webp,8,eye,orb,beam,"PVFX Foundry telegraphs/lock-on-reticle (CC0, nerijs itch.io) tinted",貫通の魔眼
+sierra_eyes:trans1,skill_sierra_eyes_trans1.webp,8,eye,orb,beam,"PVFX Foundry telegraphs/lock-on-reticle (CC0, nerijs itch.io) tinted",拡散の魔眼
+sierra_eyes:toggle,skill_sierra_eyes_toggle.webp,10,eye,petals,field,"PVFX Foundry telegraphs/lock-on-reticle (CC0, nerijs itch.io) tinted",魔眼覚醒
+jin_fireblade:main,skill_jin_fireblade_main.webp,8,katana,flame,arcWave,"PVFX Foundry melee/iaijutsu-sheathe-flash (CC0, nerijs itch.io) tinted",炎刀・暁の斬波
+jin_fireblade:act1,skill_jin_fireblade_act1.webp,8,flame,flame,dash,"PVFX Foundry fire/fire-breath (CC0, nerijs itch.io) tinted",炎刀・踏み込み斬り
+jin_fireblade:act2,skill_jin_fireblade_act2.webp,8,petals,flame,fan,"PVFX Foundry wind/petal-gust (CC0, nerijs itch.io) tinted",炎の散華
+jin_fireblade:act3,skill_jin_fireblade_act3.webp,8,flame,flame,payoffDetonate,"PVFX Foundry fire/phoenix-burst (CC0, nerijs itch.io) tinted",理崩しの炎刀・残火
+jin_fireblade:act4,skill_jin_fireblade_act4.webp,8,flamepillar,flame,rain,"PVFX Foundry fire/fire-pillar (CC0, nerijs itch.io) tinted",炎柱・暁
+jin_fireblade:cap,skill_jin_fireblade_cap.webp,8,flame,flame,novaBig,"PVFX Foundry fire/flame-ring (CC0, nerijs itch.io) tinted",炎刀奥義・暁天焼尽
+jin_fireblade:trans0,skill_jin_fireblade_trans0.webp,8,flame,slasharc,arcWave,"PVFX Foundry fire/incinerate (CC0, nerijs itch.io) tinted",斬波の炎刀
+jin_fireblade:trans1,skill_jin_fireblade_trans1.webp,8,flame,slasharc,arcWave,"PVFX Foundry fire/flame-ring (CC0, nerijs itch.io) tinted",近接の炎刀
+jin_fireblade:toggle,skill_jin_fireblade_toggle.webp,10,flame,flame,field,"PVFX Foundry fire/incinerate (CC0, nerijs itch.io) tinted",退魔の炎衣
+jin_fireblade:wps,skill_jin_fireblade_wps.webp,8,flame,flame,trig:burning,"PVFX Foundry fire/incinerate (CC0, nerijs itch.io) tinted",残火の跳躍
+jin_thunderblade:main,skill_jin_thunderblade_main.webp,8,lightning,lightning,iaido,"PVFX Foundry lightning/chain-lightning (CC0, nerijs itch.io) tinted",雷刀・閃斬
+jin_thunderblade:act1,skill_jin_thunderblade_act1.webp,8,lightning,lightning,placed,"PVFX Foundry lightning/chain-lightning (CC0, nerijs itch.io) tinted",雷刀・落雷斬
+jin_thunderblade:act3,skill_jin_thunderblade_act3.webp,8,lightning,lightning,counter,"PVFX Foundry lightning/lightning-strike (CC0, nerijs itch.io) tinted",雷刀・瞬雷返し
+jin_thunderblade:act4,skill_jin_thunderblade_act4.webp,8,lightning,lightning,flurryProj,"PVFX Foundry lightning/arc-discharge (CC0, nerijs itch.io) tinted",雷刀連射・閃槍
+jin_thunderblade:trans1,skill_jin_thunderblade_trans1.webp,8,lightning,slasharc,iaido,"PVFX Foundry lightning/lightning-strike (CC0, nerijs itch.io) tinted",重雷の閃斬
+jin_thunderblade:toggle,skill_jin_thunderblade_toggle.webp,10,lightning,lightning,field,"PVFX Foundry lightning/arc-discharge (CC0, nerijs itch.io) tinted",退魔の雷衣
+jin_thunderblade:wps,skill_jin_thunderblade_wps.webp,8,lightning,lightning,trig:paralyzed,"PVFX Foundry lightning/lightning-strike (CC0, nerijs itch.io) tinted",落雷の残響
+jin_odachi:act1,skill_jin_odachi_act1.webp,8,groundcrack,slasharc,line,"PVFX Foundry nature/fissure (CC0, nerijs itch.io) tinted",大太刀・地割り
+jin_odachi:act3,skill_jin_odachi_act3.webp,8,sigil,slasharc,curse,"PVFX Foundry shadow/hex-sigil (CC0, nerijs itch.io) tinted",理崩しの宣告
+jin_odachi:act4,skill_jin_odachi_act4.webp,8,groundcrack,slasharc,placed,"PVFX Foundry nature/fissure (CC0, nerijs itch.io) tinted",大太刀・落下斬り
+jin_odachi:trans1,skill_jin_odachi_trans1.webp,8,katana,talisman,arcHeavy,"PVFX Foundry melee/sword-combo (CC0, nerijs itch.io) tinted",薙ぎ払いの一刀
+jin_shingan:main,skill_jin_shingan_main.webp,8,eye,talisman,arcCounter,"PVFX Foundry telegraphs/lock-on-reticle (CC0, nerijs itch.io) tinted",心眼・崩し斬り
+jin_shingan:act0,skill_jin_shingan_act0.webp,8,heal,talisman,heal,"PVFX Foundry holy/healing-rain (CC0, nerijs itch.io) tinted",退魔の呼吸・癒し
+jin_shingan:act1,skill_jin_shingan_act1.webp,8,magiccircle,talisman,field,"PVFX Foundry arcane/magic-circle (CC0, nerijs itch.io) tinted",退魔円・暁
+jin_shingan:act3,skill_jin_shingan_act3.webp,8,magiccircle,talisman,trap,"PVFX Foundry arcane/magic-circle (CC0, nerijs itch.io) tinted",退魔陣・暁
+jin_shingan:act4,skill_jin_shingan_act4.webp,8,eye,talisman,nova,"PVFX Foundry shadow/doom-mark (CC0, nerijs itch.io) tinted",心眼・全方位看破
+jin_shingan:cap,skill_jin_shingan_cap.webp,8,eye,talisman,novaBig,"PVFX Foundry telegraphs/lock-on-reticle (CC0, nerijs itch.io) tinted",心眼奥義・暁天退魔
+jin_shingan:trans0,skill_jin_shingan_trans0.webp,8,eye,starfield,arcCounter,"PVFX Foundry shadow/doom-mark (CC0, nerijs itch.io) tinted",守りの心眼
+jin_shingan:trans1,skill_jin_shingan_trans1.webp,8,eye,starfield,arcCounter,"PVFX Foundry shadow/doom-mark (CC0, nerijs itch.io) tinted",攻めの心眼
+jin_shingan:toggle,skill_jin_shingan_toggle.webp,10,barrier,talisman,field,"PVFX Foundry arcane/mana-shield (CC0, nerijs itch.io) tinted",退魔結界
+jin_shingan:wps,skill_jin_shingan_wps.webp,8,eye,talisman,trig:counterHit,"PVFX Foundry telegraphs/lock-on-reticle (CC0, nerijs itch.io) tinted",理の看破
+aura_void:main,skill_aura_void_main.webp,8,comet,vortex,comet,"PVFX Foundry fire/meteor-strike (CC0, nerijs itch.io) tinted",虚無の彗星
+aura_void:act1,skill_aura_void_act1.webp,8,vortex,vortex,nova,"PVFX Foundry shadow/void-implosion (CC0, nerijs itch.io) tinted",虚無の渦
+aura_void:act3,skill_aura_void_act3.webp,8,comet,vortex,rain,"PVFX Foundry fire/meteor-strike (CC0, nerijs itch.io) tinted",虚無彗星連射
+aura_void:cap,skill_aura_void_cap.webp,8,vortex,vortex,fieldBig,"PVFX Foundry shadow/void-rift (CC0, nerijs itch.io) tinted",虚無奥義・全ては無へ
+aura_void:trans0,skill_aura_void_trans0.webp,8,comet,vortex,comet,"PVFX Foundry bullets/spiral-star (CC0, nerijs itch.io) tinted",彗星の虚無
+aura_void:trans1,skill_aura_void_trans1.webp,8,vortex,vortex,comet,"PVFX Foundry water/whirlpool (CC0, nerijs itch.io) tinted",凝縮の虚無
+aura_void:toggle,skill_aura_void_toggle.webp,10,vortex,vortex,field,"PVFX Foundry shadow/void-rift (CC0, nerijs itch.io) tinted",虚無の衣
+aura_chaos:act0,skill_aura_chaos_act0.webp,8,chaosmandala,chaosmandala,placed,"PVFX Foundry arcane/magic-circle (CC0, nerijs itch.io) tinted",混沌の爆発
+aura_chaos:act1,skill_aura_chaos_act1.webp,8,petals,chaosmandala,fan,"PVFX Foundry wind/autumn-breeze (CC0, nerijs itch.io) tinted",混沌の散華
+aura_chaos:act2,skill_aura_chaos_act2.webp,8,vortex,chaosmandala,vortex,"PVFX Foundry arcane/gravity-well (CC0, nerijs itch.io) tinted",混沌の渦
+aura_chaos:act4,skill_aura_chaos_act4.webp,8,chaosmandala,chaosmandala,curse,"PVFX Foundry bullets/spiral-star (CC0, nerijs itch.io) tinted",混沌の宣告
+aura_chaos:cap,skill_aura_chaos_cap.webp,8,sleep,chaosmandala,novaBig,"PVFX Foundry emotes/sleep-zzz (CC0, nerijs itch.io) tinted",混沌奥義・夢の終わり
+aura_chaos:trans1,skill_aura_chaos_trans1.webp,8,chaosmandala,orb,orb,"PVFX Foundry bullets/spiral-star (CC0, nerijs itch.io) tinted",凝縮の混沌
+aura_chaos:toggle,skill_aura_chaos_toggle.webp,10,chaosmandala,chaosmandala,field,"PVFX Foundry arcane/magic-circle (CC0, nerijs itch.io) tinted",混沌の衣
+aura_chaos:wps,skill_aura_chaos_wps.webp,8,chaosmandala,chaosmandala,trig:variedAilment,"PVFX Foundry arcane/magic-circle (CC0, nerijs itch.io) tinted",種類数狂宴
+aura_creation:act0,skill_aura_creation_act0.webp,8,sprout,orb,heal,"PVFX Foundry nature/sprout-burst (CC0, nerijs itch.io) tinted",無からの再生
+aura_creation:act2,skill_aura_creation_act2.webp,8,sprout,orb,payoffConvert,"PVFX Foundry nature/bloom-heal (CC0, nerijs itch.io) tinted",反転創造・再生の芽
+aura_creation:act3,skill_aura_creation_act3.webp,8,garden,orb,field,"PVFX Foundry nature/bloom-heal (CC0, nerijs itch.io) tinted",創造の園
+aura_creation:summon,skill_aura_creation_summon.webp,8,book,orb,summon,"PVFX Foundry cards/card-draw-whoosh (CC0, nerijs itch.io) tinted",物語の眷属召喚
+aura_creation:cap,skill_aura_creation_cap.webp,8,sprout,orb,novaBig,"PVFX Foundry nature/bloom-heal (CC0, nerijs itch.io) tinted",反転創造奥義・無から有へ
+aura_creation:trans0,skill_aura_creation_trans0.webp,8,shard,starfield,bounce,"PVFX Foundry impacts/armor-break-shards (CC0, nerijs itch.io) tinted",跳躍の光片
+aura_creation:toggle,skill_aura_creation_toggle.webp,10,sprout,orb,field,"PVFX Foundry nature/sprout-burst (CC0, nerijs itch.io) tinted",創造の衣
+aura_creation:wps,skill_aura_creation_wps.webp,8,sprout,orb,trig:kill,"PVFX Foundry nature/bloom-heal (CC0, nerijs itch.io) tinted",有の顕現
+aura_story:act1,skill_aura_story_act1.webp,8,note,note,fan,"PVFX Foundry emotes/music-notes (CC0, nerijs itch.io) tinted",言霊の散華
+aura_story:act3,skill_aura_story_act3.webp,8,note,note,flurryProj,"PVFX Foundry emotes/music-notes (CC0, nerijs itch.io) tinted",言霊連射
+aura_story:act4,skill_aura_story_act4.webp,8,sleep,note,field,"PVFX Foundry emotes/sleep-zzz (CC0, nerijs itch.io) tinted",眠りの物語
+aura_story:cap,skill_aura_story_cap.webp,8,note,note,fieldBig,"PVFX Foundry emotes/music-notes (CC0, nerijs itch.io) tinted",言霊奥義・終わらない物語
+aura_story:trans0,skill_aura_story_trans0.webp,8,note,petals,note,"PVFX Foundry emotes/music-notes (CC0, nerijs itch.io) tinted",跳躍の音符
+aura_story:trans1,skill_aura_story_trans1.webp,8,note,petals,note,"PVFX Foundry emotes/music-notes (CC0, nerijs itch.io) tinted",和音の音符
+aura_story:toggle,skill_aura_story_toggle.webp,10,book,note,field,"PVFX Foundry cards/card-draw-whoosh (CC0, nerijs itch.io) tinted",物語の衣
+aura_story:wps,skill_aura_story_wps.webp,8,book,note,trig:sleeping,"PVFX Foundry cards/card-draw-whoosh (CC0, nerijs itch.io) tinted",最終章
+shia_fist:main,skill_shia_fist_main.webp,8,fist,shockwave,flurry,"PVFX Foundry impacts/heavy-punch-ring (CC0, nerijs itch.io) tinted",黒拳・連打
+shia_fist:act1,skill_shia_fist_act1.webp,8,fist,shockwave,dash,"PVFX Foundry impacts/punch-hit (CC0, nerijs itch.io) tinted",黒拳・踏み込み
+shia_fist:act2,skill_shia_fist_act2.webp,8,groundcrack,shockwave,line,"PVFX Foundry impacts/ground-slam (CC0, nerijs itch.io) tinted",黒拳・地割り
+shia_fist:cap,skill_shia_fist_cap.webp,8,fist,shockwave,novaBig,"PVFX Foundry melee/palm-strike-burst (CC0, nerijs itch.io) tinted",黒拳奥義・シアエガの拳
+shia_fist:trans0,skill_shia_fist_trans0.webp,8,fist,fist,flurry,"PVFX Foundry melee/palm-strike-burst (CC0, nerijs itch.io) tinted",連打の黒拳
+shia_fist:trans1,skill_shia_fist_trans1.webp,8,fist,fist,flurry,"PVFX Foundry melee/palm-strike-burst (CC0, nerijs itch.io) tinted",一撃の黒拳
+shia_fist:toggle,skill_shia_fist_toggle.webp,10,stance,shockwave,field,"PVFX Foundry status/power-up-aura (CC0, nerijs itch.io) tinted",黒の構え
+shia_fist:wps,skill_shia_fist_wps.webp,8,shockwave,shockwave,trig:dazed,"PVFX Foundry impacts/shockwave-ring (CC0, nerijs itch.io) tinted",圧殺の衝撃
+shia_tentacle:main,skill_shia_tentacle_main.webp,8,tentacle,tentacle,tentacle,"PVFX Foundry shadow/shadow-tendrils (CC0, nerijs itch.io) tinted",深淵触手・薙ぎ払い
+shia_tentacle:act0,skill_shia_tentacle_act0.webp,8,tentacle,tentacle,field,"PVFX Foundry shadow/shadow-tendrils (CC0, nerijs itch.io) tinted",触手の園
+shia_tentacle:act1,skill_shia_tentacle_act1.webp,8,tentacle,tentacle,curse,"PVFX Foundry shadow/shadow-tendrils (CC0, nerijs itch.io) tinted",深淵拘束の宣告
+shia_tentacle:act2,skill_shia_tentacle_act2.webp,8,tentacle,tentacle,rain,"PVFX Foundry shadow/shadow-tendrils (CC0, nerijs itch.io) tinted",触手の落下
+shia_tentacle:act3,skill_shia_tentacle_act3.webp,8,tentacle,tentacle,vortex,"PVFX Foundry shadow/shadow-tendrils (CC0, nerijs itch.io) tinted",深淵触手・絡め取る渦
+shia_tentacle:act4,skill_shia_tentacle_act4.webp,8,tentacle,tentacle,nova,"PVFX Foundry shadow/shadow-tendrils (CC0, nerijs itch.io) tinted",触手の渦・大
+shia_tentacle:trans1,skill_shia_tentacle_trans1.webp,8,tentacle,vortex,tentacle,"PVFX Foundry shadow/shadow-tendrils (CC0, nerijs itch.io) tinted",巨腕の触手
+shia_tentacle:toggle,skill_shia_tentacle_toggle.webp,10,tentacle,tentacle,field,"PVFX Foundry shadow/shadow-tendrils (CC0, nerijs itch.io) tinted",深淵の衣
+shia_tentacle:wps,skill_shia_tentacle_wps.webp,8,tentacle,tentacle,trig:bound,"PVFX Foundry shadow/shadow-tendrils (CC0, nerijs itch.io) tinted",絡め取る渦
+shia_blackmagic:main,skill_shia_blackmagic_main.webp,8,orb,vortex,orb,"PVFX Foundry arcane/arcane-orb-projectile (CC0, nerijs itch.io) tinted",黒魔力の珠
+shia_blackmagic:act1,skill_shia_blackmagic_act1.webp,8,vortex,vortex,vortex,"PVFX Foundry shadow/void-implosion (CC0, nerijs itch.io) tinted",黒魔力の渦
+shia_blackmagic:act2,skill_shia_blackmagic_act2.webp,8,petals,vortex,fan,"PVFX Foundry wind/autumn-breeze (CC0, nerijs itch.io) tinted",黒魔力の散華
+shia_blackmagic:act3,skill_shia_blackmagic_act3.webp,8,orb,vortex,flurryProj,"PVFX Foundry bullets/energy-orb (CC0, nerijs itch.io) tinted",黒魔力連射
+shia_blackmagic:act4,skill_shia_blackmagic_act4.webp,8,skull,vortex,curse,"PVFX Foundry emotes/dread-skull (CC0, nerijs itch.io) tinted",恐怖の宣告
+shia_blackmagic:cap,skill_shia_blackmagic_cap.webp,8,wave,vortex,beamBig,"PVFX Foundry water/water-jet (CC0, nerijs itch.io) tinted",黒魔力奥義・漆黒の奔流
+shia_blackmagic:trans0,skill_shia_blackmagic_trans0.webp,8,orb,orb,orb,"PVFX Foundry bullets/plasma-pellet (CC0, nerijs itch.io) tinted",分裂の黒魔力
+shia_blackmagic:trans1,skill_shia_blackmagic_trans1.webp,8,orb,orb,orb,"PVFX Foundry arcane/arcane-orb-projectile (CC0, nerijs itch.io) tinted",凝縮の黒魔力
+shia_blackmagic:toggle,skill_shia_blackmagic_toggle.webp,10,skull,vortex,field,"PVFX Foundry emotes/dread-skull (CC0, nerijs itch.io) tinted",黒魔力の衣
+shia_blackmagic:wps,skill_shia_blackmagic_wps.webp,8,skull,vortex,trig:feared,"PVFX Foundry shadow/grave-rise (CC0, nerijs itch.io) tinted",恐怖の残滓・爆
+shia_song:main,skill_shia_song_main.webp,8,note,note,note,"PVFX Foundry emotes/music-notes (CC0, nerijs itch.io) tinted",憎悪の音符
+shia_song:act0,skill_shia_song_act0.webp,8,soundwave,note,ring,"PVFX Foundry wind/shock-cone (CC0, nerijs itch.io) tinted",絶叫の波動
+shia_song:act1,skill_shia_song_act1.webp,8,note,note,curse,"PVFX Foundry emotes/music-notes (CC0, nerijs itch.io) tinted",混乱の歌
+shia_song:act2,skill_shia_song_act2.webp,8,note,note,fan,"PVFX Foundry emotes/music-notes (CC0, nerijs itch.io) tinted",音符の散華
+shia_song:act3,skill_shia_song_act3.webp,8,note,note,field,"PVFX Foundry emotes/music-notes (CC0, nerijs itch.io) tinted",歌の園
+shia_song:act4,skill_shia_song_act4.webp,8,soundwave,note,nova,"PVFX Foundry wind/sonic-boom (CC0, nerijs itch.io) tinted",絶叫の大波動
+shia_song:cap,skill_shia_song_cap.webp,8,note,note,fieldBig,"PVFX Foundry emotes/music-notes (CC0, nerijs itch.io) tinted",歌奥義・シアエガの絶唱
+shia_song:trans1,skill_shia_song_trans1.webp,8,note,petals,note,"PVFX Foundry emotes/music-notes (CC0, nerijs itch.io) tinted",和音の音符
+shia_song:toggle,skill_shia_song_toggle.webp,10,note,note,field,"PVFX Foundry emotes/music-notes (CC0, nerijs itch.io) tinted",歌の衣
+kuto_inferno:main,skill_kuto_inferno_main.webp,8,comet,flame,comet,"PVFX Foundry bullets/spiral-star (CC0, nerijs itch.io) tinted",劫火の彗星
+kuto_inferno:act0,skill_kuto_inferno_act0.webp,8,flame,flame,placed,"PVFX Foundry fire/incinerate (CC0, nerijs itch.io) tinted",劫火の爆発
+kuto_inferno:act1,skill_kuto_inferno_act1.webp,8,flame,flame,field,"PVFX Foundry fire/flame-ring (CC0, nerijs itch.io) tinted",劫火の園
+kuto_inferno:act2,skill_kuto_inferno_act2.webp,8,petals,flame,fan,"PVFX Foundry ambient/cherry-petals (CC0, nerijs itch.io) tinted",劫火の散華
+kuto_inferno:act4,skill_kuto_inferno_act4.webp,8,flame,flame,payoffDetonate,"PVFX Foundry fire/flame-ring (CC0, nerijs itch.io) tinted",劫火烙印・魂焼き
+kuto_inferno:cap,skill_kuto_inferno_cap.webp,8,flame,flame,fieldBig,"PVFX Foundry fire/flame-ring (CC0, nerijs itch.io) tinted",劫火奥義・クトゥグア顕現
+kuto_inferno:trans0,skill_kuto_inferno_trans0.webp,8,comet,flame,comet,"PVFX Foundry bullets/spiral-star (CC0, nerijs itch.io) tinted",彗星の劫火
+kuto_inferno:trans1,skill_kuto_inferno_trans1.webp,8,flame,flame,comet,"PVFX Foundry fire/flame-ring (CC0, nerijs itch.io) tinted",凝縮の劫火
+kuto_inferno:toggle,skill_kuto_inferno_toggle.webp,10,flame,flame,field,"PVFX Foundry fire/phoenix-burst (CC0, nerijs itch.io) tinted",劫火の衣
+kuto_inferno:wps,skill_kuto_inferno_wps.webp,8,flame,flame,trig:burning,"PVFX Foundry fire/flame-ring (CC0, nerijs itch.io) tinted",燃焼爆破
+kuto_heat:main,skill_kuto_heat_main.webp,8,beamline,flame,beam,"PVFX Foundry arcane/arcane-beam (CC0, nerijs itch.io) tinted",熱線
+kuto_heat:act0,skill_kuto_heat_act0.webp,8,flame,flame,field,"PVFX Foundry fire/incinerate (CC0, nerijs itch.io) tinted",熱量の園
+kuto_heat:act2,skill_kuto_heat_act2.webp,8,flame,flame,curse,"PVFX Foundry fire/fire-breath (CC0, nerijs itch.io) tinted",熱量の宣告
+kuto_heat:act3,skill_kuto_heat_act3.webp,8,beamline,flame,beamPierce,"PVFX Foundry scifi/laser-beam (CC0, nerijs itch.io) tinted",熱線・貫通
+kuto_heat:act4,skill_kuto_heat_act4.webp,8,flame,flame,rain,"PVFX Foundry fire/phoenix-burst (CC0, nerijs itch.io) tinted",熱量の落下
+kuto_heat:cap,skill_kuto_heat_cap.webp,8,explosion,flame,novaBig,"PVFX Foundry explosions/big-explosion (CC0, nerijs itch.io) tinted",熱量奥義・エネルギー支配
+kuto_heat:trans0,skill_kuto_heat_trans0.webp,8,beamline,lightning,beam,"PVFX Foundry scifi/laser-beam (CC0, nerijs itch.io) tinted",屈折の熱線
+kuto_heat:trans1,skill_kuto_heat_trans1.webp,8,beamline,lightning,beam,"PVFX Foundry arcane/arcane-beam (CC0, nerijs itch.io) tinted",凝縮の熱線
+kuto_heat:toggle,skill_kuto_heat_toggle.webp,10,flame,flame,field,"PVFX Foundry fire/fire-breath (CC0, nerijs itch.io) tinted",熱量の衣
+kuto_heat:wps,skill_kuto_heat_wps.webp,8,flame,flame,trig:overheated,"PVFX Foundry fire/fire-breath (CC0, nerijs itch.io) tinted",熱量還流
+kuto_tools:main,skill_kuto_tools_main.webp,8,gear,target,bolt,"PVFX Foundry crafting/forge-sparks (CC0, nerijs itch.io) tinted",道具・射出装置
+kuto_tools:act0,skill_kuto_tools_act0.webp,8,gear,target,trap,"PVFX Foundry crafting/forge-sparks (CC0, nerijs itch.io) tinted",道具・爆発装置
+kuto_tools:act2,skill_kuto_tools_act2.webp,8,gear,target,orbit,"PVFX Foundry crafting/forge-sparks (CC0, nerijs itch.io) tinted",叡智の道具・自動迎撃
+kuto_tools:act3,skill_kuto_tools_act3.webp,8,gear,target,flurryProj,"PVFX Foundry crafting/forge-sparks (CC0, nerijs itch.io) tinted",道具連射
+kuto_tools:act4,skill_kuto_tools_act4.webp,8,gear,target,field,"PVFX Foundry crafting/forge-sparks (CC0, nerijs itch.io) tinted",道具の園
+kuto_tools:summon,skill_kuto_tools_summon.webp,8,gear,target,summon,"PVFX Foundry scifi/nanobot-swarm (CC0, nerijs itch.io) tinted",自動人形召喚
+kuto_tools:cap,skill_kuto_tools_cap.webp,8,crystal,target,novaBig,"PVFX Foundry ambient/crystal-glow (CC0, nerijs itch.io) tinted",道具奥義・叡智の結晶
+kuto_tools:trans0,skill_kuto_tools_trans0.webp,8,gear,orb,bolt,"PVFX Foundry crafting/forge-sparks (CC0, nerijs itch.io) tinted",連射の射出装置
+kuto_tools:trans1,skill_kuto_tools_trans1.webp,8,gear,orb,bolt,"PVFX Foundry crafting/forge-sparks (CC0, nerijs itch.io) tinted",重弾の射出装置
+kuto_tools:toggle,skill_kuto_tools_toggle.webp,10,gear,target,field,"PVFX Foundry scifi/nanobot-swarm (CC0, nerijs itch.io) tinted",道具の衣
+kuto_tools:wps,skill_kuto_tools_wps.webp,8,gear,target,trig:shotHit,"PVFX Foundry crafting/forge-sparks (CC0, nerijs itch.io) tinted",自動迎撃の跳弾
+kuto_concept:main,skill_kuto_concept_main.webp,8,concept,flame,orb,"PVFX Foundry arcane/dispel (CC0, nerijs itch.io) tinted",概念焼却の珠
+kuto_concept:act0,skill_kuto_concept_act0.webp,8,sigil,flame,curse,"PVFX Foundry shadow/hex-sigil (CC0, nerijs itch.io) tinted",概念の宣告
+kuto_concept:act1,skill_kuto_concept_act1.webp,8,flame,flame,field,"PVFX Foundry fire/phoenix-burst (CC0, nerijs itch.io) tinted",概念焼却の園
+kuto_concept:act2,skill_kuto_concept_act2.webp,8,concept,flame,rain,"PVFX Foundry arcane/dispel (CC0, nerijs itch.io) tinted",概念の落下
+kuto_concept:act3,skill_kuto_concept_act3.webp,8,flame,flame,ring,"PVFX Foundry fire/flame-ring (CC0, nerijs itch.io) tinted",概念焼却の波動
+kuto_concept:act4,skill_kuto_concept_act4.webp,8,chaosmandala,flame,curse,"PVFX Foundry arcane/magic-circle (CC0, nerijs itch.io) tinted",発狂の概念
+kuto_concept:cap,skill_kuto_concept_cap.webp,8,flame,flame,fieldBig,"PVFX Foundry fire/flame-ring (CC0, nerijs itch.io) tinted",概念奥義・宇宙を焼く炎
+kuto_concept:trans0,skill_kuto_concept_trans0.webp,8,concept,chaosmandala,orb,"PVFX Foundry arcane/dispel (CC0, nerijs itch.io) tinted",分裂の概念
+kuto_concept:trans1,skill_kuto_concept_trans1.webp,8,concept,chaosmandala,orb,"PVFX Foundry arcane/dispel (CC0, nerijs itch.io) tinted",凝縮の概念
+kuto_concept:toggle,skill_kuto_concept_toggle.webp,10,concept,flame,field,"PVFX Foundry arcane/dispel (CC0, nerijs itch.io) tinted",概念の衣
+rei_naginata:main,skill_rei_naginata_main.webp,8,moon,slasharc,arcWide,"PVFX Foundry ambient/starfield-twinkle (CC0, nerijs itch.io) tinted",夕月薙刀・薙ぎ払い
+rei_naginata:act0,skill_rei_naginata_act0.webp,8,whirlwind,slasharc,arc,"PVFX Foundry wind/tornado (CC0, nerijs itch.io) tinted",夕月薙刀・旋風
+rei_naginata:act1,skill_rei_naginata_act1.webp,8,moon,slasharc,dash,"PVFX Foundry bullets/crescent-wave (CC0, nerijs itch.io) tinted",夕月薙刀・踏み込み
+rei_naginata:act2,skill_rei_naginata_act2.webp,8,petals,slasharc,fan,"PVFX Foundry wind/autumn-breeze (CC0, nerijs itch.io) tinted",薙刀の散華
+rei_naginata:act3,skill_rei_naginata_act3.webp,8,moon,slasharc,counter,"PVFX Foundry bullets/crescent-wave (CC0, nerijs itch.io) tinted",夕月薙刀・月輪返し
+rei_naginata:trans0,skill_rei_naginata_trans0.webp,8,naginata,soulwisp,arcWide,"PVFX Foundry melee/scythe-reap (CC0, nerijs itch.io) tinted",疾走の薙刀
+rei_naginata:trans1,skill_rei_naginata_trans1.webp,8,naginata,soulwisp,arcWide,"PVFX Foundry melee/spear-thrust (CC0, nerijs itch.io) tinted",重薙ぎの薙刀
+rei_naginata:wps,skill_rei_naginata_wps.webp,8,moon,slasharc,trig:bleeding,"PVFX Foundry ambient/starfield-twinkle (CC0, nerijs itch.io) tinted",月輪の返し
+rei_nether:main,skill_rei_nether_main.webp,8,soulwisp,soulwisp,orb,"PVFX Foundry summons/spirit-wisp-orbit (CC0, nerijs itch.io) tinted",冥界の魂珠
+rei_nether:act0,skill_rei_nether_act0.webp,8,soulwisp,soulwisp,field,"PVFX Foundry shadow/soul-drain (CC0, nerijs itch.io) tinted",冥界の園
+rei_nether:act1,skill_rei_nether_act1.webp,8,soulwisp,soulwisp,curse,"PVFX Foundry shadow/ghost-wisp (CC0, nerijs itch.io) tinted",魂縛の宣告
+rei_nether:act2,skill_rei_nether_act2.webp,8,soulwisp,soulwisp,rain,"PVFX Foundry shadow/soul-drain (CC0, nerijs itch.io) tinted",冥界の落下
+rei_nether:act3,skill_rei_nether_act3.webp,8,vortex,soulwisp,vortex,"PVFX Foundry water/whirlpool (CC0, nerijs itch.io) tinted",冥界の渦
+rei_nether:act4,skill_rei_nether_act4.webp,8,soulwisp,soulwisp,nova,"PVFX Foundry summons/spirit-wisp-orbit (CC0, nerijs itch.io) tinted",魂縛・大
+rei_nether:summon,skill_rei_nether_summon.webp,8,soulbird,soulwisp,summon,"PVFX Foundry summons/fairy-companion-loop (CC0, nerijs itch.io) tinted",冥界の魂鳥召喚
+rei_nether:cap,skill_rei_nether_cap.webp,8,summoncircle,soulwisp,fieldBig,"PVFX Foundry shadow/necro-summon-circle (CC0, nerijs itch.io) tinted",冥界奥義・黄泉比良坂
+rei_nether:trans0,skill_rei_nether_trans0.webp,8,soulwisp,vortex,orb,"PVFX Foundry shadow/soul-drain (CC0, nerijs itch.io) tinted",分裂の魂珠
+rei_nether:trans1,skill_rei_nether_trans1.webp,8,soulwisp,vortex,orb,"PVFX Foundry summons/spirit-wisp-orbit (CC0, nerijs itch.io) tinted",凝縮の魂珠
+rei_nether:toggle,skill_rei_nether_toggle.webp,10,soulwisp,soulwisp,field,"PVFX Foundry summons/spirit-wisp-orbit (CC0, nerijs itch.io) tinted",冥界の衣
+rei_nether:wps,skill_rei_nether_wps.webp,8,soulbird,soulwisp,trig:soulBound,"PVFX Foundry holy/angel-feathers (CC0, nerijs itch.io) tinted",魂縛の鳥
+rei_talisman:main,skill_rei_talisman_main.webp,8,talisman,starfield,talisman,"PVFX Foundry cards/card-draw-whoosh (CC0, nerijs itch.io) tinted",霊符・夕月
+rei_talisman:act0,skill_rei_talisman_act0.webp,8,talisman,starfield,placed,"PVFX Foundry cards/card-draw-whoosh (CC0, nerijs itch.io) tinted",符術・爆発符
+rei_talisman:act1,skill_rei_talisman_act1.webp,8,heal,starfield,heal,"PVFX Foundry holy/holy-heal (CC0, nerijs itch.io) tinted",巫術の癒し
+rei_talisman:act2,skill_rei_talisman_act2.webp,8,barrier,starfield,field,"PVFX Foundry holy/shield-bubble (CC0, nerijs itch.io) tinted",符術の結界
+rei_talisman:act3,skill_rei_talisman_act3.webp,8,talisman,starfield,flurryProj,"PVFX Foundry cards/card-draw-whoosh (CC0, nerijs itch.io) tinted",霊符連射
+rei_talisman:act4,skill_rei_talisman_act4.webp,8,talisman,starfield,curse,"PVFX Foundry cards/card-draw-whoosh (CC0, nerijs itch.io) tinted",符術の宣告
+rei_talisman:trans0,skill_rei_talisman_trans0.webp,8,talisman,orb,talisman,"PVFX Foundry arcane/rune-trap (CC0, nerijs itch.io) tinted",追尾の霊符
+rei_talisman:trans1,skill_rei_talisman_trans1.webp,8,talisman,orb,talisman,"PVFX Foundry arcane/rune-trap (CC0, nerijs itch.io) tinted",散弾の霊符
+rei_talisman:toggle,skill_rei_talisman_toggle.webp,10,talisman,starfield,field,"PVFX Foundry cards/card-draw-whoosh (CC0, nerijs itch.io) tinted",符術の衣
+rei_talisman:wps,skill_rei_talisman_wps.webp,8,talisman,starfield,trig:hurt,"PVFX Foundry cards/card-draw-whoosh (CC0, nerijs itch.io) tinted",結界符の反撃
+rei_soulsight:main,skill_rei_soulsight_main.webp,8,eye,petals,homing,"PVFX Foundry telegraphs/lock-on-reticle (CC0, nerijs itch.io) tinted",霊視の魂珠
+rei_soulsight:act0,skill_rei_soulsight_act0.webp,8,eye,petals,curse,"PVFX Foundry telegraphs/lock-on-reticle (CC0, nerijs itch.io) tinted",魂の看破
+rei_soulsight:act1,skill_rei_soulsight_act1.webp,8,eye,petals,ring,"PVFX Foundry shadow/doom-mark (CC0, nerijs itch.io) tinted",霊視の波動
+rei_soulsight:act2,skill_rei_soulsight_act2.webp,8,petals,petals,fan,"PVFX Foundry wind/autumn-breeze (CC0, nerijs itch.io) tinted",霊視の散華
+rei_soulsight:act3,skill_rei_soulsight_act3.webp,8,eye,petals,beam,"PVFX Foundry shadow/doom-mark (CC0, nerijs itch.io) tinted",霊視・貫通の凝視
+rei_soulsight:act4,skill_rei_soulsight_act4.webp,8,sleep,petals,field,"PVFX Foundry emotes/sleep-zzz (CC0, nerijs itch.io) tinted",眠りの霊視
+rei_soulsight:cap,skill_rei_soulsight_cap.webp,8,eye,petals,novaBig,"PVFX Foundry shadow/doom-mark (CC0, nerijs itch.io) tinted",霊視奥義・魂の真実
+rei_soulsight:trans0,skill_rei_soulsight_trans0.webp,8,soulwisp,poisonmist,homing,"PVFX Foundry shadow/ghost-wisp (CC0, nerijs itch.io) tinted",追跡の魂珠
+rei_soulsight:trans1,skill_rei_soulsight_trans1.webp,8,soulwisp,poisonmist,homing,"PVFX Foundry summons/spirit-wisp-orbit (CC0, nerijs itch.io) tinted",散弾の魂珠
+rei_soulsight:wps,skill_rei_soulsight_wps.webp,8,soulwisp,petals,trig:confused,"PVFX Foundry shadow/soul-drain (CC0, nerijs itch.io) tinted",魂の綻び・爆
+valeria_angle:main,skill_valeria_angle_main.webp,8,anglerift,anglerift,angleCut,"PVFX Foundry shadow/void-rift (CC0, nerijs itch.io) tinted",角度断ち
+valeria_angle:act0,skill_valeria_angle_act0.webp,8,anglerift,anglerift,dash,"PVFX Foundry summons/rift-spawn-tear (CC0, nerijs itch.io) tinted",角度転移・斬撃
+valeria_angle:act1,skill_valeria_angle_act1.webp,8,anglerift,anglerift,rain,"PVFX Foundry shadow/void-rift (CC0, nerijs itch.io) tinted",角度の落下
+valeria_angle:act2,skill_valeria_angle_act2.webp,8,anglerift,anglerift,fan,"PVFX Foundry shadow/void-rift (CC0, nerijs itch.io) tinted",角度の散華
+valeria_angle:act3,skill_valeria_angle_act3.webp,8,anglerift,anglerift,curse,"PVFX Foundry summons/rift-spawn-tear (CC0, nerijs itch.io) tinted",角度断裂の宣告
+valeria_angle:act4,skill_valeria_angle_act4.webp,8,anglerift,anglerift,placed,"PVFX Foundry summons/rift-spawn-tear (CC0, nerijs itch.io) tinted",角度転移・大斬撃
+valeria_angle:cap,skill_valeria_angle_cap.webp,8,anglerift,anglerift,novaBig,"PVFX Foundry summons/rift-spawn-tear (CC0, nerijs itch.io) tinted",角度奥義・無限射程
+valeria_angle:trans1,skill_valeria_angle_trans1.webp,8,anglerift,thorn,angleCut,"PVFX Foundry shadow/void-rift (CC0, nerijs itch.io) tinted",連鎖角度断ち
+valeria_angle:toggle,skill_valeria_angle_toggle.webp,10,anglerift,anglerift,field,"PVFX Foundry summons/rift-spawn-tear (CC0, nerijs itch.io) tinted",角度の衣
+valeria_clawtail:main,skill_valeria_clawtail_main.webp,8,tail,slasharc,tailArc,"PVFX Foundry melee/whip-crack (CC0, nerijs itch.io) tinted",5又尾・薙ぎ払い
+valeria_clawtail:act1,skill_valeria_clawtail_act1.webp,8,tail,slasharc,arcWide,"PVFX Foundry melee/whip-crack (CC0, nerijs itch.io) tinted",尾の大薙ぎ
+valeria_clawtail:act2,skill_valeria_clawtail_act2.webp,8,claw,slasharc,dash,"PVFX Foundry melee/shadow-claw (CC0, nerijs itch.io) tinted",裂爪・踏み込み
+valeria_clawtail:act3,skill_valeria_clawtail_act3.webp,8,thorn,slasharc,flurryProj,"PVFX Foundry nature/thorn-wall (CC0, nerijs itch.io) tinted",尾の連射・棘
+valeria_clawtail:trans0,skill_valeria_clawtail_trans0.webp,8,tail,thorn,tailArc,"PVFX Foundry melee/whip-crack (CC0, nerijs itch.io) tinted",裂傷の尾
+valeria_clawtail:trans1,skill_valeria_clawtail_trans1.webp,8,tail,thorn,tailArc,"PVFX Foundry melee/whip-crack (CC0, nerijs itch.io) tinted",薙ぎ払いの尾
+valeria_clawtail:toggle,skill_valeria_clawtail_toggle.webp,10,paw,slasharc,field,"PVFX Foundry melee/dual-claw-rend (CC0, nerijs itch.io) tinted",猟犬の構え
+valeria_hound:act0,skill_valeria_hound_act0.webp,8,target,fist,curse,"PVFX Foundry ui/target-lock-bracket (CC0, nerijs itch.io) tinted",標的の宣告
+valeria_hound:act1,skill_valeria_hound_act1.webp,8,paw,fist,dash,"PVFX Foundry melee/dual-claw-rend (CC0, nerijs itch.io) tinted",猟犬の突進
+valeria_hound:act3,skill_valeria_hound_act3.webp,8,paw,fist,rain,"PVFX Foundry melee/dual-claw-rend (CC0, nerijs itch.io) tinted",猟犬の落下
+valeria_hound:act4,skill_valeria_hound_act4.webp,8,target,fist,nova,"PVFX Foundry telegraphs/lock-on-reticle (CC0, nerijs itch.io) tinted",標的の宣告・大
+valeria_hound:summon,skill_valeria_hound_summon.webp,8,paw,fist,summon,"PVFX Foundry melee/dual-claw-rend (CC0, nerijs itch.io) tinted",角度の猟犬召喚
+valeria_hound:cap,skill_valeria_hound_cap.webp,8,paw,fist,fieldBig,"PVFX Foundry melee/dual-claw-rend (CC0, nerijs itch.io) tinted",猟犬奥義・絶対に逃がさない
+valeria_hound:trans0,skill_valeria_hound_trans0.webp,8,paw,petals,clawFlurry,"PVFX Foundry melee/dual-claw-rend (CC0, nerijs itch.io) tinted",群れの猟犬
+valeria_hound:trans1,skill_valeria_hound_trans1.webp,8,paw,petals,clawFlurry,"PVFX Foundry melee/dual-claw-rend (CC0, nerijs itch.io) tinted",単独の猟犬
+valeria_hound:toggle,skill_valeria_hound_toggle.webp,10,paw,fist,field,"PVFX Foundry melee/dual-claw-rend (CC0, nerijs itch.io) tinted",猟犬の衣
+valeria_hound:wps,skill_valeria_hound_wps.webp,8,target,fist,trig:feared,"PVFX Foundry ui/target-lock-bracket (CC0, nerijs itch.io) tinted",逃走路封鎖
+valeria_police:main,skill_valeria_police_main.webp,8,thorn,thorn,homing,"PVFX Foundry nature/earth-spike (CC0, nerijs itch.io) tinted",尾棘・追跡射出
+valeria_police:act0,skill_valeria_police_act0.webp,8,anglerift,thorn,placed,"PVFX Foundry summons/rift-spawn-tear (CC0, nerijs itch.io) tinted",角度落撃
+valeria_police:act1,skill_valeria_police_act1.webp,8,barrier,thorn,field,"PVFX Foundry holy/aegis-ward (CC0, nerijs itch.io) tinted",追跡結界・計算
+valeria_police:act2,skill_valeria_police_act2.webp,8,thorn,thorn,fan,"PVFX Foundry nature/earth-spike (CC0, nerijs itch.io) tinted",尾棘の散華
+valeria_police:act3,skill_valeria_police_act3.webp,8,thorn,thorn,flurryProj,"PVFX Foundry nature/thorn-wall (CC0, nerijs itch.io) tinted",尾棘連射
+valeria_police:act4,skill_valeria_police_act4.webp,8,target,thorn,rain,"PVFX Foundry telegraphs/lock-on-reticle (CC0, nerijs itch.io) tinted",計算の落撃
+valeria_police:cap,skill_valeria_police_cap.webp,8,scales,thorn,novaBig,"PVFX Foundry holy/blessing-beam (CC0, nerijs itch.io) tinted",宇宙警察奥義・秩序の執行
+valeria_police:trans1,skill_valeria_police_trans1.webp,8,thorn,lightning,homing,"PVFX Foundry hazards/thorny-briar-snap (CC0, nerijs itch.io) tinted",散弾の尾棘
+valeria_police:toggle,skill_valeria_police_toggle.webp,10,starfield,thorn,field,"PVFX Foundry ambient/starfield-twinkle (CC0, nerijs itch.io) tinted",宇宙警察の衣
+valeria_police:wps,skill_valeria_police_wps.webp,8,scales,thorn,trig:paralyzed,"PVFX Foundry cards/dice-roll-sparkle (CC0, nerijs itch.io) tinted",追跡計算・拘束射撃
+levia_miasma:main,skill_levia_miasma_main.webp,8,poisonmist,poisonmist,breath,"PVFX Foundry hazards/poison-gas-vent (CC0, nerijs itch.io) tinted",瘴気の吐息
+levia_miasma:act0,skill_levia_miasma_act0.webp,8,poisonmist,poisonmist,field,"PVFX Foundry hazards/poison-gas-vent (CC0, nerijs itch.io) tinted",瘴気の園
+levia_miasma:act1,skill_levia_miasma_act1.webp,8,poisonmist,poisonmist,curse,"PVFX Foundry nature/poison-cloud (CC0, nerijs itch.io) tinted",瘴毒の宣告
+levia_miasma:act2,skill_levia_miasma_act2.webp,8,poisonmist,poisonmist,fan,"PVFX Foundry hazards/poison-gas-vent (CC0, nerijs itch.io) tinted",瘴気の散華
+levia_miasma:act3,skill_levia_miasma_act3.webp,8,poisonmist,poisonmist,flurryProj,"PVFX Foundry hazards/poison-gas-vent (CC0, nerijs itch.io) tinted",瘴気連射
+levia_miasma:act4,skill_levia_miasma_act4.webp,8,poisonmist,poisonmist,rain,"PVFX Foundry hazards/poison-gas-vent (CC0, nerijs itch.io) tinted",瘴気の落下
+levia_miasma:cap,skill_levia_miasma_cap.webp,8,poisonmist,poisonmist,fieldBig,"PVFX Foundry nature/poison-cloud (CC0, nerijs itch.io) tinted",瘴気奥義・死の谷の瘴気
+levia_miasma:trans0,skill_levia_miasma_trans0.webp,8,poisonmist,poisonmist,breath,"PVFX Foundry hazards/poison-gas-vent (CC0, nerijs itch.io) tinted",拡散の吐息
+levia_miasma:trans1,skill_levia_miasma_trans1.webp,8,poisonmist,poisonmist,breath,"PVFX Foundry hazards/poison-gas-vent (CC0, nerijs itch.io) tinted",濃縮の吐息
+levia_miasma:toggle,skill_levia_miasma_toggle.webp,10,poisonmist,poisonmist,field,"PVFX Foundry nature/poison-cloud (CC0, nerijs itch.io) tinted",瘴気の静寂
+levia_miasma:wps,skill_levia_miasma_wps.webp,8,poisonmist,poisonmist,trig:poisoned,"PVFX Foundry nature/poison-cloud (CC0, nerijs itch.io) tinted",腐食の霧・爆
+levia_venom:main,skill_levia_venom_main.webp,8,thorn,poisonmist,spike,"PVFX Foundry nature/earth-spike (CC0, nerijs itch.io) tinted",猛毒の棘
+levia_venom:act0,skill_levia_venom_act0.webp,8,poisonmist,poisonmist,placed,"PVFX Foundry hazards/poison-gas-vent (CC0, nerijs itch.io) tinted",猛毒の爆発
+levia_venom:act1,skill_levia_venom_act1.webp,8,poisonmist,poisonmist,field,"PVFX Foundry nature/poison-cloud (CC0, nerijs itch.io) tinted",猛毒の園
+levia_venom:act2,skill_levia_venom_act2.webp,8,poisonmist,poisonmist,curse,"PVFX Foundry nature/poison-cloud (CC0, nerijs itch.io) tinted",猛毒の宣告
+levia_venom:act3,skill_levia_venom_act3.webp,8,thorn,poisonmist,flurryProj,"PVFX Foundry hazards/thorny-briar-snap (CC0, nerijs itch.io) tinted",猛毒連射
+levia_venom:cap,skill_levia_venom_cap.webp,8,poisonmist,poisonmist,novaBig,"PVFX Foundry nature/poison-cloud (CC0, nerijs itch.io) tinted",猛毒奥義・細胞死滅
+levia_venom:trans0,skill_levia_venom_trans0.webp,8,thorn,vortex,spike,"PVFX Foundry hazards/thorny-briar-snap (CC0, nerijs itch.io) tinted",増殖の棘
+levia_venom:trans1,skill_levia_venom_trans1.webp,8,poisonmist,vortex,spike,"PVFX Foundry nature/poison-cloud (CC0, nerijs itch.io) tinted",巨棘の猛毒
+levia_venom:toggle,skill_levia_venom_toggle.webp,10,poisonmist,poisonmist,field,"PVFX Foundry nature/poison-cloud (CC0, nerijs itch.io) tinted",猛毒の衣
+levia_venom:wps,skill_levia_venom_wps.webp,8,poisonmist,poisonmist,trig:poisoned,"PVFX Foundry nature/poison-cloud (CC0, nerijs itch.io) tinted",溶解爆破
+levia_spikes:main,skill_levia_spikes_main.webp,8,tail,thorn,tailArc,"PVFX Foundry water/water-whip (CC0, nerijs itch.io) tinted",尾の薙ぎ払い
+levia_spikes:act0,skill_levia_spikes_act0.webp,8,thorn,thorn,fan,"PVFX Foundry nature/earth-spike (CC0, nerijs itch.io) tinted",棘の散華
+levia_spikes:act1,skill_levia_spikes_act1.webp,8,wing,thorn,dash,"PVFX Foundry holy/angelic-wings (CC0, nerijs itch.io) tinted",翼の突進
+levia_spikes:act2,skill_levia_spikes_act2.webp,8,tail,thorn,arcWide,"PVFX Foundry water/water-whip (CC0, nerijs itch.io) tinted",尾の大薙ぎ
+levia_spikes:act3,skill_levia_spikes_act3.webp,8,thorn,thorn,flurryProj,"PVFX Foundry nature/thorn-wall (CC0, nerijs itch.io) tinted",棘連射
+levia_spikes:act4,skill_levia_spikes_act4.webp,8,thorn,thorn,nova,"PVFX Foundry nature/thorn-wall (CC0, nerijs itch.io) tinted",棘の大散華
+levia_spikes:trans1,skill_levia_spikes_trans1.webp,8,thorn,slasharc,tailArc,"PVFX Foundry nature/earth-spike (CC0, nerijs itch.io) tinted",裂傷の棘
+levia_spikes:toggle,skill_levia_spikes_toggle.webp,10,wing,thorn,field,"PVFX Foundry holy/angelic-wings (CC0, nerijs itch.io) tinted",翼の構え
+levia_spikes:wps,skill_levia_spikes_wps.webp,8,poisonmist,thorn,trig:paralyzed,"PVFX Foundry hazards/poison-gas-vent (CC0, nerijs itch.io) tinted",麻痺毒の散布
+levia_dragon:act1,skill_levia_dragon_act1.webp,8,sprout,fist,heal,"PVFX Foundry nature/sprout-burst (CC0, nerijs itch.io) tinted",再生の息吹
+levia_dragon:act2,skill_levia_dragon_act2.webp,8,shockwave,fist,placed,"PVFX Foundry impacts/floor-bounce-shock (CC0, nerijs itch.io) tinted",竜体の落下
+levia_dragon:act3,skill_levia_dragon_act3.webp,8,claw,fist,arcWide,"PVFX Foundry melee/dual-claw-rend (CC0, nerijs itch.io) tinted",竜爪・大薙ぎ
+levia_dragon:act4,skill_levia_dragon_act4.webp,8,shockwave,fist,nova,"PVFX Foundry impacts/floor-bounce-shock (CC0, nerijs itch.io) tinted",竜体の大震天
+levia_dragon:trans0,skill_levia_dragon_trans0.webp,8,claw,shockwave,flurry,"PVFX Foundry melee/dual-claw-rend (CC0, nerijs itch.io) tinted",連打の竜爪
+levia_dragon:wps,skill_levia_dragon_wps.webp,8,soundwave,fist,trig:hurt,"PVFX Foundry wind/shock-cone (CC0, nerijs itch.io) tinted",再生の咆哮
+naia_chaosknife:act0,skill_naia_chaosknife_act0.webp,8,knife,chaosmandala,dash,"PVFX Foundry projectiles/shuriken-flight (CC0, nerijs itch.io) tinted",混沌の踏み込み
+naia_chaosknife:act1,skill_naia_chaosknife_act1.webp,8,knife,chaosmandala,fan,"PVFX Foundry melee/dagger-slash (CC0, nerijs itch.io) tinted",混沌の散華
+naia_chaosknife:act2,skill_naia_chaosknife_act2.webp,8,chaosmandala,chaosmandala,curse,"PVFX Foundry bullets/spiral-star (CC0, nerijs itch.io) tinted",発狂の宣告
+naia_chaosknife:act3,skill_naia_chaosknife_act3.webp,8,knife,chaosmandala,flurryProj,"PVFX Foundry melee/dagger-slash (CC0, nerijs itch.io) tinted",混沌刀連射
+naia_chaosknife:act4,skill_naia_chaosknife_act4.webp,8,knife,chaosmandala,rain,"PVFX Foundry projectiles/shuriken-flight (CC0, nerijs itch.io) tinted",混沌の落下
+naia_chaosknife:trans0,skill_naia_chaosknife_trans0.webp,8,knife,thorn,knifeFlurry,"PVFX Foundry projectiles/shuriken-flight (CC0, nerijs itch.io) tinted",連投の混沌刀
+naia_chaosknife:trans1,skill_naia_chaosknife_trans1.webp,8,knife,thorn,knifeFlurry,"PVFX Foundry melee/dagger-slash (CC0, nerijs itch.io) tinted",背後の混沌刀
+naia_voidknife:main,skill_naia_voidknife_main.webp,8,knife,vortex,knifeFlurry,"PVFX Foundry projectiles/shuriken-flight (CC0, nerijs itch.io) tinted",虚無のナイフ・連投
+naia_voidknife:act1,skill_naia_voidknife_act1.webp,8,vortex,vortex,nova,"PVFX Foundry water/whirlpool (CC0, nerijs itch.io) tinted",虚無の渦・刀
+naia_voidknife:act2,skill_naia_voidknife_act2.webp,8,vortex,vortex,curse,"PVFX Foundry water/whirlpool (CC0, nerijs itch.io) tinted",虚無浸食の宣告・刀
+naia_voidknife:act3,skill_naia_voidknife_act3.webp,8,knife,vortex,flurryProj,"PVFX Foundry melee/dagger-slash (CC0, nerijs itch.io) tinted",虚無刀連射
+naia_voidknife:cap,skill_naia_voidknife_cap.webp,8,vortex,vortex,fieldBig,"PVFX Foundry shadow/void-rift (CC0, nerijs itch.io) tinted",虚無奥義・悪人の希望を奪う
+naia_voidknife:trans0,skill_naia_voidknife_trans0.webp,8,knife,slasharc,knifeFlurry,"PVFX Foundry melee/dagger-slash (CC0, nerijs itch.io) tinted",連投の虚無刀
+naia_voidknife:trans1,skill_naia_voidknife_trans1.webp,8,knife,slasharc,knifeFlurry,"PVFX Foundry projectiles/shuriken-flight (CC0, nerijs itch.io) tinted",凝縮の虚無刀
+naia_mimic:main,skill_naia_mimic_main.webp,8,knife,petals,knifeBounce,"PVFX Foundry projectiles/shuriken-flight (CC0, nerijs itch.io) tinted",模倣のナイフ
+naia_mimic:act0,skill_naia_mimic_act0.webp,8,mask,petals,curse,"PVFX Foundry summons/shadow-clone-poof (CC0, nerijs itch.io) tinted",混乱の演技
+naia_mimic:act2,skill_naia_mimic_act2.webp,8,mask,petals,field,"PVFX Foundry summons/shadow-clone-poof (CC0, nerijs itch.io) tinted",模倣の園
+naia_mimic:act3,skill_naia_mimic_act3.webp,8,sleep,petals,field,"PVFX Foundry emotes/sleep-zzz (CC0, nerijs itch.io) tinted",眠りの演技
+naia_mimic:act4,skill_naia_mimic_act4.webp,8,mask,petals,nova,"PVFX Foundry summons/shadow-clone-poof (CC0, nerijs itch.io) tinted",混乱の宣告・大
+naia_mimic:cap,skill_naia_mimic_cap.webp,8,mask,petals,novaBig,"PVFX Foundry summons/shadow-clone-poof (CC0, nerijs itch.io) tinted",模倣奥義・無貌の顔
+naia_mimic:trans0,skill_naia_mimic_trans0.webp,8,knife,orb,knifeBounce,"PVFX Foundry projectiles/shuriken-flight (CC0, nerijs itch.io) tinted",跳躍の模倣刀
+naia_mimic:trans1,skill_naia_mimic_trans1.webp,8,knife,orb,knifeBounce,"PVFX Foundry melee/dagger-slash (CC0, nerijs itch.io) tinted",和音の模倣刀
+naia_mimic:toggle,skill_naia_mimic_toggle.webp,10,mask,petals,field,"PVFX Foundry arcane/polymorph-poof (CC0, nerijs itch.io) tinted",模倣の衣
+naia_mimic:wps,skill_naia_mimic_wps.webp,8,mask,petals,trig:confused,"PVFX Foundry summons/shadow-clone-poof (CC0, nerijs itch.io) tinted",完璧な演技
+naia_scheme:main,skill_naia_scheme_main.webp,8,orb,chaosmandala,orb,"PVFX Foundry bullets/energy-orb (CC0, nerijs itch.io) tinted",謀略の珠
+naia_scheme:act1,skill_naia_scheme_act1.webp,8,thread,chaosmandala,field,"PVFX Foundry nature/vine-snare (CC0, nerijs itch.io) tinted",謀略の園
+naia_scheme:act2,skill_naia_scheme_act2.webp,8,thread,chaosmandala,fan,"PVFX Foundry nature/vine-snare (CC0, nerijs itch.io) tinted",謀略の散華
+naia_scheme:act3,skill_naia_scheme_act3.webp,8,thread,chaosmandala,flurryProj,"PVFX Foundry shadow/spectral-chains (CC0, nerijs itch.io) tinted",謀略連射
+naia_scheme:act4,skill_naia_scheme_act4.webp,8,thread,chaosmandala,rain,"PVFX Foundry shadow/spectral-chains (CC0, nerijs itch.io) tinted",謀略の落下
+naia_scheme:trans0,skill_naia_scheme_trans0.webp,8,thread,poisonmist,orb,"PVFX Foundry shadow/spectral-chains (CC0, nerijs itch.io) tinted",分裂の謀略
+naia_scheme:trans1,skill_naia_scheme_trans1.webp,8,thread,poisonmist,orb,"PVFX Foundry shadow/spectral-chains (CC0, nerijs itch.io) tinted",凝縮の謀略
+naia_scheme:toggle,skill_naia_scheme_toggle.webp,10,thread,chaosmandala,field,"PVFX Foundry nature/vine-snare (CC0, nerijs itch.io) tinted",謀略の衣
+naia_scheme:wps,skill_naia_scheme_wps.webp,8,thread,chaosmandala,trig:variedAilment,"PVFX Foundry shadow/spectral-chains (CC0, nerijs itch.io) tinted",種類数伏線回収
+sierra_seian:summonmode-volley,skill_sierra_seian_summonmode-volley.webp,8,projstream,starfield,flurryProj,"PVFX Foundry bullets/rapid-tracer-stream (CC0, nerijs itch.io) tinted",聖光弾の吐息
+sierra_seian:summonmode-drain,skill_sierra_seian_summonmode-drain.webp,8,blood,starfield,curse,"PVFX Foundry shadow/blood-nova (CC0, nerijs itch.io) tinted",闇の吸血牙
+sierra_seian:summonmode-nova,skill_sierra_seian_summonmode-nova.webp,8,ringwave,starfield,nova,"PVFX Foundry impacts/shockwave-ring (CC0, nerijs itch.io) tinted",超音波の聖歌
+aura_creation:summonmode-volley,skill_aura_creation_summonmode-volley.webp,8,projstream,orb,flurryProj,"PVFX Foundry melee/flurry-strikes (CC0, nerijs itch.io) tinted",眷属の朗読
+aura_creation:summonmode-heal,skill_aura_creation_summonmode-heal.webp,8,heal,orb,heal,"PVFX Foundry holy/healing-circle (CC0, nerijs itch.io) tinted",眷属の再生
+aura_creation:summonmode-splitSummon,skill_aura_creation_summonmode-splitSummon.webp,8,mask,orb,summon,"PVFX Foundry summons/shadow-clone-poof (CC0, nerijs itch.io) tinted",眷属の分身
+shia_tentacle:summonmode-volley,skill_shia_tentacle_summonmode-volley.webp,8,projstream,tentacle,flurryProj,"PVFX Foundry melee/flurry-strikes (CC0, nerijs itch.io) tinted",触手の鞭撃
+shia_tentacle:summonmode-drain,skill_shia_tentacle_summonmode-drain.webp,8,blood,tentacle,curse,"PVFX Foundry shadow/blood-slash (CC0, nerijs itch.io) tinted",触手の抱擁回復
+kuto_tools:summonmode-volley,skill_kuto_tools_summonmode-volley.webp,8,projstream,target,flurryProj,"PVFX Foundry melee/flurry-strikes (CC0, nerijs itch.io) tinted",人形の連射装置
+kuto_tools:summonmode-heal,skill_kuto_tools_summonmode-heal.webp,8,heal,target,heal,"PVFX Foundry holy/healing-rain (CC0, nerijs itch.io) tinted",人形の修理機構
+rei_nether:summonmode-volley,skill_rei_nether_summonmode-volley.webp,8,projstream,soulwisp,flurryProj,"PVFX Foundry melee/flurry-strikes (CC0, nerijs itch.io) tinted",魂鳥の連突き
+rei_nether:summonmode-nova,skill_rei_nether_summonmode-nova.webp,8,ringwave,soulwisp,nova,"PVFX Foundry bullets/smart-bomb-wave (CC0, nerijs itch.io) tinted",魂鳥の羽ばたき
+valeria_hound:summonmode-volley,skill_valeria_hound_summonmode-volley.webp,8,projstream,fist,flurryProj,"PVFX Foundry bullets/rapid-tracer-stream (CC0, nerijs itch.io) tinted",猟犬の角度跳躍
+valeria_hound:summonmode-splitSummon,skill_valeria_hound_summonmode-splitSummon.webp,8,mask,fist,summon,"PVFX Foundry arcane/polymorph-poof (CC0, nerijs itch.io) tinted",猟犬の群れ
+levia_dragon:summonmode-volley,skill_levia_dragon_summonmode-volley.webp,8,projstream,fist,flurryProj,"PVFX Foundry bullets/rapid-tracer-stream (CC0, nerijs itch.io) tinted",眷属竜の瘴気吐息
+levia_dragon:summonmode-heal,skill_levia_dragon_summonmode-heal.webp,8,heal,fist,heal,"PVFX Foundry holy/healing-circle (CC0, nerijs itch.io) tinted",眷属竜の再生
+levia_dragon:summonmode-nova,skill_levia_dragon_summonmode-nova.webp,8,ringwave,fist,nova,"PVFX Foundry bullets/smart-bomb-wave (CC0, nerijs itch.io) tinted",眷属竜の震天
+naia_mimic:summonmode-nova,skill_naia_mimic_summonmode-nova.webp,8,ringwave,petals,nova,"PVFX Foundry bullets/smart-bomb-wave (CC0, nerijs itch.io) tinted",分身の演技
+naia_mimic:summonmode-splitSummon,skill_naia_mimic_summonmode-splitSummon.webp,8,mask,petals,summon,"PVFX Foundry arcane/polymorph-poof (CC0, nerijs itch.io) tinted",分身の増殖
+hit:physical,hit_physical.webp,5,fist,,wps,"PVFX Foundry melee/palm-strike-burst (CC0, nerijs itch.io) tinted",physical hit
+hit:blunt,hit_blunt.webp,5,shockwave,,wps,"PVFX Foundry impacts/floor-bounce-shock (CC0, nerijs itch.io) tinted",blunt hit
+hit:pierce,hit_pierce.webp,5,thorn,,wps,"PVFX Foundry nature/thorn-wall (CC0, nerijs itch.io) tinted",pierce hit
+hit:shot,hit_shot.webp,5,target,,wps,"PVFX Foundry telegraphs/lock-on-reticle (CC0, nerijs itch.io) tinted",shot hit
+hit:fire,hit_fire.webp,5,flame,,wps,"PVFX Foundry fire/incinerate (CC0, nerijs itch.io) tinted",fire hit
+hit:lightning,hit_lightning.webp,5,lightning,,wps,"PVFX Foundry lightning/chain-lightning (CC0, nerijs itch.io) tinted",lightning hit
+hit:ice,hit_ice.webp,5,icecrystal,,wps,"PVFX Foundry ice/ice-shatter (CC0, nerijs itch.io) tinted",ice hit
+hit:hell,hit_hell.webp,5,horn,,wps,"PVFX Foundry fire/phoenix-burst (CC0, nerijs itch.io) tinted",hell hit
+hit:sound,hit_sound.webp,5,note,,wps,"PVFX Foundry emotes/music-notes (CC0, nerijs itch.io) tinted",sound hit
+hit:nerve,hit_nerve.webp,5,poisonmist,,wps,"PVFX Foundry nature/poison-cloud (CC0, nerijs itch.io) tinted",nerve hit
+hit:crimson,hit_crimson.webp,5,rose,,wps,"PVFX Foundry ambient/cherry-petals (CC0, nerijs itch.io) tinted",crimson hit
+hit:abyss,hit_abyss.webp,5,tentacle,,wps,"PVFX Foundry shadow/shadow-tendrils (CC0, nerijs itch.io) tinted",abyss hit
+hit:inferno,hit_inferno.webp,5,comet,,wps,"PVFX Foundry fire/meteor-strike (CC0, nerijs itch.io) tinted",inferno hit
+hit:nether,hit_nether.webp,5,soulwisp,,wps,"PVFX Foundry shadow/soul-drain (CC0, nerijs itch.io) tinted",nether hit
+hit:miasma,hit_miasma.webp,5,poisonmist,,wps,"PVFX Foundry nature/poison-cloud (CC0, nerijs itch.io) tinted",miasma hit
+hit:exorcism,hit_exorcism.webp,5,talisman,,wps,"PVFX Foundry cards/card-draw-whoosh (CC0, nerijs itch.io) tinted",exorcism hit
+sys:levelup,sys_levelup.webp,8,starfield,,nova,"PVFX Foundry ambient/starfield-twinkle (CC0, nerijs itch.io) tinted",levelup
+sys:victory,sys_victory.webp,8,crown,,nova,"PVFX Foundry ui/rank-up-crown (CC0, nerijs itch.io) tinted",victory
+sys:bossspawn,sys_bossspawn.webp,8,summoncircle,,summon,"PVFX Foundry arcane/portal-summon (CC0, nerijs itch.io) tinted",bossspawn
+sys:bosskill,sys_bosskill.webp,8,explosion,,novaBig,"PVFX Foundry explosions/cluster-bomb (CC0, nerijs itch.io) tinted",bosskill
+sys:treasure,sys_treasure.webp,8,chest,,nova,"PVFX Foundry ui/chest-open (CC0, nerijs itch.io) tinted",treasure
+sys:celestial,sys_celestial.webp,8,starfield,,nova,"PVFX Foundry ui/star-burst-pickup (CC0, nerijs itch.io) tinted",celestial
+sys:summon,sys_summon.webp,8,summoncircle,,summon,"PVFX Foundry arcane/portal-summon (CC0, nerijs itch.io) tinted",summon
+whirlwind:ice,enemy_whirlwind_ice.webp,5,whirlwind,,nova,"PVFX Foundry melee/whirlwind-cyclone-slash (CC0, nerijs itch.io) tinted",enemy motif
+whirlwind:lightning,enemy_whirlwind_lightning.webp,5,whirlwind,,nova,"PVFX Foundry melee/whirlwind-cyclone-slash (CC0, nerijs itch.io) tinted",enemy motif
+whirlwind:light,enemy_whirlwind_light.webp,5,whirlwind,,nova,"PVFX Foundry wind/whirlwind (CC0, nerijs itch.io) tinted",enemy motif
+whirlwind:poison,enemy_whirlwind_poison.webp,5,whirlwind,,nova,"PVFX Foundry wind/cyclone-launch (CC0, nerijs itch.io) tinted",enemy motif
+whirlwind:arcane,enemy_whirlwind_arcane.webp,5,whirlwind,,nova,"PVFX Foundry wind/cyclone-launch (CC0, nerijs itch.io) tinted",enemy motif
+slasharc:fire,enemy_slasharc_fire.webp,5,slasharc,,nova,"PVFX Foundry melee/heavy-cleave (CC0, nerijs itch.io) tinted",enemy motif
+claw:lightning,enemy_claw_lightning.webp,5,claw,,nova,"PVFX Foundry melee/shadow-claw (CC0, nerijs itch.io) tinted",enemy motif
+claw:dark,enemy_claw_dark.webp,5,claw,,nova,"PVFX Foundry melee/shadow-claw (CC0, nerijs itch.io) tinted",enemy motif
+claw:poison,enemy_claw_poison.webp,5,claw,,nova,"PVFX Foundry melee/dual-claw-rend (CC0, nerijs itch.io) tinted",enemy motif
+fist:fire,enemy_fist_fire.webp,5,fist,,nova,"PVFX Foundry impacts/heavy-punch-ring (CC0, nerijs itch.io) tinted",enemy motif
+fist:ice,enemy_fist_ice.webp,5,fist,,nova,"PVFX Foundry melee/palm-strike-burst (CC0, nerijs itch.io) tinted",enemy motif
+fist:lightning,enemy_fist_lightning.webp,5,fist,,nova,"PVFX Foundry impacts/punch-hit (CC0, nerijs itch.io) tinted",enemy motif
+fist:light,enemy_fist_light.webp,5,fist,,nova,"PVFX Foundry impacts/heavy-punch-ring (CC0, nerijs itch.io) tinted",enemy motif
+fist:dark,enemy_fist_dark.webp,5,fist,,nova,"PVFX Foundry impacts/heavy-punch-ring (CC0, nerijs itch.io) tinted",enemy motif
+fist:poison,enemy_fist_poison.webp,5,fist,,nova,"PVFX Foundry impacts/punch-hit (CC0, nerijs itch.io) tinted",enemy motif
+fist:arcane,enemy_fist_arcane.webp,5,fist,,nova,"PVFX Foundry impacts/heavy-punch-ring (CC0, nerijs itch.io) tinted",enemy motif
+explosion:fire,enemy_explosion_fire.webp,5,explosion,,nova,"PVFX Foundry explosions/big-explosion (CC0, nerijs itch.io) tinted",enemy motif
+explosion:ice,enemy_explosion_ice.webp,5,explosion,,nova,"PVFX Foundry explosions/big-explosion (CC0, nerijs itch.io) tinted",enemy motif
+explosion:lightning,enemy_explosion_lightning.webp,5,explosion,,nova,"PVFX Foundry explosions/cluster-bomb (CC0, nerijs itch.io) tinted",enemy motif
+explosion:light,enemy_explosion_light.webp,5,explosion,,nova,"PVFX Foundry explosions/cluster-bomb (CC0, nerijs itch.io) tinted",enemy motif
+explosion:dark,enemy_explosion_dark.webp,5,explosion,,nova,"PVFX Foundry explosions/cluster-bomb (CC0, nerijs itch.io) tinted",enemy motif
+explosion:poison,enemy_explosion_poison.webp,5,explosion,,nova,"PVFX Foundry explosions/big-explosion (CC0, nerijs itch.io) tinted",enemy motif
+explosion:arcane,enemy_explosion_arcane.webp,5,explosion,,nova,"PVFX Foundry explosions/cluster-bomb (CC0, nerijs itch.io) tinted",enemy motif
+flame:fire,enemy_flame_fire.webp,5,flame,,nova,"PVFX Foundry fire/flame-ring (CC0, nerijs itch.io) tinted",enemy motif
+flame:ice,enemy_flame_ice.webp,5,flame,,nova,"PVFX Foundry fire/phoenix-burst (CC0, nerijs itch.io) tinted",enemy motif
+flame:lightning,enemy_flame_lightning.webp,5,flame,,nova,"PVFX Foundry fire/fire-breath (CC0, nerijs itch.io) tinted",enemy motif
+flame:dark,enemy_flame_dark.webp,5,flame,,nova,"PVFX Foundry fire/phoenix-burst (CC0, nerijs itch.io) tinted",enemy motif
+flame:poison,enemy_flame_poison.webp,5,flame,,nova,"PVFX Foundry fire/flame-ring (CC0, nerijs itch.io) tinted",enemy motif
+flame:arcane,enemy_flame_arcane.webp,5,flame,,nova,"PVFX Foundry fire/phoenix-burst (CC0, nerijs itch.io) tinted",enemy motif
+icecrystal:fire,enemy_icecrystal_fire.webp,5,icecrystal,,nova,"PVFX Foundry ice/cryo-crystal-ring (CC0, nerijs itch.io) tinted",enemy motif
+icecrystal:ice,enemy_icecrystal_ice.webp,5,icecrystal,,nova,"PVFX Foundry ice/ice-spike (CC0, nerijs itch.io) tinted",enemy motif
+icecrystal:light,enemy_icecrystal_light.webp,5,icecrystal,,nova,"PVFX Foundry ice/ice-spike (CC0, nerijs itch.io) tinted",enemy motif
+icecrystal:poison,enemy_icecrystal_poison.webp,5,icecrystal,,nova,"PVFX Foundry ice/ice-shatter (CC0, nerijs itch.io) tinted",enemy motif
+icecrystal:arcane,enemy_icecrystal_arcane.webp,5,icecrystal,,nova,"PVFX Foundry ice/ice-spike (CC0, nerijs itch.io) tinted",enemy motif
+lightning:fire,enemy_lightning_fire.webp,5,lightning,,nova,"PVFX Foundry lightning/arc-discharge (CC0, nerijs itch.io) tinted",enemy motif
+lightning:lightning,enemy_lightning_lightning.webp,5,lightning,,nova,"PVFX Foundry lightning/arc-discharge (CC0, nerijs itch.io) tinted",enemy motif
+lightning:dark,enemy_lightning_dark.webp,5,lightning,,nova,"PVFX Foundry lightning/lightning-strike (CC0, nerijs itch.io) tinted",enemy motif
+lightning:arcane,enemy_lightning_arcane.webp,5,lightning,,nova,"PVFX Foundry lightning/chain-lightning (CC0, nerijs itch.io) tinted",enemy motif
+poisonmist:fire,enemy_poisonmist_fire.webp,5,poisonmist,,nova,"PVFX Foundry hazards/poison-gas-vent (CC0, nerijs itch.io) tinted",enemy motif
+poisonmist:lightning,enemy_poisonmist_lightning.webp,5,poisonmist,,nova,"PVFX Foundry hazards/poison-gas-vent (CC0, nerijs itch.io) tinted",enemy motif
+poisonmist:light,enemy_poisonmist_light.webp,5,poisonmist,,nova,"PVFX Foundry hazards/poison-gas-vent (CC0, nerijs itch.io) tinted",enemy motif
+poisonmist:poison,enemy_poisonmist_poison.webp,5,poisonmist,,nova,"PVFX Foundry nature/poison-cloud (CC0, nerijs itch.io) tinted",enemy motif
+poisonmist:arcane,enemy_poisonmist_arcane.webp,5,poisonmist,,nova,"PVFX Foundry hazards/poison-gas-vent (CC0, nerijs itch.io) tinted",enemy motif
+web:fire,enemy_web_fire.webp,5,web,,nova,"PVFX Foundry nature/vine-snare (CC0, nerijs itch.io) tinted",enemy motif
+web:ice,enemy_web_ice.webp,5,web,,nova,"PVFX Foundry nature/vine-snare (CC0, nerijs itch.io) tinted",enemy motif
+web:lightning,enemy_web_lightning.webp,5,web,,nova,"PVFX Foundry hazards/bear-trap-snap (CC0, nerijs itch.io) tinted",enemy motif
+web:light,enemy_web_light.webp,5,web,,nova,"PVFX Foundry hazards/bear-trap-snap (CC0, nerijs itch.io) tinted",enemy motif
+web:dark,enemy_web_dark.webp,5,web,,nova,"PVFX Foundry nature/vine-snare (CC0, nerijs itch.io) tinted",enemy motif
+web:poison,enemy_web_poison.webp,5,web,,nova,"PVFX Foundry nature/vine-snare (CC0, nerijs itch.io) tinted",enemy motif
+web:arcane,enemy_web_arcane.webp,5,web,,nova,"PVFX Foundry nature/vine-snare (CC0, nerijs itch.io) tinted",enemy motif
+eye:ice,enemy_eye_ice.webp,5,eye,,nova,"PVFX Foundry shadow/doom-mark (CC0, nerijs itch.io) tinted",enemy motif
+eye:lightning,enemy_eye_lightning.webp,5,eye,,nova,"PVFX Foundry shadow/doom-mark (CC0, nerijs itch.io) tinted",enemy motif
+eye:light,enemy_eye_light.webp,5,eye,,nova,"PVFX Foundry shadow/doom-mark (CC0, nerijs itch.io) tinted",enemy motif
+eye:dark,enemy_eye_dark.webp,5,eye,,nova,"PVFX Foundry telegraphs/lock-on-reticle (CC0, nerijs itch.io) tinted",enemy motif
+eye:poison,enemy_eye_poison.webp,5,eye,,nova,"PVFX Foundry shadow/doom-mark (CC0, nerijs itch.io) tinted",enemy motif
+eye:arcane,enemy_eye_arcane.webp,5,eye,,nova,"PVFX Foundry shadow/doom-mark (CC0, nerijs itch.io) tinted",enemy motif
+soulwisp:fire,enemy_soulwisp_fire.webp,5,soulwisp,,nova,"PVFX Foundry shadow/soul-drain (CC0, nerijs itch.io) tinted",enemy motif
+soulwisp:ice,enemy_soulwisp_ice.webp,5,soulwisp,,nova,"PVFX Foundry shadow/ghost-wisp (CC0, nerijs itch.io) tinted",enemy motif
+soulwisp:lightning,enemy_soulwisp_lightning.webp,5,soulwisp,,nova,"PVFX Foundry summons/spirit-wisp-orbit (CC0, nerijs itch.io) tinted",enemy motif
+soulwisp:light,enemy_soulwisp_light.webp,5,soulwisp,,nova,"PVFX Foundry shadow/ghost-wisp (CC0, nerijs itch.io) tinted",enemy motif
+soulwisp:dark,enemy_soulwisp_dark.webp,5,soulwisp,,nova,"PVFX Foundry shadow/ghost-wisp (CC0, nerijs itch.io) tinted",enemy motif
+soulwisp:arcane,enemy_soulwisp_arcane.webp,5,soulwisp,,nova,"PVFX Foundry shadow/ghost-wisp (CC0, nerijs itch.io) tinted",enemy motif
+skull:fire,enemy_skull_fire.webp,5,skull,,nova,"PVFX Foundry shadow/grave-rise (CC0, nerijs itch.io) tinted",enemy motif
+skull:ice,enemy_skull_ice.webp,5,skull,,nova,"PVFX Foundry shadow/grave-rise (CC0, nerijs itch.io) tinted",enemy motif
+skull:lightning,enemy_skull_lightning.webp,5,skull,,nova,"PVFX Foundry shadow/grave-rise (CC0, nerijs itch.io) tinted",enemy motif
+skull:light,enemy_skull_light.webp,5,skull,,nova,"PVFX Foundry shadow/grave-rise (CC0, nerijs itch.io) tinted",enemy motif
+skull:poison,enemy_skull_poison.webp,5,skull,,nova,"PVFX Foundry shadow/grave-rise (CC0, nerijs itch.io) tinted",enemy motif
+skull:arcane,enemy_skull_arcane.webp,5,skull,,nova,"PVFX Foundry emotes/dread-skull (CC0, nerijs itch.io) tinted",enemy motif
+summoncircle:fire,enemy_summoncircle_fire.webp,5,summoncircle,,nova,"PVFX Foundry summons/runic-anchor-ring (CC0, nerijs itch.io) tinted",enemy motif
+summoncircle:ice,enemy_summoncircle_ice.webp,5,summoncircle,,nova,"PVFX Foundry shadow/necro-summon-circle (CC0, nerijs itch.io) tinted",enemy motif
+summoncircle:lightning,enemy_summoncircle_lightning.webp,5,summoncircle,,nova,"PVFX Foundry shadow/necro-summon-circle (CC0, nerijs itch.io) tinted",enemy motif
+summoncircle:light,enemy_summoncircle_light.webp,5,summoncircle,,nova,"PVFX Foundry arcane/portal-summon (CC0, nerijs itch.io) tinted",enemy motif
+summoncircle:dark,enemy_summoncircle_dark.webp,5,summoncircle,,nova,"PVFX Foundry summons/runic-anchor-ring (CC0, nerijs itch.io) tinted",enemy motif
+summoncircle:poison,enemy_summoncircle_poison.webp,5,summoncircle,,nova,"PVFX Foundry shadow/necro-summon-circle (CC0, nerijs itch.io) tinted",enemy motif
+summoncircle:arcane,enemy_summoncircle_arcane.webp,5,summoncircle,,nova,"PVFX Foundry summons/runic-anchor-ring (CC0, nerijs itch.io) tinted",enemy motif
+heal:fire,enemy_heal_fire.webp,5,heal,,nova,"PVFX Foundry holy/healing-circle (CC0, nerijs itch.io) tinted",enemy motif
+heal:light,enemy_heal_light.webp,5,heal,,nova,"PVFX Foundry holy/holy-heal (CC0, nerijs itch.io) tinted",enemy motif
+heal:dark,enemy_heal_dark.webp,5,heal,,nova,"PVFX Foundry holy/healing-rain (CC0, nerijs itch.io) tinted",enemy motif
+heal:poison,enemy_heal_poison.webp,5,heal,,nova,"PVFX Foundry holy/healing-rain (CC0, nerijs itch.io) tinted",enemy motif
+heal:arcane,enemy_heal_arcane.webp,5,heal,,nova,"PVFX Foundry holy/healing-rain (CC0, nerijs itch.io) tinted",enemy motif
+barrier:fire,enemy_barrier_fire.webp,5,barrier,,nova,"PVFX Foundry holy/shield-bubble (CC0, nerijs itch.io) tinted",enemy motif
+barrier:lightning,enemy_barrier_lightning.webp,5,barrier,,nova,"PVFX Foundry holy/aegis-ward (CC0, nerijs itch.io) tinted",enemy motif
+barrier:dark,enemy_barrier_dark.webp,5,barrier,,nova,"PVFX Foundry holy/shield-bubble (CC0, nerijs itch.io) tinted",enemy motif
+vortex:ice,enemy_vortex_ice.webp,5,vortex,,nova,"PVFX Foundry shadow/void-rift (CC0, nerijs itch.io) tinted",enemy motif
+vortex:light,enemy_vortex_light.webp,5,vortex,,nova,"PVFX Foundry arcane/gravity-well (CC0, nerijs itch.io) tinted",enemy motif
+vortex:arcane,enemy_vortex_arcane.webp,5,vortex,,nova,"PVFX Foundry shadow/void-rift (CC0, nerijs itch.io) tinted",enemy motif
+wave:fire,enemy_wave_fire.webp,5,wave,,nova,"PVFX Foundry water/water-jet (CC0, nerijs itch.io) tinted",enemy motif
+wave:dark,enemy_wave_dark.webp,5,wave,,nova,"PVFX Foundry water/tidal-wave (CC0, nerijs itch.io) tinted",enemy motif
+wave:arcane,enemy_wave_arcane.webp,5,wave,,nova,"PVFX Foundry water/water-jet (CC0, nerijs itch.io) tinted",enemy motif
+groundcrack:fire,enemy_groundcrack_fire.webp,5,groundcrack,,nova,"PVFX Foundry telegraphs/ground-crack-warn (CC0, nerijs itch.io) tinted",enemy motif
+groundcrack:ice,enemy_groundcrack_ice.webp,5,groundcrack,,nova,"PVFX Foundry nature/fissure (CC0, nerijs itch.io) tinted",enemy motif
+groundcrack:lightning,enemy_groundcrack_lightning.webp,5,groundcrack,,nova,"PVFX Foundry nature/fissure (CC0, nerijs itch.io) tinted",enemy motif
+groundcrack:light,enemy_groundcrack_light.webp,5,groundcrack,,nova,"PVFX Foundry nature/fissure (CC0, nerijs itch.io) tinted",enemy motif
+groundcrack:dark,enemy_groundcrack_dark.webp,5,groundcrack,,nova,"PVFX Foundry impacts/ground-slam (CC0, nerijs itch.io) tinted",enemy motif
+groundcrack:poison,enemy_groundcrack_poison.webp,5,groundcrack,,nova,"PVFX Foundry nature/fissure (CC0, nerijs itch.io) tinted",enemy motif
+thorn:fire,enemy_thorn_fire.webp,5,thorn,,nova,"PVFX Foundry nature/thorn-wall (CC0, nerijs itch.io) tinted",enemy motif
+thorn:ice,enemy_thorn_ice.webp,5,thorn,,nova,"PVFX Foundry nature/thorn-wall (CC0, nerijs itch.io) tinted",enemy motif
+thorn:light,enemy_thorn_light.webp,5,thorn,,nova,"PVFX Foundry nature/thorn-wall (CC0, nerijs itch.io) tinted",enemy motif
+thorn:poison,enemy_thorn_poison.webp,5,thorn,,nova,"PVFX Foundry nature/earth-spike (CC0, nerijs itch.io) tinted",enemy motif
+thorn:arcane,enemy_thorn_arcane.webp,5,thorn,,nova,"PVFX Foundry nature/thorn-wall (CC0, nerijs itch.io) tinted",enemy motif
+spore:fire,enemy_spore_fire.webp,5,spore,,nova,"PVFX Foundry ambient/spores-drift (CC0, nerijs itch.io) tinted",enemy motif
+spore:ice,enemy_spore_ice.webp,5,spore,,nova,"PVFX Foundry ambient/spores-drift (CC0, nerijs itch.io) tinted",enemy motif
+spore:lightning,enemy_spore_lightning.webp,5,spore,,nova,"PVFX Foundry nature/spore-burst (CC0, nerijs itch.io) tinted",enemy motif
+spore:light,enemy_spore_light.webp,5,spore,,nova,"PVFX Foundry nature/spore-burst (CC0, nerijs itch.io) tinted",enemy motif
+spore:dark,enemy_spore_dark.webp,5,spore,,nova,"PVFX Foundry nature/spore-burst (CC0, nerijs itch.io) tinted",enemy motif
+spore:poison,enemy_spore_poison.webp,5,spore,,nova,"PVFX Foundry nature/spore-burst (CC0, nerijs itch.io) tinted",enemy motif
+spore:arcane,enemy_spore_arcane.webp,5,spore,,nova,"PVFX Foundry nature/spore-burst (CC0, nerijs itch.io) tinted",enemy motif
+bat:fire,enemy_bat_fire.webp,5,bat,,nova,"PVFX Foundry shadow/grave-rise (CC0, nerijs itch.io) tinted",enemy motif
+bat:ice,enemy_bat_ice.webp,5,bat,,nova,"PVFX Foundry summons/familiar-poof (CC0, nerijs itch.io) tinted",enemy motif
+bat:lightning,enemy_bat_lightning.webp,5,bat,,nova,"PVFX Foundry summons/familiar-poof (CC0, nerijs itch.io) tinted",enemy motif
+bat:light,enemy_bat_light.webp,5,bat,,nova,"PVFX Foundry summons/familiar-poof (CC0, nerijs itch.io) tinted",enemy motif
+bat:dark,enemy_bat_dark.webp,5,bat,,nova,"PVFX Foundry summons/familiar-poof (CC0, nerijs itch.io) tinted",enemy motif
+bat:poison,enemy_bat_poison.webp,5,bat,,nova,"PVFX Foundry shadow/grave-rise (CC0, nerijs itch.io) tinted",enemy motif
+bat:arcane,enemy_bat_arcane.webp,5,bat,,nova,"PVFX Foundry summons/familiar-poof (CC0, nerijs itch.io) tinted",enemy motif
+bone:ice,enemy_bone_ice.webp,5,bone,,nova,"PVFX Foundry projectiles/bone-spear-flight (CC0, nerijs itch.io) tinted",enemy motif
+bone:lightning,enemy_bone_lightning.webp,5,bone,,nova,"PVFX Foundry projectiles/bone-spear-flight (CC0, nerijs itch.io) tinted",enemy motif
+bone:light,enemy_bone_light.webp,5,bone,,nova,"PVFX Foundry shadow/bone-spike-erupt (CC0, nerijs itch.io) tinted",enemy motif
+bone:poison,enemy_bone_poison.webp,5,bone,,nova,"PVFX Foundry projectiles/bone-spear-flight (CC0, nerijs itch.io) tinted",enemy motif
+horn:fire,enemy_horn_fire.webp,5,horn,,nova,"PVFX Foundry status/berserk (CC0, nerijs itch.io) tinted",enemy motif
+horn:light,enemy_horn_light.webp,5,horn,,nova,"PVFX Foundry status/berserk (CC0, nerijs itch.io) tinted",enemy motif
+horn:dark,enemy_horn_dark.webp,5,horn,,nova,"PVFX Foundry fire/phoenix-burst (CC0, nerijs itch.io) tinted",enemy motif
+horn:arcane,enemy_horn_arcane.webp,5,horn,,nova,"PVFX Foundry status/berserk (CC0, nerijs itch.io) tinted",enemy motif
+note:fire,enemy_note_fire.webp,5,note,,nova,"PVFX Foundry emotes/music-notes (CC0, nerijs itch.io) tinted",enemy motif
+note:ice,enemy_note_ice.webp,5,note,,nova,"PVFX Foundry emotes/music-notes (CC0, nerijs itch.io) tinted",enemy motif
+note:lightning,enemy_note_lightning.webp,5,note,,nova,"PVFX Foundry emotes/music-notes (CC0, nerijs itch.io) tinted",enemy motif
+note:light,enemy_note_light.webp,5,note,,nova,"PVFX Foundry emotes/music-notes (CC0, nerijs itch.io) tinted",enemy motif
+note:dark,enemy_note_dark.webp,5,note,,nova,"PVFX Foundry emotes/music-notes (CC0, nerijs itch.io) tinted",enemy motif
+note:poison,enemy_note_poison.webp,5,note,,nova,"PVFX Foundry emotes/music-notes (CC0, nerijs itch.io) tinted",enemy motif
+note:arcane,enemy_note_arcane.webp,5,note,,nova,"PVFX Foundry emotes/music-notes (CC0, nerijs itch.io) tinted",enemy motif
+sleep:fire,enemy_sleep_fire.webp,5,sleep,,nova,"PVFX Foundry emotes/sleep-zzz (CC0, nerijs itch.io) tinted",enemy motif
+sleep:lightning,enemy_sleep_lightning.webp,5,sleep,,nova,"PVFX Foundry emotes/sleep-zzz (CC0, nerijs itch.io) tinted",enemy motif
+sleep:light,enemy_sleep_light.webp,5,sleep,,nova,"PVFX Foundry emotes/sleep-zzz (CC0, nerijs itch.io) tinted",enemy motif
+sleep:dark,enemy_sleep_dark.webp,5,sleep,,nova,"PVFX Foundry emotes/sleep-zzz (CC0, nerijs itch.io) tinted",enemy motif
+sleep:poison,enemy_sleep_poison.webp,5,sleep,,nova,"PVFX Foundry emotes/sleep-zzz (CC0, nerijs itch.io) tinted",enemy motif
+sleep:arcane,enemy_sleep_arcane.webp,5,sleep,,nova,"PVFX Foundry emotes/sleep-zzz (CC0, nerijs itch.io) tinted",enemy motif
+sigil:fire,enemy_sigil_fire.webp,5,sigil,,nova,"PVFX Foundry shadow/hex-sigil (CC0, nerijs itch.io) tinted",enemy motif
+sigil:ice,enemy_sigil_ice.webp,5,sigil,,nova,"PVFX Foundry shadow/doom-mark (CC0, nerijs itch.io) tinted",enemy motif
+sigil:lightning,enemy_sigil_lightning.webp,5,sigil,,nova,"PVFX Foundry shadow/hex-sigil (CC0, nerijs itch.io) tinted",enemy motif
+sigil:light,enemy_sigil_light.webp,5,sigil,,nova,"PVFX Foundry shadow/doom-mark (CC0, nerijs itch.io) tinted",enemy motif
+sigil:dark,enemy_sigil_dark.webp,5,sigil,,nova,"PVFX Foundry shadow/hex-sigil (CC0, nerijs itch.io) tinted",enemy motif
+sigil:poison,enemy_sigil_poison.webp,5,sigil,,nova,"PVFX Foundry shadow/doom-mark (CC0, nerijs itch.io) tinted",enemy motif
+sigil:arcane,enemy_sigil_arcane.webp,5,sigil,,nova,"PVFX Foundry shadow/doom-mark (CC0, nerijs itch.io) tinted",enemy motif
+falling:fire,enemy_falling_fire.webp,5,falling,,nova,"PVFX Foundry arcane/arcane-rain (CC0, nerijs itch.io) tinted",enemy motif
+falling:lightning,enemy_falling_lightning.webp,5,falling,,nova,"PVFX Foundry arcane/arcane-rain (CC0, nerijs itch.io) tinted",enemy motif
+falling:light,enemy_falling_light.webp,5,falling,,nova,"PVFX Foundry holy/holy-sword-fall (CC0, nerijs itch.io) tinted",enemy motif
+falling:dark,enemy_falling_dark.webp,5,falling,,nova,"PVFX Foundry holy/holy-sword-fall (CC0, nerijs itch.io) tinted",enemy motif
+dashstreak:fire,enemy_dashstreak_fire.webp,5,dashstreak,,nova,"PVFX Foundry shadow/shadow-step (CC0, nerijs itch.io) tinted",enemy motif
+dashstreak:ice,enemy_dashstreak_ice.webp,5,dashstreak,,nova,"PVFX Foundry movement/speed-lines (CC0, nerijs itch.io) tinted",enemy motif
+dashstreak:lightning,enemy_dashstreak_lightning.webp,5,dashstreak,,nova,"PVFX Foundry movement/speed-lines (CC0, nerijs itch.io) tinted",enemy motif
+dashstreak:light,enemy_dashstreak_light.webp,5,dashstreak,,nova,"PVFX Foundry movement/speed-lines (CC0, nerijs itch.io) tinted",enemy motif
+dashstreak:dark,enemy_dashstreak_dark.webp,5,dashstreak,,nova,"PVFX Foundry movement/speed-lines (CC0, nerijs itch.io) tinted",enemy motif
+dashstreak:poison,enemy_dashstreak_poison.webp,5,dashstreak,,nova,"PVFX Foundry movement/air-dash-burst (CC0, nerijs itch.io) tinted",enemy motif
+dashstreak:arcane,enemy_dashstreak_arcane.webp,5,dashstreak,,nova,"PVFX Foundry movement/speed-lines (CC0, nerijs itch.io) tinted",enemy motif
+orb:fire,enemy_orb_fire.webp,5,orb,,nova,"PVFX Foundry bullets/energy-orb (CC0, nerijs itch.io) tinted",enemy motif
+orb:lightning,enemy_orb_lightning.webp,5,orb,,nova,"PVFX Foundry bullets/energy-orb (CC0, nerijs itch.io) tinted",enemy motif
+orb:dark,enemy_orb_dark.webp,5,orb,,nova,"PVFX Foundry bullets/energy-orb (CC0, nerijs itch.io) tinted",enemy motif
+orb:poison,enemy_orb_poison.webp,5,orb,,nova,"PVFX Foundry bullets/energy-orb (CC0, nerijs itch.io) tinted",enemy motif
+tentacle:ice,enemy_tentacle_ice.webp,5,tentacle,,nova,"PVFX Foundry shadow/shadow-tendrils (CC0, nerijs itch.io) tinted",enemy motif
+tentacle:light,enemy_tentacle_light.webp,5,tentacle,,nova,"PVFX Foundry shadow/shadow-tendrils (CC0, nerijs itch.io) tinted",enemy motif
+tentacle:dark,enemy_tentacle_dark.webp,5,tentacle,,nova,"PVFX Foundry shadow/shadow-tendrils (CC0, nerijs itch.io) tinted",enemy motif
+tentacle:poison,enemy_tentacle_poison.webp,5,tentacle,,nova,"PVFX Foundry shadow/shadow-tendrils (CC0, nerijs itch.io) tinted",enemy motif
+tentacle:arcane,enemy_tentacle_arcane.webp,5,tentacle,,nova,"PVFX Foundry shadow/shadow-tendrils (CC0, nerijs itch.io) tinted",enemy motif
+blood:ice,enemy_blood_ice.webp,5,blood,,nova,"PVFX Foundry shadow/blood-slash (CC0, nerijs itch.io) tinted",enemy motif
+blood:light,enemy_blood_light.webp,5,blood,,nova,"PVFX Foundry shadow/blood-slash (CC0, nerijs itch.io) tinted",enemy motif
+blood:poison,enemy_blood_poison.webp,5,blood,,nova,"PVFX Foundry shadow/blood-nova (CC0, nerijs itch.io) tinted",enemy motif
+blood:arcane,enemy_blood_arcane.webp,5,blood,,nova,"PVFX Foundry shadow/blood-nova (CC0, nerijs itch.io) tinted",enemy motif
+moon:fire,enemy_moon_fire.webp,5,moon,,nova,"PVFX Foundry bullets/crescent-wave (CC0, nerijs itch.io) tinted",enemy motif
+moon:lightning,enemy_moon_lightning.webp,5,moon,,nova,"PVFX Foundry bullets/crescent-wave (CC0, nerijs itch.io) tinted",enemy motif
+moon:arcane,enemy_moon_arcane.webp,5,moon,,nova,"PVFX Foundry bullets/crescent-wave (CC0, nerijs itch.io) tinted",enemy motif
+starfield:fire,enemy_starfield_fire.webp,5,starfield,,nova,"PVFX Foundry ui/star-burst-pickup (CC0, nerijs itch.io) tinted",enemy motif
+starfield:ice,enemy_starfield_ice.webp,5,starfield,,nova,"PVFX Foundry ui/star-burst-pickup (CC0, nerijs itch.io) tinted",enemy motif
+starfield:lightning,enemy_starfield_lightning.webp,5,starfield,,nova,"PVFX Foundry ambient/starfield-twinkle (CC0, nerijs itch.io) tinted",enemy motif
+starfield:light,enemy_starfield_light.webp,5,starfield,,nova,"PVFX Foundry ui/star-burst-pickup (CC0, nerijs itch.io) tinted",enemy motif
+starfield:dark,enemy_starfield_dark.webp,5,starfield,,nova,"PVFX Foundry ambient/starfield-twinkle (CC0, nerijs itch.io) tinted",enemy motif
+starfield:poison,enemy_starfield_poison.webp,5,starfield,,nova,"PVFX Foundry ui/star-burst-pickup (CC0, nerijs itch.io) tinted",enemy motif
+starfield:arcane,enemy_starfield_arcane.webp,5,starfield,,nova,"PVFX Foundry ambient/starfield-twinkle (CC0, nerijs itch.io) tinted",enemy motif
+target:fire,enemy_target_fire.webp,5,target,,nova,"PVFX Foundry ui/target-lock-bracket (CC0, nerijs itch.io) tinted",enemy motif
+target:ice,enemy_target_ice.webp,5,target,,nova,"PVFX Foundry telegraphs/lock-on-reticle (CC0, nerijs itch.io) tinted",enemy motif
+target:lightning,enemy_target_lightning.webp,5,target,,nova,"PVFX Foundry telegraphs/lock-on-reticle (CC0, nerijs itch.io) tinted",enemy motif
+target:light,enemy_target_light.webp,5,target,,nova,"PVFX Foundry telegraphs/lock-on-reticle (CC0, nerijs itch.io) tinted",enemy motif
+target:dark,enemy_target_dark.webp,5,target,,nova,"PVFX Foundry telegraphs/lock-on-reticle (CC0, nerijs itch.io) tinted",enemy motif
+target:arcane,enemy_target_arcane.webp,5,target,,nova,"PVFX Foundry ui/target-lock-bracket (CC0, nerijs itch.io) tinted",enemy motif
+chain:fire,enemy_chain_fire.webp,5,chain,,nova,"PVFX Foundry cards/card-lock-chains (CC0, nerijs itch.io) tinted",enemy motif
+chain:ice,enemy_chain_ice.webp,5,chain,,nova,"PVFX Foundry shadow/spectral-chains (CC0, nerijs itch.io) tinted",enemy motif
+chain:lightning,enemy_chain_lightning.webp,5,chain,,nova,"PVFX Foundry shadow/spectral-chains (CC0, nerijs itch.io) tinted",enemy motif
+chain:light,enemy_chain_light.webp,5,chain,,nova,"PVFX Foundry cards/card-lock-chains (CC0, nerijs itch.io) tinted",enemy motif
+chain:dark,enemy_chain_dark.webp,5,chain,,nova,"PVFX Foundry cards/card-lock-chains (CC0, nerijs itch.io) tinted",enemy motif
+chain:poison,enemy_chain_poison.webp,5,chain,,nova,"PVFX Foundry cards/card-lock-chains (CC0, nerijs itch.io) tinted",enemy motif
+chain:arcane,enemy_chain_arcane.webp,5,chain,,nova,"PVFX Foundry shadow/spectral-chains (CC0, nerijs itch.io) tinted",enemy motif
+shockwave:ice,enemy_shockwave_ice.webp,5,shockwave,,nova,"PVFX Foundry impacts/shockwave-ring (CC0, nerijs itch.io) tinted",enemy motif
+shockwave:light,enemy_shockwave_light.webp,5,shockwave,,nova,"PVFX Foundry impacts/floor-bounce-shock (CC0, nerijs itch.io) tinted",enemy motif
+petals:fire,enemy_petals_fire.webp,5,petals,,nova,"PVFX Foundry ambient/cherry-petals (CC0, nerijs itch.io) tinted",enemy motif
+petals:lightning,enemy_petals_lightning.webp,5,petals,,nova,"PVFX Foundry ambient/cherry-petals (CC0, nerijs itch.io) tinted",enemy motif
+petals:light,enemy_petals_light.webp,5,petals,,nova,"PVFX Foundry wind/autumn-breeze (CC0, nerijs itch.io) tinted",enemy motif
+petals:poison,enemy_petals_poison.webp,5,petals,,nova,"PVFX Foundry ambient/cherry-petals (CC0, nerijs itch.io) tinted",enemy motif
+petals:arcane,enemy_petals_arcane.webp,5,petals,,nova,"PVFX Foundry wind/autumn-breeze (CC0, nerijs itch.io) tinted",enemy motif
+boss-slime-king,boss-slime-king_sig.webp,10,crown,orb,novaBig,"PVFX Foundry holy/halo-crown (CC0, nerijs itch.io) tinted",boss-slime-king
+boss-imp-lord,boss-imp-lord_sig.webp,10,horn,flame,novaBig,"PVFX Foundry fire/phoenix-burst (CC0, nerijs itch.io) tinted",boss-imp-lord
+boss-skeleton-commander,boss-skeleton-commander_sig.webp,10,bone,slasharc,novaBig,"PVFX Foundry shadow/bone-spike-erupt (CC0, nerijs itch.io) tinted",boss-skeleton-commander
+boss-forest-golem,boss-forest-golem_sig.webp,10,sprout,groundcrack,novaBig,"PVFX Foundry nature/bloom-heal (CC0, nerijs itch.io) tinted",boss-forest-golem
+boss-mist-saint,boss-mist-saint_sig.webp,10,heal,note,novaBig,"PVFX Foundry holy/healing-circle (CC0, nerijs itch.io) tinted",boss-mist-saint
+boss-rose-knight,boss-rose-knight_sig.webp,10,rose,katana,novaBig,"PVFX Foundry wind/petal-gust (CC0, nerijs itch.io) tinted",boss-rose-knight
+boss-crystal-golem,boss-crystal-golem_sig.webp,10,crystal,shard,novaBig,"PVFX Foundry ambient/crystal-glow (CC0, nerijs itch.io) tinted",boss-crystal-golem
+boss-ice-warden,boss-ice-warden_sig.webp,10,icecrystal,chain,novaBig,"PVFX Foundry ice/cryo-crystal-ring (CC0, nerijs itch.io) tinted",boss-ice-warden
+boss-ember-vampire,boss-ember-vampire_sig.webp,10,bat,flame,novaBig,"PVFX Foundry shadow/grave-rise (CC0, nerijs itch.io) tinted",boss-ember-vampire
+boss-wraith-queen,boss-wraith-queen_sig.webp,10,soulwisp,skull,novaBig,"PVFX Foundry summons/spirit-wisp-orbit (CC0, nerijs itch.io) tinted",boss-wraith-queen
+boss-star-chart-knight,boss-star-chart-knight_sig.webp,10,starfield,katana,novaBig,"PVFX Foundry ui/star-burst-pickup (CC0, nerijs itch.io) tinted",boss-star-chart-knight
+boss-blood-rose-bishop,boss-blood-rose-bishop_sig.webp,10,rose,cross,novaBig,"PVFX Foundry ambient/cherry-petals (CC0, nerijs itch.io) tinted",boss-blood-rose-bishop
+boss-spiral-knight,boss-spiral-knight_sig.webp,10,vortex,katana,novaBig,"PVFX Foundry shadow/void-implosion (CC0, nerijs itch.io) tinted",boss-spiral-knight
+boss-crimson-performer,boss-crimson-performer_sig.webp,10,mask,note,novaBig,"PVFX Foundry arcane/polymorph-poof (CC0, nerijs itch.io) tinted",boss-crimson-performer
+boss-ice-vampire,boss-ice-vampire_sig.webp,10,bat,snowstorm,novaBig,"PVFX Foundry shadow/grave-rise (CC0, nerijs itch.io) tinted",boss-ice-vampire
+boss-final-moon-queen,boss-final-moon-queen_sig.webp,10,moon,rose,novaBig,"PVFX Foundry bullets/crescent-wave (CC0, nerijs itch.io) tinted",boss-final-moon-queen
+boss-star-knight,boss-star-knight_sig.webp,10,starfield,comet,novaBig,"PVFX Foundry ui/star-burst-pickup (CC0, nerijs itch.io) tinted",boss-star-knight
+boss-true-ancestor-shadow,boss-true-ancestor-shadow_sig.webp,10,bat,rose,novaBig,"PVFX Foundry summons/familiar-poof (CC0, nerijs itch.io) tinted",boss-true-ancestor-shadow
