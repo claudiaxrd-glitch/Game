@@ -1,26 +1,28 @@
 {
-  "status": "staging only; not uploaded to GitHub",
+  "status": "uploaded to GitHub private repository asset/VFX",
   "target_repository": "claudiaxrd-glitch/Game",
   "target_path": "asset/VFX",
   "repository_visibility_verified": "private",
-  "total_material_files": 1238,
-  "total_material_bytes": 876698415,
+  "total_material_files": 1820,
+  "total_material_bytes": 1400925732,
   "by_source": {
+    "pipoya.net/sozai (free materials)": {
+      "files": 1808,
+      "bytes": 1271648566
+    },
     "particlefx.studio": {
       "files": 12,
       "bytes": 129277166
-    },
-    "pipoya.net/sozai (free materials)": {
-      "files": 1226,
-      "bytes": 747421249
     }
   },
   "by_genre": {
     "barrier-aura": {
-      "files": 216,
-      "bytes": 33950365,
-      "source_count": 5,
+      "files": 240,
+      "bytes": 53102253,
+      "source_count": 7,
       "sources": [
+        "1556.zip (捕獲 戦闘エフェクトアニメ29)",
+        "944.zip (フレームエフェクト6種)",
         "aura.zip",
         "barrier17.zip",
         "barrier18.zip",
@@ -29,19 +31,36 @@
       ]
     },
     "basic": {
-      "files": 92,
-      "bytes": 6511342,
-      "source_count": 2,
+      "files": 94,
+      "bytes": 6521936,
+      "source_count": 3,
       "sources": [
+        "14490.zip (戦闘エフェクトアニメ ウディタ2用設定ファイル)",
         "basic1.zip",
         "basic2.zip"
       ]
     },
-    "dark": {
-      "files": 34,
-      "bytes": 39081816,
-      "source_count": 4,
+    "celebration": {
+      "files": 155,
+      "bytes": 56383836,
+      "source_count": 7,
       "sources": [
+        "1073.zip (クリア演出 CONGRATULATIONS)",
+        "1235.zip (ハート10セット 戦闘エフェクトアニメ21)",
+        "1514.zip (キス＆飛び散るハート 戦闘エフェクトアニメ42)",
+        "1562.zip (金貨 戦闘エフェクトアニメ32)",
+        "4416.zip (宝箱オープンエフェクト)",
+        "4417.zip (お菓子エフェクト)",
+        "934.zip (全画面紙吹雪)"
+      ]
+    },
+    "dark": {
+      "files": 112,
+      "bytes": 293153063,
+      "source_count": 6,
+      "sources": [
+        "1237.zip (触手20セット 戦闘エフェクトアニメ23)",
+        "946.zip (暗黒・魔空間背景アニメ12種)",
         "dark-thorn48.zip",
         "demon-crystal.zip",
         "eye52.zip",
@@ -49,10 +68,13 @@
       ]
     },
     "fire": {
-      "files": 105,
-      "bytes": 56944230,
-      "source_count": 2,
+      "files": 119,
+      "bytes": 72749408,
+      "source_count": 5,
       "sources": [
+        "1500.zip (マグマ 戦闘エフェクトアニメ37)",
+        "1510.zip (火炎ビーム)",
+        "926.zip (全画面 炎)",
         "flame14.zip",
         "holy-evil-flame.zip"
       ]
@@ -80,10 +102,11 @@
       ]
     },
     "lightning": {
-      "files": 14,
-      "bytes": 34270155,
-      "source_count": 2,
+      "files": 19,
+      "bytes": 43744793,
+      "source_count": 3,
       "sources": [
+        "1560.zip (ボスレーザー 戦闘エフェクトアニメ31)",
         "electric53.zip",
         "sky-laser39.zip"
       ]
@@ -100,10 +123,16 @@
       ]
     },
     "nature": {
-      "files": 95,
-      "bytes": 95762622,
-      "source_count": 4,
+      "files": 183,
+      "bytes": 140285449,
+      "source_count": 10,
       "sources": [
+        "1061.zip (流れ星10セット)",
+        "1067.zip (ツリーイルミネーション)",
+        "1215.zip (虹・雨・豪雨 戦闘エフェクトアニメ10)",
+        "3766.zip (地割れ)",
+        "932.zip (迫る銀河 星光)",
+        "948.zip (迫る星々)",
         "crystal.zip",
         "moon.zip",
         "rose-effect.zip",
@@ -111,10 +140,17 @@
       ]
     },
     "particle": {
-      "files": 248,
-      "bytes": 196892710,
-      "source_count": 9,
+      "files": 352,
+      "bytes": 254057669,
+      "source_count": 16,
       "sources": [
+        "1059.zip (イベントエフェクト10セット)",
+        "1065.zip (回転する光球 マップエフェクトアニメ2)",
+        "1081.zip (煙突の煙セット)",
+        "1217.zip (花火6セット 戦闘エフェクトアニメ11)",
+        "910.zip (ヒットエフェクト1 PSD)",
+        "928.zip (万華鏡)",
+        "942.zip (放射光・スピードライン 戦闘エフェクトアニメ36)",
         "barrage45.zip",
         "disc46.zip",
         "flash38.zip",
@@ -202,10 +238,18 @@
       ]
     },
     "slash": {
-      "files": 156,
-      "bytes": 64209083,
-      "source_count": 8,
+      "files": 268,
+      "bytes": 131851233,
+      "source_count": 16,
       "sources": [
+        "1207.zip (銃撃2セット 戦闘エフェクトアニメ6)",
+        "1506.zip (3本の剣 戦闘エフェクトアニメ40)",
+        "1546.zip (円月輪(チャクラム) 戦闘エフェクトアニメ22)",
+        "1552.zip (全画面乱れ斬り 戦闘エフェクトアニメ27)",
+        "1554.zip (全画面直線斬り 戦闘エフェクトアニメ28)",
+        "1558.zip (銃撃 戦闘エフェクトアニメ30)",
+        "2370.zip (バナナっぽい色の斬撃3セット 戦闘エフェクトアニメ50)",
+        "2372.zip (投げナイフ＆矢 戦闘エフェクトアニメ51)",
         "chain.zip",
         "claw25.zip",
         "slash34.zip",
@@ -261,6 +305,7 @@
     "Original downloads were not deleted or modified.",
     "Pipoya ZIP inner Japanese names were recovered from CP932 where applicable.",
     "One Thumbs.db was excluded as OS thumbnail metadata.",
-    "README.md, manifest.csv and manifest.json are not counted in material totals."
+    "README.md, manifest.csv and manifest.json are not counted in material totals.",
+    "2026-12-30: added all remaining free pipoya effect-category ZIPs (37 ZIPs; 90 free effect ZIPs total across 13 categories). Paid collections free/trial versions and animation-material-1 excluded."
   ]
 }
