@@ -1,0 +1,51 @@
+genre,key,processed_file,motif,shape,material,note
+beam,sierra_eyes:main,skill_sierra_eyes_main.webp,eye,beam,itch.io Pixel Beam VFX Pack (Mr.GoldVN) void_beam_96x96.png 加工,凝視の貫通光線
+beam,sierra_eyes:trans0,skill_sierra_eyes_trans0.webp,eye,beam,itch.io Pixel Beam VFX Pack (Mr.GoldVN) laser_beam_96x96.png 加工,貫通の魔眼
+beam,sierra_eyes:trans1,skill_sierra_eyes_trans1.webp,eye,beam,itch.io Pixel Beam VFX Pack (Mr.GoldVN) plasma_beam_96x96.png 加工,拡散の魔眼
+beam,jin_odachi:act1,skill_jin_odachi_act1.webp,groundcrack,line,itch.io Pixel Beam VFX Pack (Mr.GoldVN) lightning_beam_96x96.png 加工,大太刀・地割り
+beam,jin_odachi:cap,skill_jin_odachi_cap.webp,katana,lineBig,itch.io Pixel Beam VFX Pack (Mr.GoldVN) laser_beam_96x96.png 加工,大太刀奥義・理崩し天断
+portal,aura_void:act0,skill_aura_void_act0.webp,vortex,vortex,itch.io Pixel Portal Pack (Synapse Forge) Greyscale Portal 加工,虚無への帰還
+portal,aura_void:act1,skill_aura_void_act1.webp,vortex,nova,itch.io Pixel Portal Pack (Synapse Forge) Greyscale Portal 加工,虚無の渦
+portal,aura_void:act2,skill_aura_void_act2.webp,vortex,curse,itch.io Pixel Portal Pack (Synapse Forge) Greyscale Portal 加工,虚無浸食の宣告
+portal,aura_void:act4,skill_aura_void_act4.webp,vortex,ring,itch.io Pixel Portal Pack (Synapse Forge) Greyscale Portal 加工,虚無の波動
+portal,aura_void:cap,skill_aura_void_cap.webp,vortex,fieldBig,itch.io Pixel Portal Pack (Synapse Forge) Greyscale Portal 加工,虚無奥義・全ては無へ
+portal,aura_void:trans1,skill_aura_void_trans1.webp,vortex,comet,itch.io Pixel Portal Pack (Synapse Forge) Greyscale Portal 加工,凝縮の虚無
+portal,aura_void:toggle,skill_aura_void_toggle.webp,vortex,field,itch.io Pixel Portal Pack (Synapse Forge) Greyscale Portal 加工,虚無の衣
+portal,aura_void:wps,skill_aura_void_wps.webp,vortex,trig:voidEroded,itch.io Pixel Portal Pack (Synapse Forge) Greyscale Portal 加工,存在の欠落
+portal,aura_chaos:act2,skill_aura_chaos_act2.webp,vortex,vortex,itch.io Pixel Portal Pack (Synapse Forge) Greyscale Portal 加工,混沌の渦
+beam,shia_fist:act2,skill_shia_fist_act2.webp,groundcrack,line,itch.io Pixel Beam VFX Pack (Mr.GoldVN) energy_cannon_96x96.png 加工,黒拳・地割り
+portal,shia_blackmagic:act1,skill_shia_blackmagic_act1.webp,vortex,vortex,itch.io Pixel Portal Pack (Synapse Forge) Greyscale Portal 加工,黒魔力の渦
+beam,shia_blackmagic:cap,skill_shia_blackmagic_cap.webp,wave,beamBig,itch.io Pixel Beam VFX Pack (Mr.GoldVN) laser_beam_96x96.png 加工,黒魔力奥義・漆黒の奔流
+beam,kuto_heat:main,skill_kuto_heat_main.webp,beamline,beam,itch.io Pixel Beam VFX Pack (Mr.GoldVN) void_beam_96x96.png 加工,熱線
+beam,kuto_heat:act3,skill_kuto_heat_act3.webp,beamline,beamPierce,itch.io Pixel Beam VFX Pack (Mr.GoldVN) void_beam_96x96.png 加工,熱線・貫通
+beam,kuto_heat:trans0,skill_kuto_heat_trans0.webp,beamline,beam,itch.io Pixel Beam VFX Pack (Mr.GoldVN) laser_beam_96x96.png 加工,屈折の熱線
+beam,kuto_heat:trans1,skill_kuto_heat_trans1.webp,beamline,beam,itch.io Pixel Beam VFX Pack (Mr.GoldVN) laser_beam_96x96.png 加工,凝縮の熱線
+portal,rei_nether:act3,skill_rei_nether_act3.webp,vortex,vortex,itch.io Pixel Portal Pack (Synapse Forge) Greyscale Portal 加工,冥界の渦
+portal,rei_nether:cap,skill_rei_nether_cap.webp,summoncircle,fieldBig,itch.io Pixel Portal Pack (Synapse Forge) Greyscale Portal 加工,冥界奥義・黄泉比良坂
+beam,rei_soulsight:act3,skill_rei_soulsight_act3.webp,eye,beam,itch.io Pixel Beam VFX Pack (Mr.GoldVN) plasma_beam_96x96.png 加工,霊視・貫通の凝視
+portal,naia_voidknife:act0,skill_naia_voidknife_act0.webp,vortex,vortex,itch.io Pixel Portal Pack (Synapse Forge) Greyscale Portal 加工,虚無への帰還・刀
+portal,naia_voidknife:act1,skill_naia_voidknife_act1.webp,vortex,nova,itch.io Pixel Portal Pack (Synapse Forge) Greyscale Portal 加工,虚無の渦・刀
+portal,naia_voidknife:act2,skill_naia_voidknife_act2.webp,vortex,curse,itch.io Pixel Portal Pack (Synapse Forge) Greyscale Portal 加工,虚無浸食の宣告・刀
+portal,naia_voidknife:act4,skill_naia_voidknife_act4.webp,vortex,ring,itch.io Pixel Portal Pack (Synapse Forge) Greyscale Portal 加工,虚無の波動・刀
+portal,naia_voidknife:cap,skill_naia_voidknife_cap.webp,vortex,fieldBig,itch.io Pixel Portal Pack (Synapse Forge) Greyscale Portal 加工,虚無奥義・悪人の希望を奪う
+portal,naia_voidknife:toggle,skill_naia_voidknife_toggle.webp,vortex,field,itch.io Pixel Portal Pack (Synapse Forge) Greyscale Portal 加工,虚無の衣・ナイア
+portal,naia_voidknife:wps,skill_naia_voidknife_wps.webp,vortex,trig:voidEroded,itch.io Pixel Portal Pack (Synapse Forge) Greyscale Portal 加工,存在の欠落・爆
+portal,hit:dark,hit_dark.webp,vortex,wps,itch.io Pixel Portal Pack (Synapse Forge) Greyscale Portal 加工,dark hit
+portal,hit:void,hit_void.webp,vortex,wps,itch.io Pixel Portal Pack (Synapse Forge) Greyscale Portal 加工,void hit
+portal,sys:bossspawn,sys_bossspawn.webp,summoncircle,summon,itch.io Pixel Portal Pack (Synapse Forge) Greyscale Portal 加工,bossspawn
+portal,sys:summon,sys_summon.webp,summoncircle,summon,itch.io Pixel Portal Pack (Synapse Forge) Greyscale Portal 加工,summon
+portal,summoncircle:fire,enemy_summoncircle_fire.webp,summoncircle,nova,itch.io Pixel Portal Pack (Synapse Forge) Greyscale Portal 加工,enemy motif
+portal,summoncircle:ice,enemy_summoncircle_ice.webp,summoncircle,nova,itch.io Pixel Portal Pack (Synapse Forge) Greyscale Portal 加工,enemy motif
+portal,summoncircle:lightning,enemy_summoncircle_lightning.webp,summoncircle,nova,itch.io Pixel Portal Pack (Synapse Forge) Greyscale Portal 加工,enemy motif
+portal,summoncircle:light,enemy_summoncircle_light.webp,summoncircle,nova,itch.io Pixel Portal Pack (Synapse Forge) Greyscale Portal 加工,enemy motif
+portal,summoncircle:dark,enemy_summoncircle_dark.webp,summoncircle,nova,itch.io Pixel Portal Pack (Synapse Forge) Greyscale Portal 加工,enemy motif
+portal,summoncircle:poison,enemy_summoncircle_poison.webp,summoncircle,nova,itch.io Pixel Portal Pack (Synapse Forge) Greyscale Portal 加工,enemy motif
+portal,summoncircle:arcane,enemy_summoncircle_arcane.webp,summoncircle,nova,itch.io Pixel Portal Pack (Synapse Forge) Greyscale Portal 加工,enemy motif
+portal,vortex:fire,enemy_vortex_fire.webp,vortex,nova,itch.io Pixel Portal Pack (Synapse Forge) Greyscale Portal 加工,enemy motif
+portal,vortex:ice,enemy_vortex_ice.webp,vortex,nova,itch.io Pixel Portal Pack (Synapse Forge) Greyscale Portal 加工,enemy motif
+portal,vortex:lightning,enemy_vortex_lightning.webp,vortex,nova,itch.io Pixel Portal Pack (Synapse Forge) Greyscale Portal 加工,enemy motif
+portal,vortex:light,enemy_vortex_light.webp,vortex,nova,itch.io Pixel Portal Pack (Synapse Forge) Greyscale Portal 加工,enemy motif
+portal,vortex:dark,enemy_vortex_dark.webp,vortex,nova,itch.io Pixel Portal Pack (Synapse Forge) Greyscale Portal 加工,enemy motif
+portal,vortex:poison,enemy_vortex_poison.webp,vortex,nova,itch.io Pixel Portal Pack (Synapse Forge) Greyscale Portal 加工,enemy motif
+portal,vortex:arcane,enemy_vortex_arcane.webp,vortex,nova,itch.io Pixel Portal Pack (Synapse Forge) Greyscale Portal 加工,enemy motif
+portal,boss-spiral-knight,boss-spiral-knight_sig.webp,vortex,novaBig,itch.io Pixel Portal Pack (Synapse Forge) Greyscale Portal 加工,boss-spiral-knight
