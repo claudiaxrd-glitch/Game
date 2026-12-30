@@ -33,15 +33,15 @@ sierra_blood:trans0,skill_sierra_blood_trans0.webp,8,claw,slasharc,flurry,pipoya
 sierra_blood:trans1,skill_sierra_blood_trans1.webp,8,rose,slasharc,flurry,ParticleFX rose-petal-burst (GitHub asset/VFX/particlefx),薔薇園の爪,42892
 sierra_blood:toggle,skill_sierra_blood_toggle.webp,10,blood,rose,field,pipoya holy/redwhite/紅白の光エフェクトアニメ/m/kouhakuhikari.png (GitHub asset/VFX),白紅血の渇望,47204
 sierra_blood:wps,skill_sierra_blood_wps.webp,8,blood,rose,trig:bleeding,pipoya nature/rose-effect/薔薇エフェクトアニメ/png/1280x960/pipo-roseeffect05_1280.png (GitHub asset/VFX),血脈の逆流,40714
-sierra_eyes:main,skill_sierra_eyes_main.webp,8,eye,petals,beam,ParticleFX hypno-gaze (GitHub asset/VFX/particlefx),凝視の貫通光線,33146
+sierra_eyes:main,skill_sierra_eyes_main.webp,8,eye,petals,beam,itch.io Pixel Beam VFX Pack (Mr.GoldVN) void_beam_96x96.png 加工,凝視の貫通光線,27074
 sierra_eyes:act0,skill_sierra_eyes_act0.webp,8,eye,petals,placed,ParticleFX hypno-gaze (GitHub asset/VFX/particlefx),魔眼・深淵凝視,50966
 sierra_eyes:act1,skill_sierra_eyes_act1.webp,8,eye,petals,curse,ParticleFX hypno-gaze (GitHub asset/VFX/particlefx),拘束の魔眼,53692
 sierra_eyes:act2,skill_sierra_eyes_act2.webp,8,eye,petals,dash,ParticleFX hypno-gaze (GitHub asset/VFX/particlefx),魔眼・瞬きの刃,31174
 sierra_eyes:act3,skill_sierra_eyes_act3.webp,8,target,petals,execute,pipoya slash/knife-arrow51/戦闘エフェクトアニメ51/png/pipo-btleffect196_480.png (GitHub asset/VFX),弱点穿ち,58072
 sierra_eyes:act4,skill_sierra_eyes_act4.webp,8,barrier,petals,barrier,ParticleFX aegis-shield (GitHub asset/VFX/particlefx),魔眼・反射結界,57638
 sierra_eyes:cap,skill_sierra_eyes_cap.webp,8,eye,petals,novaBig,pipoya magic-circle/hex54/戦闘エフェクトアニメ54/png/pipo-btleffect207_480.png (GitHub asset/VFX),魔眼・万象看破,66778
-sierra_eyes:trans0,skill_sierra_eyes_trans0.webp,8,eye,orb,beam,ParticleFX hypno-gaze (GitHub asset/VFX/particlefx),貫通の魔眼,26604
-sierra_eyes:trans1,skill_sierra_eyes_trans1.webp,8,eye,orb,beam,ParticleFX hypno-gaze (GitHub asset/VFX/particlefx),拡散の魔眼,27002
+sierra_eyes:trans0,skill_sierra_eyes_trans0.webp,8,eye,orb,beam,itch.io Pixel Beam VFX Pack (Mr.GoldVN) laser_beam_96x96.png 加工,貫通の魔眼,20812
+sierra_eyes:trans1,skill_sierra_eyes_trans1.webp,8,eye,orb,beam,itch.io Pixel Beam VFX Pack (Mr.GoldVN) plasma_beam_96x96.png 加工,拡散の魔眼,21672
 sierra_eyes:toggle,skill_sierra_eyes_toggle.webp,10,eye,petals,field,ParticleFX hypno-gaze (GitHub asset/VFX/particlefx),魔眼覚醒,41238
 sierra_eyes:wps,skill_sierra_eyes_wps.webp,8,eye,petals,trig:crit,pipoya dark/eye52/戦闘エフェクトアニメ52/png/pipo-btleffect204_480.png (GitHub asset/VFX),看破の瞳,35000
 jin_fireblade:main,skill_jin_fireblade_main.webp,8,katana,flame,arcWave,ParticleFX生成 Crescent Slash (builds枠で生成・書き出し済み),炎刀・暁の斬波,39586
@@ -68,11 +68,11 @@ jin_thunderblade:toggle,skill_jin_thunderblade_toggle.webp,10,lightning,lightnin
 jin_thunderblade:wps,skill_jin_thunderblade_wps.webp,8,lightning,lightning,trig:paralyzed,ParticleFX thunder-god-strike (GitHub asset/VFX/particlefx),落雷の残響,38314
 jin_odachi:main,skill_jin_odachi_main.webp,8,katana,slasharc,arcHeavy,ParticleFX生成 Crescent Slash (builds枠で生成・書き出し済み),大太刀・崩し斬り,43362
 jin_odachi:act0,skill_jin_odachi_act0.webp,8,katana,slasharc,arc,ParticleFX生成 Crescent Slash (builds枠で生成・書き出し済み),大太刀・大薙ぎ,43554
-jin_odachi:act1,skill_jin_odachi_act1.webp,8,groundcrack,slasharc,line,pipoya nature/ground-crack/地割れエフェクトアニメ/png/1280x960/pipo-mapeffect016_1280.png (GitHub asset/VFX),大太刀・地割り,28624
+jin_odachi:act1,skill_jin_odachi_act1.webp,8,groundcrack,slasharc,line,itch.io Pixel Beam VFX Pack (Mr.GoldVN) lightning_beam_96x96.png 加工,大太刀・地割り,29606
 jin_odachi:act2,skill_jin_odachi_act2.webp,8,katana,slasharc,dash,ParticleFX生成 Crescent Slash (builds枠で生成・書き出し済み),大太刀・突進斬り,29646
 jin_odachi:act3,skill_jin_odachi_act3.webp,8,sigil,slasharc,curse,pipoya magic-circle/hex54/戦闘エフェクトアニメ54/png/pipo-btleffect207_480.png (GitHub asset/VFX),理崩しの宣告,58112
 jin_odachi:act4,skill_jin_odachi_act4.webp,8,groundcrack,slasharc,placed,pipoya nature/ground-crack/地割れエフェクトアニメ/png/1280x960/pipo-mapeffect015_1280.png (GitHub asset/VFX),大太刀・落下斬り,47972
-jin_odachi:cap,skill_jin_odachi_cap.webp,8,katana,slasharc,lineBig,ParticleFX生成 Crescent Slash (builds枠で生成・書き出し済み),大太刀奥義・理崩し天断,35904
+jin_odachi:cap,skill_jin_odachi_cap.webp,8,katana,slasharc,lineBig,itch.io Pixel Beam VFX Pack (Mr.GoldVN) laser_beam_96x96.png 加工,大太刀奥義・理崩し天断,32464
 jin_odachi:trans0,skill_jin_odachi_trans0.webp,8,katana,talisman,arcHeavy,ParticleFX生成 Crescent Slash (builds枠で生成・書き出し済み),格上殺しの一刀,36512
 jin_odachi:trans1,skill_jin_odachi_trans1.webp,8,katana,talisman,arcHeavy,ParticleFX生成 Crescent Slash (builds枠で生成・書き出し済み),薙ぎ払いの一刀,41758
 jin_odachi:toggle,skill_jin_odachi_toggle.webp,10,stance,slasharc,field,pipoya barrier-aura/barrier17/戦闘エフェクトアニメ17/240/pipo-btleffect109i.png (GitHub asset/VFX),暁家の構え・崩し,51034
@@ -89,20 +89,20 @@ jin_shingan:trans1,skill_jin_shingan_trans1.webp,8,eye,starfield,arcCounter,Part
 jin_shingan:toggle,skill_jin_shingan_toggle.webp,10,barrier,talisman,field,ParticleFX aegis-shield (GitHub asset/VFX/particlefx),退魔結界,52994
 jin_shingan:wps,skill_jin_shingan_wps.webp,8,eye,talisman,trig:counterHit,pipoya dark/eye52/戦闘エフェクトアニメ52/png/pipo-btleffect204_480.png (GitHub asset/VFX),理の看破,41858
 aura_void:main,skill_aura_void_main.webp,8,comet,vortex,comet,pipoya nature/shooting-star/流れ星エフェクトアニメ/240/pipo-mapeffect011h.png (GitHub asset/VFX),虚無の彗星,52818
-aura_void:act0,skill_aura_void_act0.webp,8,vortex,vortex,vortex,ParticleFX black-hole-vortex (GitHub asset/VFX/particlefx),虚無への帰還,54968
-aura_void:act1,skill_aura_void_act1.webp,8,vortex,vortex,nova,ParticleFX black-hole-vortex (GitHub asset/VFX/particlefx),虚無の渦,60994
-aura_void:act2,skill_aura_void_act2.webp,8,vortex,vortex,curse,pipoya magic-circle/gate/空間ゲート/l減色前/pipo-gate01b.png (GitHub asset/VFX),虚無浸食の宣告,56164
+aura_void:act0,skill_aura_void_act0.webp,8,vortex,vortex,vortex,itch.io Pixel Portal Pack (Synapse Forge) Greyscale Portal 加工,虚無への帰還,54660
+aura_void:act1,skill_aura_void_act1.webp,8,vortex,vortex,nova,itch.io Pixel Portal Pack (Synapse Forge) Greyscale Portal 加工,虚無の渦,63168
+aura_void:act2,skill_aura_void_act2.webp,8,vortex,vortex,curse,itch.io Pixel Portal Pack (Synapse Forge) Greyscale Portal 加工,虚無浸食の宣告,56460
 aura_void:act3,skill_aura_void_act3.webp,8,comet,vortex,rain,pipoya nature/shooting-star/流れ星エフェクトアニメ/240/pipo-mapeffect011c.png (GitHub asset/VFX),虚無彗星連射,38920
-aura_void:act4,skill_aura_void_act4.webp,8,vortex,vortex,ring,pipoya magic-circle/gate/空間ゲート/s/pipo-gate01a120.png (GitHub asset/VFX),虚無の波動,56404
-aura_void:cap,skill_aura_void_cap.webp,8,vortex,vortex,fieldBig,ParticleFX black-hole-vortex (GitHub asset/VFX/particlefx),虚無奥義・全ては無へ,64406
+aura_void:act4,skill_aura_void_act4.webp,8,vortex,vortex,ring,itch.io Pixel Portal Pack (Synapse Forge) Greyscale Portal 加工,虚無の波動,63314
+aura_void:cap,skill_aura_void_cap.webp,8,vortex,vortex,fieldBig,itch.io Pixel Portal Pack (Synapse Forge) Greyscale Portal 加工,虚無奥義・全ては無へ,63936
 aura_void:trans0,skill_aura_void_trans0.webp,8,comet,vortex,comet,pipoya nature/shooting-star/流れ星エフェクトアニメ/240/pipo-mapeffect011h.png (GitHub asset/VFX),彗星の虚無,44416
-aura_void:trans1,skill_aura_void_trans1.webp,8,vortex,vortex,comet,ParticleFX black-hole-vortex (GitHub asset/VFX/particlefx),凝縮の虚無,43834
-aura_void:toggle,skill_aura_void_toggle.webp,10,vortex,vortex,field,ParticleFX black-hole-vortex (GitHub asset/VFX/particlefx),虚無の衣,55962
-aura_void:wps,skill_aura_void_wps.webp,8,vortex,vortex,trig:voidEroded,ParticleFX black-hole-vortex (GitHub asset/VFX/particlefx),存在の欠落,48734
+aura_void:trans1,skill_aura_void_trans1.webp,8,vortex,vortex,comet,itch.io Pixel Portal Pack (Synapse Forge) Greyscale Portal 加工,凝縮の虚無,43214
+aura_void:toggle,skill_aura_void_toggle.webp,10,vortex,vortex,field,itch.io Pixel Portal Pack (Synapse Forge) Greyscale Portal 加工,虚無の衣,54334
+aura_void:wps,skill_aura_void_wps.webp,8,vortex,vortex,trig:voidEroded,itch.io Pixel Portal Pack (Synapse Forge) Greyscale Portal 加工,存在の欠落,47588
 aura_chaos:main,skill_aura_chaos_main.webp,8,orb,chaosmandala,orb,pipoya particle/orb24/戦闘エフェクトアニメ24/240/pipo-btleffect120b.png (GitHub asset/VFX),混沌の珠,20914
 aura_chaos:act0,skill_aura_chaos_act0.webp,8,chaosmandala,chaosmandala,placed,pipoya particle/disc46/戦闘エフェクトアニメ46/png/pipo-btleffect167_1280.png (GitHub asset/VFX),混沌の爆発,42542
 aura_chaos:act1,skill_aura_chaos_act1.webp,8,petals,chaosmandala,fan,ParticleFX rose-petal-burst (GitHub asset/VFX/particlefx),混沌の散華,28422
-aura_chaos:act2,skill_aura_chaos_act2.webp,8,vortex,chaosmandala,vortex,ParticleFX black-hole-vortex (GitHub asset/VFX/particlefx),混沌の渦,53858
+aura_chaos:act2,skill_aura_chaos_act2.webp,8,vortex,chaosmandala,vortex,itch.io Pixel Portal Pack (Synapse Forge) Greyscale Portal 加工,混沌の渦,54946
 aura_chaos:act3,skill_aura_chaos_act3.webp,8,chaosmandala,chaosmandala,rain,pipoya particle/disc46/戦闘エフェクトアニメ46/png/pipo-btleffect167_1280.png (GitHub asset/VFX),混沌の落下,51218
 aura_chaos:act4,skill_aura_chaos_act4.webp,8,chaosmandala,chaosmandala,curse,pipoya particle/disc46/戦闘エフェクトアニメ46/png/pipo-btleffect168_1280.png (GitHub asset/VFX),混沌の宣告,49978
 aura_chaos:cap,skill_aura_chaos_cap.webp,8,sleep,chaosmandala,novaBig,pipoya nature/moon/流れ星3種と月セット/png/pipo-mapeffect018_480.png (GitHub asset/VFX),混沌奥義・夢の終わり,70010
@@ -136,7 +136,7 @@ aura_story:wps,skill_aura_story_wps.webp,8,book,note,trig:sleeping,pipoya magic-
 shia_fist:main,skill_shia_fist_main.webp,8,fist,shockwave,flurry,pipoya basic/basic1/戦闘エフェクトアニメ1/640×480/pipo-btleffect005_.png (GitHub asset/VFX),黒拳・連打,49986
 shia_fist:act0,skill_shia_fist_act0.webp,8,whirlwind,shockwave,arc,ParticleFX生成 Whirlwind Tornado (builds枠で生成・書き出し済み),黒拳・旋風脚,63564
 shia_fist:act1,skill_shia_fist_act1.webp,8,fist,shockwave,dash,pipoya particle/hit49/戦闘エフェクトアニメ49/png/pipo-btleffect180_480.png (GitHub asset/VFX),黒拳・踏み込み,49872
-shia_fist:act2,skill_shia_fist_act2.webp,8,groundcrack,shockwave,line,pipoya nature/ground-crack/地割れエフェクトアニメ/png/1280x960/pipo-mapeffect018_1280.png (GitHub asset/VFX),黒拳・地割り,33884
+shia_fist:act2,skill_shia_fist_act2.webp,8,groundcrack,shockwave,line,itch.io Pixel Beam VFX Pack (Mr.GoldVN) energy_cannon_96x96.png 加工,黒拳・地割り,39586
 shia_fist:act3,skill_shia_fist_act3.webp,8,shockwave,shockwave,flurryProj,pipoya basic/basic2/戦闘エフェクトアニメ２/640×480/pipo-btleffect033.png (GitHub asset/VFX),黒拳連射・衝撃波,42394
 shia_fist:act4,skill_shia_fist_act4.webp,8,fist,shockwave,placed,pipoya particle/hit49/戦闘エフェクトアニメ49/png/pipo-btleffect186_480.png (GitHub asset/VFX),黒拳・落下蹴り,55558
 shia_fist:cap,skill_shia_fist_cap.webp,8,fist,shockwave,novaBig,pipoya basic/basic1/戦闘エフェクトアニメ1/640×480/pipo-btleffect016.png (GitHub asset/VFX),黒拳奥義・シアエガの拳,68500
@@ -158,11 +158,11 @@ shia_tentacle:toggle,skill_shia_tentacle_toggle.webp,10,tentacle,tentacle,field,
 shia_tentacle:wps,skill_shia_tentacle_wps.webp,8,tentacle,tentacle,trig:bound,pipoya dark/tentacle23/戦闘エフェクトアニメ23/120/pipo-btleffect119h.png (GitHub asset/VFX),絡め取る渦,44424
 shia_blackmagic:main,skill_shia_blackmagic_main.webp,8,orb,vortex,orb,pipoya particle/orb24/戦闘エフェクトアニメ24/240/pipo-btleffect120e.png (GitHub asset/VFX),黒魔力の珠,28082
 shia_blackmagic:act0,skill_shia_blackmagic_act0.webp,8,explosion,vortex,placed,pipoya basic/basic2/戦闘エフェクトアニメ２/640×480/pipo-btleffect033.png (GitHub asset/VFX),黒魔力の爆発,58950
-shia_blackmagic:act1,skill_shia_blackmagic_act1.webp,8,vortex,vortex,vortex,pipoya time-space/blackhole/太陽ブラックホールオーロラアニメ/png/pipo-mapeffect015_480.png (GitHub asset/VFX),黒魔力の渦,49262
+shia_blackmagic:act1,skill_shia_blackmagic_act1.webp,8,vortex,vortex,vortex,itch.io Pixel Portal Pack (Synapse Forge) Greyscale Portal 加工,黒魔力の渦,58016
 shia_blackmagic:act2,skill_shia_blackmagic_act2.webp,8,petals,vortex,fan,ParticleFX rose-petal-burst (GitHub asset/VFX/particlefx),黒魔力の散華,29832
 shia_blackmagic:act3,skill_shia_blackmagic_act3.webp,8,orb,vortex,flurryProj,pipoya particle/orb24/戦闘エフェクトアニメ24/240/pipo-btleffect120f.png (GitHub asset/VFX),黒魔力連射,27722
 shia_blackmagic:act4,skill_shia_blackmagic_act4.webp,8,skull,vortex,curse,pipoya dark/horror4/戦闘エフェクトアニメ４/640×480/pipo-btleffect050t.png (GitHub asset/VFX),恐怖の宣告,52678
-shia_blackmagic:cap,skill_shia_blackmagic_cap.webp,8,wave,vortex,beamBig,pipoya particle/smoke7/戦闘エフェクトアニメ７/640×480/pipo-btleffect062.png (GitHub asset/VFX),黒魔力奥義・漆黒の奔流,41110
+shia_blackmagic:cap,skill_shia_blackmagic_cap.webp,8,wave,vortex,beamBig,itch.io Pixel Beam VFX Pack (Mr.GoldVN) laser_beam_96x96.png 加工,黒魔力奥義・漆黒の奔流,46548
 shia_blackmagic:trans0,skill_shia_blackmagic_trans0.webp,8,orb,orb,orb,pipoya particle/orb24/戦闘エフェクトアニメ24/240/pipo-btleffect120b.png (GitHub asset/VFX),分裂の黒魔力,23072
 shia_blackmagic:trans1,skill_shia_blackmagic_trans1.webp,8,orb,orb,orb,pipoya particle/orb24/戦闘エフェクトアニメ24/240/pipo-btleffect120a.png (GitHub asset/VFX),凝縮の黒魔力,20176
 shia_blackmagic:toggle,skill_shia_blackmagic_toggle.webp,10,skull,vortex,field,pipoya dark/horror4/戦闘エフェクトアニメ４/640×480/pipo-btleffect048.png (GitHub asset/VFX),黒魔力の衣,39324
@@ -189,15 +189,15 @@ kuto_inferno:trans0,skill_kuto_inferno_trans0.webp,8,comet,flame,comet,pipoya na
 kuto_inferno:trans1,skill_kuto_inferno_trans1.webp,8,flame,flame,comet,pipoya fire/flame14/戦闘エフェクトアニメ14/640×480/pipo-btleffect102c.png (GitHub asset/VFX),凝縮の劫火,23528
 kuto_inferno:toggle,skill_kuto_inferno_toggle.webp,10,flame,flame,field,ParticleFX soul-fire (GitHub asset/VFX/particlefx),劫火の衣,48416
 kuto_inferno:wps,skill_kuto_inferno_wps.webp,8,flame,flame,trig:burning,ParticleFX soul-fire (GitHub asset/VFX/particlefx),燃焼爆破,28234
-kuto_heat:main,skill_kuto_heat_main.webp,8,beamline,flame,beam,pipoya lightning/boss-laser31/戦闘エフェクトアニメ31/m減色前/pipo-btleffect141.png (GitHub asset/VFX),熱線,29546
+kuto_heat:main,skill_kuto_heat_main.webp,8,beamline,flame,beam,itch.io Pixel Beam VFX Pack (Mr.GoldVN) void_beam_96x96.png 加工,熱線,23320
 kuto_heat:act0,skill_kuto_heat_act0.webp,8,flame,flame,field,ParticleFX soul-fire (GitHub asset/VFX/particlefx),熱量の園,43324
 kuto_heat:act1,skill_kuto_heat_act1.webp,8,lightning,flame,placed,pipoya lightning/sky-laser39/戦闘エフェクトアニメ39/m減色前/pipo-btleffect153.png (GitHub asset/VFX),落雷の熱量,54052
 kuto_heat:act2,skill_kuto_heat_act2.webp,8,flame,flame,curse,ParticleFX soul-fire (GitHub asset/VFX/particlefx),熱量の宣告,51632
-kuto_heat:act3,skill_kuto_heat_act3.webp,8,beamline,flame,beamPierce,pipoya fire/flame-beam/火炎ビームエフェクトアニメ/m減色前/kaenbeam.png (GitHub asset/VFX),熱線・貫通,29438
+kuto_heat:act3,skill_kuto_heat_act3.webp,8,beamline,flame,beamPierce,itch.io Pixel Beam VFX Pack (Mr.GoldVN) void_beam_96x96.png 加工,熱線・貫通,22506
 kuto_heat:act4,skill_kuto_heat_act4.webp,8,flame,flame,rain,ParticleFX soul-fire (GitHub asset/VFX/particlefx),熱量の落下,49458
 kuto_heat:cap,skill_kuto_heat_cap.webp,8,explosion,flame,novaBig,pipoya basic/basic2/戦闘エフェクトアニメ２/640×480/pipo-btleffect035.png (GitHub asset/VFX),熱量奥義・エネルギー支配,61440
-kuto_heat:trans0,skill_kuto_heat_trans0.webp,8,beamline,lightning,beam,pipoya lightning/boss-laser31/戦闘エフェクトアニメ31/m減色前/pipo-btleffect141.png (GitHub asset/VFX),屈折の熱線,25726
-kuto_heat:trans1,skill_kuto_heat_trans1.webp,8,beamline,lightning,beam,pipoya lightning/boss-laser31/戦闘エフェクトアニメ31/m減色前/pipo-btleffect141.png (GitHub asset/VFX),凝縮の熱線,25954
+kuto_heat:trans0,skill_kuto_heat_trans0.webp,8,beamline,lightning,beam,itch.io Pixel Beam VFX Pack (Mr.GoldVN) laser_beam_96x96.png 加工,屈折の熱線,19702
+kuto_heat:trans1,skill_kuto_heat_trans1.webp,8,beamline,lightning,beam,itch.io Pixel Beam VFX Pack (Mr.GoldVN) laser_beam_96x96.png 加工,凝縮の熱線,20198
 kuto_heat:toggle,skill_kuto_heat_toggle.webp,10,flame,flame,field,ParticleFX soul-fire (GitHub asset/VFX/particlefx),熱量の衣,42582
 kuto_heat:wps,skill_kuto_heat_wps.webp,8,flame,flame,trig:overheated,ParticleFX soul-fire (GitHub asset/VFX/particlefx),熱量還流,26562
 kuto_tools:main,skill_kuto_tools_main.webp,8,gear,target,bolt,pipoya summon-object/mystic-obj/謎オブジェ5セット/m減色前/pipo-nazoobj04a.png (GitHub asset/VFX),道具・射出装置,30010
@@ -238,10 +238,10 @@ rei_nether:main,skill_rei_nether_main.webp,8,soulwisp,soulwisp,orb,pipoya magic-
 rei_nether:act0,skill_rei_nether_act0.webp,8,soulwisp,soulwisp,field,pipoya magic-circle/gate/空間ゲート/m/pipo-gate01b240.png (GitHub asset/VFX),冥界の園,41262
 rei_nether:act1,skill_rei_nether_act1.webp,8,soulwisp,soulwisp,curse,pipoya magic-circle/gate/空間ゲート/s/pipo-gate01d120.png (GitHub asset/VFX),魂縛の宣告,51854
 rei_nether:act2,skill_rei_nether_act2.webp,8,soulwisp,soulwisp,rain,pipoya magic-circle/gate/空間ゲート/s/pipo-gate01e120.png (GitHub asset/VFX),冥界の落下,47314
-rei_nether:act3,skill_rei_nether_act3.webp,8,vortex,soulwisp,vortex,ParticleFX black-hole-vortex (GitHub asset/VFX/particlefx),冥界の渦,54452
+rei_nether:act3,skill_rei_nether_act3.webp,8,vortex,soulwisp,vortex,itch.io Pixel Portal Pack (Synapse Forge) Greyscale Portal 加工,冥界の渦,55194
 rei_nether:act4,skill_rei_nether_act4.webp,8,soulwisp,soulwisp,nova,pipoya magic-circle/gate/空間ゲート/l減色前/pipo-gate01d.png (GitHub asset/VFX),魂縛・大,48796
 rei_nether:summon,skill_rei_nether_summon.webp,8,soulbird,soulwisp,summon,pipoya magic-circle/gate/空間ゲート/m/pipo-gate01e240.png (GitHub asset/VFX),冥界の魂鳥召喚,56650
-rei_nether:cap,skill_rei_nether_cap.webp,8,summoncircle,soulwisp,fieldBig,pipoya magic-circle/gate/空間ゲート/m/pipo-gate01e240.png (GitHub asset/VFX),冥界奥義・黄泉比良坂,63268
+rei_nether:cap,skill_rei_nether_cap.webp,8,summoncircle,soulwisp,fieldBig,itch.io Pixel Portal Pack (Synapse Forge) Greyscale Portal 加工,冥界奥義・黄泉比良坂,66418
 rei_nether:trans0,skill_rei_nether_trans0.webp,8,soulwisp,vortex,orb,pipoya magic-circle/gate/空間ゲート/m/pipo-gate01e240.png (GitHub asset/VFX),分裂の魂珠,25088
 rei_nether:trans1,skill_rei_nether_trans1.webp,8,soulwisp,vortex,orb,pipoya magic-circle/gate/空間ゲート/m/pipo-gate01c240.png (GitHub asset/VFX),凝縮の魂珠,26464
 rei_nether:toggle,skill_rei_nether_toggle.webp,10,soulwisp,soulwisp,field,pipoya magic-circle/gate/空間ゲート/m/pipo-gate01e240.png (GitHub asset/VFX),冥界の衣,42642
@@ -261,7 +261,7 @@ rei_soulsight:main,skill_rei_soulsight_main.webp,8,eye,petals,homing,ParticleFX 
 rei_soulsight:act0,skill_rei_soulsight_act0.webp,8,eye,petals,curse,ParticleFX hypno-gaze (GitHub asset/VFX/particlefx),魂の看破,53414
 rei_soulsight:act1,skill_rei_soulsight_act1.webp,8,eye,petals,ring,pipoya magic-circle/hex54/戦闘エフェクトアニメ54/png/pipo-btleffect208_480.png (GitHub asset/VFX),霊視の波動,53408
 rei_soulsight:act2,skill_rei_soulsight_act2.webp,8,petals,petals,fan,ParticleFX rose-petal-burst (GitHub asset/VFX/particlefx),霊視の散華,28978
-rei_soulsight:act3,skill_rei_soulsight_act3.webp,8,eye,petals,beam,ParticleFX hypno-gaze (GitHub asset/VFX/particlefx),霊視・貫通の凝視,31302
+rei_soulsight:act3,skill_rei_soulsight_act3.webp,8,eye,petals,beam,itch.io Pixel Beam VFX Pack (Mr.GoldVN) plasma_beam_96x96.png 加工,霊視・貫通の凝視,25444
 rei_soulsight:act4,skill_rei_soulsight_act4.webp,8,sleep,petals,field,pipoya nature/star19/戦闘エフェクトアニメ19/240/pipo-btleffect112j.png (GitHub asset/VFX),眠りの霊視,49094
 rei_soulsight:cap,skill_rei_soulsight_cap.webp,8,eye,petals,novaBig,ParticleFX hypno-gaze (GitHub asset/VFX/particlefx),霊視奥義・魂の真実,63204
 rei_soulsight:trans0,skill_rei_soulsight_trans0.webp,8,soulwisp,poisonmist,homing,pipoya magic-circle/gate/空間ゲート/l減色前/pipo-gate01b.png (GitHub asset/VFX),追跡の魂珠,26550
@@ -370,16 +370,16 @@ naia_chaosknife:trans1,skill_naia_chaosknife_trans1.webp,8,knife,thorn,knifeFlur
 naia_chaosknife:toggle,skill_naia_chaosknife_toggle.webp,10,chaosmandala,chaosmandala,field,pipoya particle/disc46/戦闘エフェクトアニメ46/png/pipo-btleffect169_1280.png (GitHub asset/VFX),混沌の衣・ナイア,50236
 naia_chaosknife:wps,skill_naia_chaosknife_wps.webp,8,knife,chaosmandala,trig:mad,pipoya slash/knife-arrow51/戦闘エフェクトアニメ51/png/pipo-btleffect194_480.png (GitHub asset/VFX),希望奪いの混沌刃,42992
 naia_voidknife:main,skill_naia_voidknife_main.webp,8,knife,vortex,knifeFlurry,pipoya slash/knife-arrow51/戦闘エフェクトアニメ51/png/pipo-btleffect200_480.png (GitHub asset/VFX),虚無のナイフ・連投,23332
-naia_voidknife:act0,skill_naia_voidknife_act0.webp,8,vortex,vortex,vortex,pipoya magic-circle/gate/空間ゲート/s/pipo-gate01e120.png (GitHub asset/VFX),虚無への帰還・刀,53692
-naia_voidknife:act1,skill_naia_voidknife_act1.webp,8,vortex,vortex,nova,ParticleFX black-hole-vortex (GitHub asset/VFX/particlefx),虚無の渦・刀,58524
-naia_voidknife:act2,skill_naia_voidknife_act2.webp,8,vortex,vortex,curse,ParticleFX black-hole-vortex (GitHub asset/VFX/particlefx),虚無浸食の宣告・刀,57546
+naia_voidknife:act0,skill_naia_voidknife_act0.webp,8,vortex,vortex,vortex,itch.io Pixel Portal Pack (Synapse Forge) Greyscale Portal 加工,虚無への帰還・刀,54992
+naia_voidknife:act1,skill_naia_voidknife_act1.webp,8,vortex,vortex,nova,itch.io Pixel Portal Pack (Synapse Forge) Greyscale Portal 加工,虚無の渦・刀,63346
+naia_voidknife:act2,skill_naia_voidknife_act2.webp,8,vortex,vortex,curse,itch.io Pixel Portal Pack (Synapse Forge) Greyscale Portal 加工,虚無浸食の宣告・刀,56244
 naia_voidknife:act3,skill_naia_voidknife_act3.webp,8,knife,vortex,flurryProj,pipoya slash/knife-arrow51/戦闘エフェクトアニメ51/png/pipo-btleffect200_480.png (GitHub asset/VFX),虚無刀連射,23814
-naia_voidknife:act4,skill_naia_voidknife_act4.webp,8,vortex,vortex,ring,ParticleFX black-hole-vortex (GitHub asset/VFX/particlefx),虚無の波動・刀,64732
-naia_voidknife:cap,skill_naia_voidknife_cap.webp,8,vortex,vortex,fieldBig,ParticleFX black-hole-vortex (GitHub asset/VFX/particlefx),虚無奥義・悪人の希望を奪う,63878
+naia_voidknife:act4,skill_naia_voidknife_act4.webp,8,vortex,vortex,ring,itch.io Pixel Portal Pack (Synapse Forge) Greyscale Portal 加工,虚無の波動・刀,63374
+naia_voidknife:cap,skill_naia_voidknife_cap.webp,8,vortex,vortex,fieldBig,itch.io Pixel Portal Pack (Synapse Forge) Greyscale Portal 加工,虚無奥義・悪人の希望を奪う,63592
 naia_voidknife:trans0,skill_naia_voidknife_trans0.webp,8,knife,slasharc,knifeFlurry,pipoya slash/knife-arrow51/戦闘エフェクトアニメ51/png/pipo-btleffect195_480.png (GitHub asset/VFX),連投の虚無刀,20414
 naia_voidknife:trans1,skill_naia_voidknife_trans1.webp,8,knife,slasharc,knifeFlurry,pipoya slash/knife-arrow51/戦闘エフェクトアニメ51/png/pipo-btleffect201_480.png (GitHub asset/VFX),凝縮の虚無刀,22356
-naia_voidknife:toggle,skill_naia_voidknife_toggle.webp,10,vortex,vortex,field,ParticleFX black-hole-vortex (GitHub asset/VFX/particlefx),虚無の衣・ナイア,56312
-naia_voidknife:wps,skill_naia_voidknife_wps.webp,8,vortex,vortex,trig:voidEroded,ParticleFX black-hole-vortex (GitHub asset/VFX/particlefx),存在の欠落・爆,46718
+naia_voidknife:toggle,skill_naia_voidknife_toggle.webp,10,vortex,vortex,field,itch.io Pixel Portal Pack (Synapse Forge) Greyscale Portal 加工,虚無の衣・ナイア,54734
+naia_voidknife:wps,skill_naia_voidknife_wps.webp,8,vortex,vortex,trig:voidEroded,itch.io Pixel Portal Pack (Synapse Forge) Greyscale Portal 加工,存在の欠落・爆,47418
 naia_mimic:main,skill_naia_mimic_main.webp,8,knife,petals,knifeBounce,pipoya slash/knife-arrow51/戦闘エフェクトアニメ51/png/pipo-btleffect196_480.png (GitHub asset/VFX),模倣のナイフ,24370
 naia_mimic:act0,skill_naia_mimic_act0.webp,8,mask,petals,curse,pipoya summon-object/mystic-obj/謎オブジェ5セット/m減色前/pipo-nazoobj02c.png (GitHub asset/VFX),混乱の演技,49474
 naia_mimic:act1,skill_naia_mimic_act1.webp,8,mask,petals,ring,pipoya summon-object/mystic-obj/謎オブジェ5セット/m減色前/pipo-nazoobj03b.png (GitHub asset/VFX),模倣の波動,46446
@@ -437,13 +437,13 @@ hit:fire,hit_fire.webp,5,flame,,wps,ParticleFX soul-fire (GitHub asset/VFX/parti
 hit:lightning,hit_lightning.webp,5,lightning,,wps,ParticleFX thunder-god-strike (GitHub asset/VFX/particlefx),lightning hit,19910
 hit:ice,hit_ice.webp,5,icecrystal,,wps,ParticleFX ice-crystal-growth (GitHub asset/VFX/particlefx),ice hit,19696
 hit:light,hit_light.webp,5,cross,,wps,ParticleFX生成 Cross Slash (builds枠で生成・書き出し済み),light hit,17792
-hit:dark,hit_dark.webp,5,vortex,,wps,ParticleFX black-hole-vortex (GitHub asset/VFX/particlefx),dark hit,19976
+hit:dark,hit_dark.webp,5,vortex,,wps,itch.io Pixel Portal Pack (Synapse Forge) Greyscale Portal 加工,dark hit,17692
 hit:hell,hit_hell.webp,5,horn,,wps,pipoya fire/flame14/戦闘エフェクトアニメ14/640×480/pipo-btleffect104e.png (GitHub asset/VFX),hell hit,17102
 hit:sound,hit_sound.webp,5,note,,wps,pipoya particle/disc46/戦闘エフェクトアニメ46/png/pipo-btleffect167_1280.png (GitHub asset/VFX),sound hit,17282
 hit:illusion,hit_illusion.webp,5,petals,,wps,pipoya nature/rose-effect/薔薇エフェクトアニメ/png/1280x960/pipo-roseeffect05_1280.png (GitHub asset/VFX),illusion hit,17420
 hit:nerve,hit_nerve.webp,5,poisonmist,,wps,pipoya particle/smoke7/戦闘エフェクトアニメ７/640×480/pipo-btleffect062.png (GitHub asset/VFX),nerve hit,13826
 hit:chaos,hit_chaos.webp,5,chaosmandala,,wps,pipoya particle/disc46/戦闘エフェクトアニメ46/png/pipo-btleffect168_1280.png (GitHub asset/VFX),chaos hit,15644
-hit:void,hit_void.webp,5,vortex,,wps,ParticleFX black-hole-vortex (GitHub asset/VFX/particlefx),void hit,20782
+hit:void,hit_void.webp,5,vortex,,wps,itch.io Pixel Portal Pack (Synapse Forge) Greyscale Portal 加工,void hit,20664
 hit:crimson,hit_crimson.webp,5,rose,,wps,ParticleFX rose-petal-burst (GitHub asset/VFX/particlefx),crimson hit,16516
 hit:abyss,hit_abyss.webp,5,tentacle,,wps,pipoya dark/tentacle23/戦闘エフェクトアニメ23/240/pipo-btleffect118e.png (GitHub asset/VFX),abyss hit,19292
 hit:inferno,hit_inferno.webp,5,comet,,wps,pipoya nature/shooting-star/流れ星エフェクトアニメ/240/pipo-mapeffect011e.png (GitHub asset/VFX),inferno hit,16032
@@ -453,14 +453,14 @@ hit:angle,hit_angle.webp,5,anglerift,,wps,pipoya particle/speedline36/戦闘エ�
 hit:exorcism,hit_exorcism.webp,5,talisman,,wps,pipoya magic-circle/hex54/戦闘エフェクトアニメ54/png/pipo-btleffect208_480.png (GitHub asset/VFX),exorcism hit,12794
 sys:levelup,sys_levelup.webp,8,starfield,,nova,pipoya nature/star19/戦闘エフェクトアニメ19/240/pipo-btleffect112f.png (GitHub asset/VFX),levelup,53628
 sys:victory,sys_victory.webp,8,crown,,nova,pipoya holy/lightburst/ライトバースト１/full/pipo-lightburst014.png (GitHub asset/VFX) (矩形背景のため素材ベース弱めで再生成),victory,42924
-sys:bossspawn,sys_bossspawn.webp,8,summoncircle,,summon,pipoya magic-circle/bigmagic26/戦闘エフェクトアニメ26/m減色前/pipo-btleffect127.png (GitHub asset/VFX),bossspawn,63966
+sys:bossspawn,sys_bossspawn.webp,8,summoncircle,,summon,itch.io Pixel Portal Pack (Synapse Forge) Greyscale Portal 加工,bossspawn,66486
 sys:bosskill,sys_bosskill.webp,8,explosion,,novaBig,pipoya particle/fireworks11/戦闘エフェクトアニメ11/640×480/pipo-btleffect081.png (GitHub asset/VFX),bosskill,55640
 sys:gold,sys_gold.webp,8,coin,,nova,pipoya celebration/gold-coin32/戦闘エフェクトアニメ32/m減色前/pipo-btleffect143.png (GitHub asset/VFX),gold,49494
 sys:healitem,sys_healitem.webp,8,heal,,heal,pipoya barrier-aura/aura/立ち上るオーラ/400/pipo-mapeffect013c-1.png (GitHub asset/VFX),healitem,48318
 sys:roll,sys_roll.webp,8,windblade,,dash,pipoya particle/speedline36/戦闘エフェクトアニメ36/m減色前/pipo-btleffect150c.png (GitHub asset/VFX),roll,29184
 sys:treasure,sys_treasure.webp,8,chest,,nova,pipoya celebration/treasure-open/宝箱オープンエフェクトアニメ/png/480x480/pipofm-topen02_480.png (GitHub asset/VFX),treasure,42146
 sys:celestial,sys_celestial.webp,8,starfield,,nova,pipoya nature/star19/戦闘エフェクトアニメ19/240/pipo-btleffect112d.png (GitHub asset/VFX),celestial,50300
-sys:summon,sys_summon.webp,8,summoncircle,,summon,pipoya magic-circle/bigmagic26/戦闘エフェクトアニメ26/m減色前/pipo-btleffect129.png (GitHub asset/VFX),summon,67728
+sys:summon,sys_summon.webp,8,summoncircle,,summon,itch.io Pixel Portal Pack (Synapse Forge) Greyscale Portal 加工,summon,66136
 whirlwind:fire,enemy_whirlwind_fire.webp,5,whirlwind,,nova,ParticleFX生成 Whirlwind Tornado (builds枠で生成・書き出し済み),enemy motif,19478
 whirlwind:ice,enemy_whirlwind_ice.webp,5,whirlwind,,nova,ParticleFX生成 Whirlwind Tornado (builds枠で生成・書き出し済み),enemy motif,19230
 whirlwind:lightning,enemy_whirlwind_lightning.webp,5,whirlwind,,nova,ParticleFX生成 Whirlwind Tornado (builds枠で生成・書き出し済み),enemy motif,19704
@@ -552,13 +552,13 @@ skull:light,enemy_skull_light.webp,5,skull,,nova,pipoya dark/horror4/戦闘エ�
 skull:dark,enemy_skull_dark.webp,5,skull,,nova,pipoya dark/horror4/戦闘エフェクトアニメ４/640×480/pipo-btleffect050.png (GitHub asset/VFX),enemy motif,14270
 skull:poison,enemy_skull_poison.webp,5,skull,,nova,pipoya dark/horror4/戦闘エフェクトアニメ４/640×480/pipo-btleffect048.png (GitHub asset/VFX),enemy motif,14736
 skull:arcane,enemy_skull_arcane.webp,5,skull,,nova,pipoya dark/horror4/戦闘エフェクトアニメ４/640×480/pipo-btleffect050t.png (GitHub asset/VFX),enemy motif,14818
-summoncircle:fire,enemy_summoncircle_fire.webp,5,summoncircle,,nova,pipoya magic-circle/bigmagic26/戦闘エフェクトアニメ26/s/pipo-btleffect129-compressor.png (GitHub asset/VFX),enemy motif,20410
-summoncircle:ice,enemy_summoncircle_ice.webp,5,summoncircle,,nova,pipoya magic-circle/bigmagic26/戦闘エフェクトアニメ26/m減色前/pipo-btleffect125.png (GitHub asset/VFX),enemy motif,20710
-summoncircle:lightning,enemy_summoncircle_lightning.webp,5,summoncircle,,nova,pipoya magic-circle/gate/空間ゲート/m/pipo-gate01b240.png (GitHub asset/VFX),enemy motif,21000
-summoncircle:light,enemy_summoncircle_light.webp,5,summoncircle,,nova,pipoya magic-circle/gate/空間ゲート/m/pipo-gate01b240.png (GitHub asset/VFX),enemy motif,20696
-summoncircle:dark,enemy_summoncircle_dark.webp,5,summoncircle,,nova,pipoya magic-circle/gate/空間ゲート/l減色前/pipo-gate01b.png (GitHub asset/VFX),enemy motif,18868
-summoncircle:poison,enemy_summoncircle_poison.webp,5,summoncircle,,nova,pipoya magic-circle/gate/空間ゲート/s/pipo-gate01c120.png (GitHub asset/VFX),enemy motif,20646
-summoncircle:arcane,enemy_summoncircle_arcane.webp,5,summoncircle,,nova,pipoya magic-circle/bigmagic26/戦闘エフェクトアニメ26/m減色前/pipo-btleffect126.png (GitHub asset/VFX),enemy motif,20010
+summoncircle:fire,enemy_summoncircle_fire.webp,5,summoncircle,,nova,itch.io Pixel Portal Pack (Synapse Forge) Greyscale Portal 加工,enemy motif,20308
+summoncircle:ice,enemy_summoncircle_ice.webp,5,summoncircle,,nova,itch.io Pixel Portal Pack (Synapse Forge) Greyscale Portal 加工,enemy motif,21300
+summoncircle:lightning,enemy_summoncircle_lightning.webp,5,summoncircle,,nova,itch.io Pixel Portal Pack (Synapse Forge) Greyscale Portal 加工,enemy motif,21778
+summoncircle:light,enemy_summoncircle_light.webp,5,summoncircle,,nova,itch.io Pixel Portal Pack (Synapse Forge) Greyscale Portal 加工,enemy motif,21432
+summoncircle:dark,enemy_summoncircle_dark.webp,5,summoncircle,,nova,itch.io Pixel Portal Pack (Synapse Forge) Greyscale Portal 加工,enemy motif,19686
+summoncircle:poison,enemy_summoncircle_poison.webp,5,summoncircle,,nova,itch.io Pixel Portal Pack (Synapse Forge) Greyscale Portal 加工,enemy motif,20584
+summoncircle:arcane,enemy_summoncircle_arcane.webp,5,summoncircle,,nova,itch.io Pixel Portal Pack (Synapse Forge) Greyscale Portal 加工,enemy motif,20554
 heal:fire,enemy_heal_fire.webp,5,heal,,nova,ParticleFX holy-pillar (GitHub asset/VFX/particlefx),enemy motif,18066
 heal:ice,enemy_heal_ice.webp,5,heal,,nova,pipoya barrier-aura/aura/立ち上るオーラ/400/pipo-mapeffect013b.png (GitHub asset/VFX),enemy motif,20082
 heal:lightning,enemy_heal_lightning.webp,5,heal,,nova,pipoya barrier-aura/aura/立ち上るオーラ/400/pipo-mapeffect013c-2.png (GitHub asset/VFX),enemy motif,20816
@@ -573,13 +573,13 @@ barrier:light,enemy_barrier_light.webp,5,barrier,,nova,pipoya barrier-aura/barri
 barrier:dark,enemy_barrier_dark.webp,5,barrier,,nova,ParticleFX aegis-shield (GitHub asset/VFX/particlefx),enemy motif,17352
 barrier:poison,enemy_barrier_poison.webp,5,barrier,,nova,pipoya barrier-aura/barrier18/戦闘エフェクトアニメ18/240/pipo-btleffect111a.png (GitHub asset/VFX),enemy motif,16380
 barrier:arcane,enemy_barrier_arcane.webp,5,barrier,,nova,pipoya barrier-aura/barrier18/戦闘エフェクトアニメ18/240/pipo-btleffect110a.png (GitHub asset/VFX),enemy motif,18040
-vortex:fire,enemy_vortex_fire.webp,5,vortex,,nova,ParticleFX black-hole-vortex (GitHub asset/VFX/particlefx),enemy motif,20222
-vortex:ice,enemy_vortex_ice.webp,5,vortex,,nova,ParticleFX black-hole-vortex (GitHub asset/VFX/particlefx),enemy motif,20892
-vortex:lightning,enemy_vortex_lightning.webp,5,vortex,,nova,ParticleFX black-hole-vortex (GitHub asset/VFX/particlefx),enemy motif,21196
-vortex:light,enemy_vortex_light.webp,5,vortex,,nova,ParticleFX black-hole-vortex (GitHub asset/VFX/particlefx),enemy motif,19858
-vortex:dark,enemy_vortex_dark.webp,5,vortex,,nova,pipoya magic-circle/gate/空間ゲート/s/pipo-gate01c120.png (GitHub asset/VFX),enemy motif,17254
-vortex:poison,enemy_vortex_poison.webp,5,vortex,,nova,ParticleFX black-hole-vortex (GitHub asset/VFX/particlefx),enemy motif,19792
-vortex:arcane,enemy_vortex_arcane.webp,5,vortex,,nova,ParticleFX black-hole-vortex (GitHub asset/VFX/particlefx),enemy motif,20696
+vortex:fire,enemy_vortex_fire.webp,5,vortex,,nova,itch.io Pixel Portal Pack (Synapse Forge) Greyscale Portal 加工,enemy motif,20310
+vortex:ice,enemy_vortex_ice.webp,5,vortex,,nova,itch.io Pixel Portal Pack (Synapse Forge) Greyscale Portal 加工,enemy motif,20902
+vortex:lightning,enemy_vortex_lightning.webp,5,vortex,,nova,itch.io Pixel Portal Pack (Synapse Forge) Greyscale Portal 加工,enemy motif,21228
+vortex:light,enemy_vortex_light.webp,5,vortex,,nova,itch.io Pixel Portal Pack (Synapse Forge) Greyscale Portal 加工,enemy motif,21108
+vortex:dark,enemy_vortex_dark.webp,5,vortex,,nova,itch.io Pixel Portal Pack (Synapse Forge) Greyscale Portal 加工,enemy motif,17618
+vortex:poison,enemy_vortex_poison.webp,5,vortex,,nova,itch.io Pixel Portal Pack (Synapse Forge) Greyscale Portal 加工,enemy motif,19636
+vortex:arcane,enemy_vortex_arcane.webp,5,vortex,,nova,itch.io Pixel Portal Pack (Synapse Forge) Greyscale Portal 加工,enemy motif,20660
 wave:fire,enemy_wave_fire.webp,5,wave,,nova,pipoya particle/disc46/戦闘エフェクトアニメ46/png/pipo-btleffect168_1280.png (GitHub asset/VFX),enemy motif,18826
 wave:ice,enemy_wave_ice.webp,5,wave,,nova,pipoya particle/smoke7/戦闘エフェクトアニメ７/640×480/pipo-btleffect060.png (GitHub asset/VFX),enemy motif,19026
 wave:lightning,enemy_wave_lightning.webp,5,wave,,nova,pipoya particle/smoke7/戦闘エフェクトアニメ７/640×480/pipo-btleffect060.png (GitHub asset/VFX),enemy motif,21566
@@ -740,7 +740,7 @@ boss-wraith-queen,boss-wraith-queen_sig.webp,10,soulwisp,skull,novaBig,pipoya ma
 boss-star-chart-knight,boss-star-chart-knight_sig.webp,10,starfield,katana,novaBig,pipoya nature/star19/戦闘エフェクトアニメ19/240/pipo-btleffect112e.png (GitHub asset/VFX),boss-star-chart-knight,69682
 boss-abyss-priestess,boss-abyss-priestess_sig.webp,10,tentacle,sigil,novaBig,pipoya dark/tentacle23/戦闘エフェクトアニメ23/240/pipo-btleffect118d.png (GitHub asset/VFX),boss-abyss-priestess,78410
 boss-blood-rose-bishop,boss-blood-rose-bishop_sig.webp,10,rose,cross,novaBig,ParticleFX rose-petal-burst (GitHub asset/VFX/particlefx),boss-blood-rose-bishop,70490
-boss-spiral-knight,boss-spiral-knight_sig.webp,10,vortex,katana,novaBig,ParticleFX black-hole-vortex (GitHub asset/VFX/particlefx),boss-spiral-knight,81778
+boss-spiral-knight,boss-spiral-knight_sig.webp,10,vortex,katana,novaBig,itch.io Pixel Portal Pack (Synapse Forge) Greyscale Portal 加工,boss-spiral-knight,80068
 boss-crimson-performer,boss-crimson-performer_sig.webp,10,mask,note,novaBig,pipoya summon-object/mystic-obj/謎オブジェ5セット/m減色前/pipo-nazoobj01b.png (GitHub asset/VFX),boss-crimson-performer,56716
 boss-ice-vampire,boss-ice-vampire_sig.webp,10,bat,snowstorm,novaBig,pipoya dark/horror4/戦闘エフェクトアニメ４/640×480/pipo-btleffect048.png (GitHub asset/VFX),boss-ice-vampire,70232
 boss-white-echo-knight,boss-white-echo-knight_sig.webp,10,ringwave,katana,novaBig,pipoya barrier-aura/barrier18/戦闘エフェクトアニメ18/240/透過背景/pipo-btleffect110d.png (GitHub asset/VFX),boss-white-echo-knight,72418
