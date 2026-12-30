@@ -1,0 +1,55 @@
+name: Import OtoLogic SE materials
+on:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/import-otologic-se.yml'
+      - '.otologic-import/**'
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: import-otologic-se
+  cancel-in-progress: false
+jobs:
+  import:
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 1
+      - name: Download OtoLogic motion and attack MP3s
+        id: import
+        run: python3 .otologic-import/import.py
+      - name: Commit SE materials
+        if: success()
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add asset/audio/se
+          if git diff --cached --quiet; then
+            echo "No SE changes"
+          else
+            git commit -m "Add OtoLogic motion and attack SE to asset/audio/se/otologic"
+            for i in 1 2 3 4 5; do git pull --rebase origin main && git push origin HEAD:main && break || sleep 20; done
+          fi
+      - name: Commit import report on failure
+        if: failure()
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add asset/audio/se/otologic/import-report.json || true
+          if git diff --cached --quiet; then
+            echo "No report"
+          else
+            git commit -m "OtoLogic SE import report (incomplete)"
+            for i in 1 2 3 4 5; do git pull --rebase origin main && git push origin HEAD:main && break || sleep 20; done
+          fi
+      - name: Clean up temporary import workflow
+        if: success()
+        run: |
+          git rm -r --quiet .github/workflows/import-otologic-se.yml .otologic-import
+          git commit -m "Remove temporary OtoLogic SE import workflow"
+          for i in 1 2 3 4 5; do git pull --rebase origin main && git push origin HEAD:main && break || sleep 20; done
