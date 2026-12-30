@@ -1,0 +1,24 @@
+{
+  "source": "ユーフルカ SE（効果音）素材",
+  "source_url": "https://youfulca.com/sfx_assets/",
+  "terms_url": "https://youfulca.com/kiyaku_jp/",
+  "downloaded": "2026-12-30",
+  "note": "ZIP 5件と個別ダウンロード69件を取得し、重複を除いた全ファイルを収録。個別のみの3ファイル（ループOGG）を含む。",
+  "files": 238,
+  "bytes": 71713688,
+  "by_category": {
+    "戦闘エフェクト": 56,
+    "環境音": 10,
+    "ホラー効果音": 41,
+    "人の動作、生活の効果音": 42,
+    "RPGツクールシステム効果音": 89
+  },
+  "by_format": {
+    "m4a": 67,
+    "ogg": 70,
+    "sfl": 34,
+    "wav": 63,
+    "mp3": 3,
+    "txt": 1
+  }
+}
