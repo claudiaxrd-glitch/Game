@@ -26,3 +26,15 @@
 素材ベース・加工内容を記録。カテゴリ別サブフォルダ:
 player-skills / player-transmuter / player-toggle / player-summon-mode /
 hit / system / enemy / boss。
+
+## ParticleFX生成素材（2026-12-30追加）
+builds枠で20モチーフを生成（32→7、25消費。20生成＋改善5回）。スタジオ書き出し
+無料3回分で以下3点を書き出し済み、本シート群の素材ベースに使用:
+- Whirlwind Tornado（旋風）: 旋風系42シート中、旋風モチーフ分
+- Crescent Slash（斬撃の弧）: 斬撃弧・刀・薙刀・風刃モチーフ分
+- Cross Slash（十字斬り）: 十字モチーフ分
+書き出し待ち17件（触手/音符・音波/魔眼/召喚陣/血・薔薇/毒霧/岩柱/水流/風刃/
+障壁/回復オーラ/炎柱/氷片/連鎖雷/聖光/闇の渦/爆発）はParticleFXアカウントの
+Recent/My effectsに保存済み。書き出し枠回復後に取得して差し替え予定。
+ただしitch.io等の新素材で埋まるモチーフはそちらを優先し、残り7 buildsは
+埋まらないモチーフにだけ使う。

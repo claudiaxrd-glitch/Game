@@ -1,16 +1,16 @@
 key,file,frames,motif,secondary,shape,material,note,bytes
-sierra_seian:main,skill_sierra_seian_main.webp,8,cross,starfield,cross,pipoya holy/groundlight8/戦闘エフェクトアニメ８/640×480/pipo-btleffect065.png (GitHub asset/VFX),聖闇十字・双極光条,47058
+sierra_seian:main,skill_sierra_seian_main.webp,8,cross,starfield,cross,ParticleFX生成 Cross Slash (builds枠で生成・書き出し済み),聖闇十字・双極光条,48112
 sierra_seian:act0,skill_sierra_seian_act0.webp,8,heal,starfield,heal,ParticleFX holy-pillar (GitHub asset/VFX/particlefx),治癒と蝕みの祈り,49096
-sierra_seian:act1,skill_sierra_seian_act1.webp,8,cross,starfield,placed,pipoya holy/groundlight8/戦闘エフェクトアニメ８/640×480/pipo-btleffect065.png (GitHub asset/VFX),浄化と堕落の十字,46256
+sierra_seian:act1,skill_sierra_seian_act1.webp,8,cross,starfield,placed,ParticleFX生成 Cross Slash (builds枠で生成・書き出し済み),浄化と堕落の十字,54026
 sierra_seian:act2,skill_sierra_seian_act2.webp,8,magiccircle,starfield,ring,pipoya magic-circle/bigmagic26/戦闘エフェクトアニメ26/s/pipo-btleffect125-compressor.png (GitHub asset/VFX),聖闇の審判円,65118
 sierra_seian:act3,skill_sierra_seian_act3.webp,8,chain,starfield,chain,pipoya lightning/electric53/戦闘エフェクトアニメ53/png/pipo-btleffect205c_1280.png (GitHub asset/VFX),蝕みの連鎖,57018
 sierra_seian:act4,skill_sierra_seian_act4.webp,8,bell,starfield,rain,pipoya holy/light5/戦闘エフェクトアニメ５/640×480/pipo-btleffect054.png (GitHub asset/VFX),大聖堂と深淵の鐘,51344
 sierra_seian:summon,skill_sierra_seian_summon.webp,8,bat,starfield,summon,pipoya dark/horror4/戦闘エフェクトアニメ４/640×480/pipo-btleffect048.png (GitHub asset/VFX),白蝙蝠召喚,57488
-sierra_seian:cap,skill_sierra_seian_cap.webp,8,cross,starfield,crossBig,pipoya holy/holy-cross47/戦闘エフェクトアニメ47/png/pipo-btleffect170_480.png (GitHub asset/VFX),聖闇十字・リヒテルの裁き,56030
-sierra_seian:trans0,skill_sierra_seian_trans0.webp,8,cross,vortex,cross,pipoya holy/groundlight8/戦闘エフェクトアニメ８/640×480/pipo-btleffect069.png (GitHub asset/VFX),聖女の十字,40842
-sierra_seian:trans1,skill_sierra_seian_trans1.webp,8,cross,vortex,cross,pipoya holy/holy-cross47/戦闘エフェクトアニメ47/png/pipo-btleffect174_480.png (GitHub asset/VFX),夜の君主の十字,43190
+sierra_seian:cap,skill_sierra_seian_cap.webp,8,cross,starfield,crossBig,ParticleFX生成 Cross Slash (builds枠で生成・書き出し済み),聖闇十字・リヒテルの裁き,55914
+sierra_seian:trans0,skill_sierra_seian_trans0.webp,8,cross,vortex,cross,ParticleFX生成 Cross Slash (builds枠で生成・書き出し済み),聖女の十字,42170
+sierra_seian:trans1,skill_sierra_seian_trans1.webp,8,cross,vortex,cross,ParticleFX生成 Cross Slash (builds枠で生成・書き出し済み),夜の君主の十字,41894
 sierra_seian:toggle,skill_sierra_seian_toggle.webp,10,barrier,starfield,field,pipoya barrier-aura/barrier17/戦闘エフェクトアニメ17/240/pipo-btleffect109j.png (GitHub asset/VFX),聖闇結界,49184
-sierra_seian:wps,skill_sierra_seian_wps.webp,8,cross,starfield,trig:ailmented,pipoya holy/groundlight8/戦闘エフェクトアニメ８/640×480/pipo-btleffect067.png (GitHub asset/VFX),双極の残光,39710
+sierra_seian:wps,skill_sierra_seian_wps.webp,8,cross,starfield,trig:ailmented,ParticleFX生成 Cross Slash (builds枠で生成・書き出し済み),双極の残光,46102
 sierra_frost:main,skill_sierra_frost_main.webp,8,rose,icecrystal,fan,ParticleFX rose-petal-burst (GitHub asset/VFX/particlefx),氷薔薇の散華,31146
 sierra_frost:act0,skill_sierra_frost_act0.webp,8,rose,icecrystal,field,ParticleFX rose-petal-burst (GitHub asset/VFX/particlefx),氷結薔薇園,42458
 sierra_frost:act1,skill_sierra_frost_act1.webp,8,icecrystal,icecrystal,payoffDetonate,ParticleFX ice-crystal-growth (GitHub asset/VFX/particlefx),凍結爆発,56010
@@ -44,8 +44,8 @@ sierra_eyes:trans0,skill_sierra_eyes_trans0.webp,8,eye,orb,beam,ParticleFX hypno
 sierra_eyes:trans1,skill_sierra_eyes_trans1.webp,8,eye,orb,beam,ParticleFX hypno-gaze (GitHub asset/VFX/particlefx),拡散の魔眼,27002
 sierra_eyes:toggle,skill_sierra_eyes_toggle.webp,10,eye,petals,field,ParticleFX hypno-gaze (GitHub asset/VFX/particlefx),魔眼覚醒,41238
 sierra_eyes:wps,skill_sierra_eyes_wps.webp,8,eye,petals,trig:crit,pipoya dark/eye52/戦闘エフェクトアニメ52/png/pipo-btleffect204_480.png (GitHub asset/VFX),看破の瞳,35000
-jin_fireblade:main,skill_jin_fireblade_main.webp,8,katana,flame,arcWave,ParticleFX sword-slash-arc (GitHub asset/VFX/particlefx),炎刀・暁の斬波,39642
-jin_fireblade:act0,skill_jin_fireblade_act0.webp,8,whirlwind,flame,arc,pipoya slash/slash48/戦闘エフェクトアニメ13/320×240/pipo-btleffect095.png (GitHub asset/VFX),炎刀・旋風斬,57694
+jin_fireblade:main,skill_jin_fireblade_main.webp,8,katana,flame,arcWave,ParticleFX生成 Crescent Slash (builds枠で生成・書き出し済み),炎刀・暁の斬波,39586
+jin_fireblade:act0,skill_jin_fireblade_act0.webp,8,whirlwind,flame,arc,ParticleFX生成 Whirlwind Tornado (builds枠で生成・書き出し済み),炎刀・旋風斬,73066
 jin_fireblade:act1,skill_jin_fireblade_act1.webp,8,flame,flame,dash,ParticleFX soul-fire (GitHub asset/VFX/particlefx),炎刀・踏み込み斬り,31170
 jin_fireblade:act2,skill_jin_fireblade_act2.webp,8,petals,flame,fan,pipoya nature/rose-effect/薔薇エフェクトアニメ/png/480x480/pipo-roseeffect02_480.png (GitHub asset/VFX),炎の散華,25770
 jin_fireblade:act3,skill_jin_fireblade_act3.webp,8,flame,flame,payoffDetonate,pipoya fire/flame14/戦闘エフェクトアニメ14/640×480/pipo-btleffect104i.png (GitHub asset/VFX),理崩しの炎刀・残火,41362
@@ -56,27 +56,27 @@ jin_fireblade:trans1,skill_jin_fireblade_trans1.webp,8,flame,slasharc,arcWave,Pa
 jin_fireblade:toggle,skill_jin_fireblade_toggle.webp,10,flame,flame,field,ParticleFX soul-fire (GitHub asset/VFX/particlefx),退魔の炎衣,43212
 jin_fireblade:wps,skill_jin_fireblade_wps.webp,8,flame,flame,trig:burning,ParticleFX soul-fire (GitHub asset/VFX/particlefx),残火の跳躍,26514
 jin_thunderblade:main,skill_jin_thunderblade_main.webp,8,lightning,lightning,iaido,ParticleFX thunder-god-strike (GitHub asset/VFX/particlefx),雷刀・閃斬,32184
-jin_thunderblade:act0,skill_jin_thunderblade_act0.webp,8,windblade,lightning,flurry,pipoya slash/slash48/戦闘エフェクトアニメ13/640×480/pipo-btleffect084c.png (GitHub asset/VFX),雷刀・疾風斬,46478
+jin_thunderblade:act0,skill_jin_thunderblade_act0.webp,8,windblade,lightning,flurry,ParticleFX生成 Crescent Slash (builds枠で生成・書き出し済み),雷刀・疾風斬,47518
 jin_thunderblade:act1,skill_jin_thunderblade_act1.webp,8,lightning,lightning,placed,ParticleFX thunder-god-strike (GitHub asset/VFX/particlefx),雷刀・落雷斬,47494
-jin_thunderblade:act2,skill_jin_thunderblade_act2.webp,8,whirlwind,lightning,arc,pipoya slash/slash48/戦闘エフェクトアニメ13/640×480/pipo-btleffect089.png (GitHub asset/VFX),雷刀・回転斬,66286
+jin_thunderblade:act2,skill_jin_thunderblade_act2.webp,8,whirlwind,lightning,arc,ParticleFX生成 Whirlwind Tornado (builds枠で生成・書き出し済み),雷刀・回転斬,69722
 jin_thunderblade:act3,skill_jin_thunderblade_act3.webp,8,lightning,lightning,counter,ParticleFX thunder-god-strike (GitHub asset/VFX/particlefx),雷刀・瞬雷返し,50996
 jin_thunderblade:act4,skill_jin_thunderblade_act4.webp,8,lightning,lightning,flurryProj,ParticleFX thunder-god-strike (GitHub asset/VFX/particlefx),雷刀連射・閃槍,37346
 jin_thunderblade:cap,skill_jin_thunderblade_cap.webp,8,lightning,lightning,rainBig,pipoya lightning/sky-laser39/戦闘エフェクトアニメ39/m減色前/pipo-btleffect153.png (GitHub asset/VFX),雷刀奥義・暁天雷轟,62914
-jin_thunderblade:trans0,skill_jin_thunderblade_trans0.webp,8,katana,slasharc,iaido,ParticleFX sword-slash-arc (GitHub asset/VFX/particlefx),神速の閃斬,23288
+jin_thunderblade:trans0,skill_jin_thunderblade_trans0.webp,8,katana,slasharc,iaido,ParticleFX生成 Crescent Slash (builds枠で生成・書き出し済み),神速の閃斬,23998
 jin_thunderblade:trans1,skill_jin_thunderblade_trans1.webp,8,lightning,slasharc,iaido,ParticleFX thunder-god-strike (GitHub asset/VFX/particlefx),重雷の閃斬,32984
 jin_thunderblade:toggle,skill_jin_thunderblade_toggle.webp,10,lightning,lightning,field,ParticleFX thunder-god-strike (GitHub asset/VFX/particlefx),退魔の雷衣,50630
 jin_thunderblade:wps,skill_jin_thunderblade_wps.webp,8,lightning,lightning,trig:paralyzed,ParticleFX thunder-god-strike (GitHub asset/VFX/particlefx),落雷の残響,38314
-jin_odachi:main,skill_jin_odachi_main.webp,8,katana,slasharc,arcHeavy,ParticleFX sword-slash-arc (GitHub asset/VFX/particlefx),大太刀・崩し斬り,41342
-jin_odachi:act0,skill_jin_odachi_act0.webp,8,katana,slasharc,arc,pipoya slash/slash48/戦闘エフェクトアニメ13/640×480/pipo-btleffect087a.png (GitHub asset/VFX),大太刀・大薙ぎ,44336
+jin_odachi:main,skill_jin_odachi_main.webp,8,katana,slasharc,arcHeavy,ParticleFX生成 Crescent Slash (builds枠で生成・書き出し済み),大太刀・崩し斬り,43362
+jin_odachi:act0,skill_jin_odachi_act0.webp,8,katana,slasharc,arc,ParticleFX生成 Crescent Slash (builds枠で生成・書き出し済み),大太刀・大薙ぎ,43554
 jin_odachi:act1,skill_jin_odachi_act1.webp,8,groundcrack,slasharc,line,pipoya nature/ground-crack/地割れエフェクトアニメ/png/1280x960/pipo-mapeffect016_1280.png (GitHub asset/VFX),大太刀・地割り,28624
-jin_odachi:act2,skill_jin_odachi_act2.webp,8,katana,slasharc,dash,ParticleFX sword-slash-arc (GitHub asset/VFX/particlefx),大太刀・突進斬り,26400
+jin_odachi:act2,skill_jin_odachi_act2.webp,8,katana,slasharc,dash,ParticleFX生成 Crescent Slash (builds枠で生成・書き出し済み),大太刀・突進斬り,29646
 jin_odachi:act3,skill_jin_odachi_act3.webp,8,sigil,slasharc,curse,pipoya magic-circle/hex54/戦闘エフェクトアニメ54/png/pipo-btleffect207_480.png (GitHub asset/VFX),理崩しの宣告,58112
 jin_odachi:act4,skill_jin_odachi_act4.webp,8,groundcrack,slasharc,placed,pipoya nature/ground-crack/地割れエフェクトアニメ/png/1280x960/pipo-mapeffect015_1280.png (GitHub asset/VFX),大太刀・落下斬り,47972
-jin_odachi:cap,skill_jin_odachi_cap.webp,8,katana,slasharc,lineBig,ParticleFX sword-slash-arc (GitHub asset/VFX/particlefx),大太刀奥義・理崩し天断,31232
-jin_odachi:trans0,skill_jin_odachi_trans0.webp,8,katana,talisman,arcHeavy,ParticleFX sword-slash-arc (GitHub asset/VFX/particlefx),格上殺しの一刀,34590
-jin_odachi:trans1,skill_jin_odachi_trans1.webp,8,katana,talisman,arcHeavy,ParticleFX sword-slash-arc (GitHub asset/VFX/particlefx),薙ぎ払いの一刀,34726
+jin_odachi:cap,skill_jin_odachi_cap.webp,8,katana,slasharc,lineBig,ParticleFX生成 Crescent Slash (builds枠で生成・書き出し済み),大太刀奥義・理崩し天断,35904
+jin_odachi:trans0,skill_jin_odachi_trans0.webp,8,katana,talisman,arcHeavy,ParticleFX生成 Crescent Slash (builds枠で生成・書き出し済み),格上殺しの一刀,36512
+jin_odachi:trans1,skill_jin_odachi_trans1.webp,8,katana,talisman,arcHeavy,ParticleFX生成 Crescent Slash (builds枠で生成・書き出し済み),薙ぎ払いの一刀,41758
 jin_odachi:toggle,skill_jin_odachi_toggle.webp,10,stance,slasharc,field,pipoya barrier-aura/barrier17/戦闘エフェクトアニメ17/240/pipo-btleffect109i.png (GitHub asset/VFX),暁家の構え・崩し,51034
-jin_odachi:wps,skill_jin_odachi_wps.webp,8,slasharc,slasharc,trig:eliteBoss,pipoya slash/slash48/戦闘エフェクトアニメ13/320×240/pipo-btleffect094.png (GitHub asset/VFX),格上断ち,25250
+jin_odachi:wps,skill_jin_odachi_wps.webp,8,slasharc,slasharc,trig:eliteBoss,ParticleFX生成 Crescent Slash (builds枠で生成・書き出し済み),格上断ち,26912
 jin_shingan:main,skill_jin_shingan_main.webp,8,eye,talisman,arcCounter,ParticleFX hypno-gaze (GitHub asset/VFX/particlefx),心眼・崩し斬り,52584
 jin_shingan:act0,skill_jin_shingan_act0.webp,8,heal,talisman,heal,ParticleFX holy-pillar (GitHub asset/VFX/particlefx),退魔の呼吸・癒し,49480
 jin_shingan:act1,skill_jin_shingan_act1.webp,8,magiccircle,talisman,field,pipoya magic-circle/bigmagic26/戦闘エフェクトアニメ26/m減色前/pipo-btleffect125.png (GitHub asset/VFX),退魔円・暁,56312
@@ -134,7 +134,7 @@ aura_story:trans1,skill_aura_story_trans1.webp,8,note,petals,note,pipoya nature/
 aura_story:toggle,skill_aura_story_toggle.webp,10,book,note,field,pipoya summon-object/mystic-obj/謎オブジェ5セット/m減色前/pipo-nazoobj03c.png (GitHub asset/VFX),物語の衣,42794
 aura_story:wps,skill_aura_story_wps.webp,8,book,note,trig:sleeping,pipoya magic-circle/bigmagic26/戦闘エフェクトアニメ26/m減色前/pipo-btleffect127.png (GitHub asset/VFX),最終章,43814
 shia_fist:main,skill_shia_fist_main.webp,8,fist,shockwave,flurry,pipoya basic/basic1/戦闘エフェクトアニメ1/640×480/pipo-btleffect005_.png (GitHub asset/VFX),黒拳・連打,49986
-shia_fist:act0,skill_shia_fist_act0.webp,8,whirlwind,shockwave,arc,pipoya particle/disc46/戦闘エフェクトアニメ46/png/pipo-btleffect169_1280.png (GitHub asset/VFX),黒拳・旋風脚,56758
+shia_fist:act0,skill_shia_fist_act0.webp,8,whirlwind,shockwave,arc,ParticleFX生成 Whirlwind Tornado (builds枠で生成・書き出し済み),黒拳・旋風脚,63564
 shia_fist:act1,skill_shia_fist_act1.webp,8,fist,shockwave,dash,pipoya particle/hit49/戦闘エフェクトアニメ49/png/pipo-btleffect180_480.png (GitHub asset/VFX),黒拳・踏み込み,49872
 shia_fist:act2,skill_shia_fist_act2.webp,8,groundcrack,shockwave,line,pipoya nature/ground-crack/地割れエフェクトアニメ/png/1280x960/pipo-mapeffect018_1280.png (GitHub asset/VFX),黒拳・地割り,33884
 shia_fist:act3,skill_shia_fist_act3.webp,8,shockwave,shockwave,flurryProj,pipoya basic/basic2/戦闘エフェクトアニメ２/640×480/pipo-btleffect033.png (GitHub asset/VFX),黒拳連射・衝撃波,42394
@@ -224,14 +224,14 @@ kuto_concept:trans1,skill_kuto_concept_trans1.webp,8,concept,chaosmandala,orb,Pa
 kuto_concept:toggle,skill_kuto_concept_toggle.webp,10,concept,flame,field,ParticleFX time-stop (GitHub asset/VFX/particlefx),概念の衣,50136
 kuto_concept:wps,skill_kuto_concept_wps.webp,8,flame,flame,trig:variedAilment,pipoya fire/flame14/戦闘エフェクトアニメ14/640×480/pipo-btleffect102a.png (GitHub asset/VFX),定義種類焼却,23266
 rei_naginata:main,skill_rei_naginata_main.webp,8,moon,slasharc,arcWide,ParticleFX blood-moon-aura (GitHub asset/VFX/particlefx),夕月薙刀・薙ぎ払い,48572
-rei_naginata:act0,skill_rei_naginata_act0.webp,8,whirlwind,slasharc,arc,pipoya slash/slash48/戦闘エフェクトアニメ13/640×480/pipo-btleffect088c.png (GitHub asset/VFX),夕月薙刀・旋風,55698
+rei_naginata:act0,skill_rei_naginata_act0.webp,8,whirlwind,slasharc,arc,ParticleFX生成 Whirlwind Tornado (builds枠で生成・書き出し済み),夕月薙刀・旋風,59460
 rei_naginata:act1,skill_rei_naginata_act1.webp,8,moon,slasharc,dash,ParticleFX blood-moon-aura (GitHub asset/VFX/particlefx),夕月薙刀・踏み込み,33474
 rei_naginata:act2,skill_rei_naginata_act2.webp,8,petals,slasharc,fan,ParticleFX rose-petal-burst (GitHub asset/VFX/particlefx),薙刀の散華,30066
 rei_naginata:act3,skill_rei_naginata_act3.webp,8,moon,slasharc,counter,ParticleFX blood-moon-aura (GitHub asset/VFX/particlefx),夕月薙刀・月輪返し,46742
-rei_naginata:act4,skill_rei_naginata_act4.webp,8,naginata,slasharc,flurryProj,pipoya slash/slash48/戦闘エフェクトアニメ13/640×480/pipo-btleffect085.png (GitHub asset/VFX),薙刀連射・衝撃波,27510
+rei_naginata:act4,skill_rei_naginata_act4.webp,8,naginata,slasharc,flurryProj,ParticleFX生成 Crescent Slash (builds枠で生成・書き出し済み),薙刀連射・衝撃波,28526
 rei_naginata:cap,skill_rei_naginata_cap.webp,8,moon,slasharc,arcBig,ParticleFX blood-moon-aura (GitHub asset/VFX/particlefx),薙刀奥義・夕月天断,55924
-rei_naginata:trans0,skill_rei_naginata_trans0.webp,8,naginata,soulwisp,arcWide,pipoya slash/slash48/戦闘エフェクトアニメ13/640×480/pipo-btleffect089.png (GitHub asset/VFX),疾走の薙刀,38108
-rei_naginata:trans1,skill_rei_naginata_trans1.webp,8,naginata,soulwisp,arcWide,pipoya slash/slash48/戦闘エフェクトアニメ13/640×480/pipo-btleffect088b.png (GitHub asset/VFX),重薙ぎの薙刀,37128
+rei_naginata:trans0,skill_rei_naginata_trans0.webp,8,naginata,soulwisp,arcWide,ParticleFX生成 Crescent Slash (builds枠で生成・書き出し済み),疾走の薙刀,37870
+rei_naginata:trans1,skill_rei_naginata_trans1.webp,8,naginata,soulwisp,arcWide,ParticleFX生成 Crescent Slash (builds枠で生成・書き出し済み),重薙ぎの薙刀,40792
 rei_naginata:toggle,skill_rei_naginata_toggle.webp,10,moon,slasharc,field,ParticleFX blood-moon-aura (GitHub asset/VFX/particlefx),夕月の構え,47190
 rei_naginata:wps,skill_rei_naginata_wps.webp,8,moon,slasharc,trig:bleeding,ParticleFX blood-moon-aura (GitHub asset/VFX/particlefx),月輪の返し,43162
 rei_nether:main,skill_rei_nether_main.webp,8,soulwisp,soulwisp,orb,pipoya magic-circle/gate/空間ゲート/m/pipo-gate01c240.png (GitHub asset/VFX),冥界の魂珠,30228
@@ -280,11 +280,11 @@ valeria_angle:trans1,skill_valeria_angle_trans1.webp,8,anglerift,thorn,angleCut,
 valeria_angle:toggle,skill_valeria_angle_toggle.webp,10,anglerift,anglerift,field,pipoya particle/speedline36/戦闘エフェクトアニメ36/m減色前/pipo-btleffect150a.png (GitHub asset/VFX),角度の衣,43956
 valeria_angle:wps,skill_valeria_angle_wps.webp,8,anglerift,anglerift,trig:angleRended,pipoya particle/speedline36/戦闘エフェクトアニメ36/m減色前/pipo-btleffect150b.png (GitHub asset/VFX),鋭角転移・背後断ち,38364
 valeria_clawtail:main,skill_valeria_clawtail_main.webp,8,tail,slasharc,tailArc,pipoya slash/claw25/戦闘エフェクトアニメ25/m/pipo-btleffect123.png (GitHub asset/VFX),5又尾・薙ぎ払い,48128
-valeria_clawtail:act0,skill_valeria_clawtail_act0.webp,8,whirlwind,slasharc,arc,pipoya slash/slash48/戦闘エフェクトアニメ13/640×480/pipo-btleffect088b.png (GitHub asset/VFX),裂爪・旋風,59412
+valeria_clawtail:act0,skill_valeria_clawtail_act0.webp,8,whirlwind,slasharc,arc,ParticleFX生成 Whirlwind Tornado (builds枠で生成・書き出し済み),裂爪・旋風,62440
 valeria_clawtail:act1,skill_valeria_clawtail_act1.webp,8,tail,slasharc,arcWide,pipoya slash/claw25/戦闘エフェクトアニメ25/m/pipo-btleffect124.png (GitHub asset/VFX),尾の大薙ぎ,49302
 valeria_clawtail:act2,skill_valeria_clawtail_act2.webp,8,claw,slasharc,dash,pipoya slash/claw25/戦闘エフェクトアニメ25/m/pipo-btleffect122.png (GitHub asset/VFX),裂爪・踏み込み,38640
 valeria_clawtail:act3,skill_valeria_clawtail_act3.webp,8,thorn,slasharc,flurryProj,pipoya dark/dark-thorn48/戦闘エフェクトアニメ48/png/pipo-btleffect175_480.png (GitHub asset/VFX),尾の連射・棘,29560
-valeria_clawtail:act4,skill_valeria_clawtail_act4.webp,8,whirlwind,slasharc,nova,pipoya slash/slash48/戦闘エフェクトアニメ13/640×480/pipo-btleffect087a.png (GitHub asset/VFX),裂爪・大旋風,61050
+valeria_clawtail:act4,skill_valeria_clawtail_act4.webp,8,whirlwind,slasharc,nova,ParticleFX生成 Whirlwind Tornado (builds枠で生成・書き出し済み),裂爪・大旋風,61682
 valeria_clawtail:cap,skill_valeria_clawtail_cap.webp,8,claw,slasharc,arcBig,pipoya slash/claw25/戦闘エフェクトアニメ25/m/pipo-btleffect121.png (GitHub asset/VFX),裂爪奥義・全てを引き裂く,64768
 valeria_clawtail:trans0,skill_valeria_clawtail_trans0.webp,8,tail,thorn,tailArc,pipoya slash/claw25/戦闘エフェクトアニメ25/m/pipo-btleffect121.png (GitHub asset/VFX),裂傷の尾,45814
 valeria_clawtail:trans1,skill_valeria_clawtail_trans1.webp,8,tail,thorn,tailArc,pipoya slash/claw25/戦闘エフェクトアニメ25/m/pipo-btleffect122.png (GitHub asset/VFX),薙ぎ払いの尾,45440
@@ -341,7 +341,7 @@ levia_spikes:act1,skill_levia_spikes_act1.webp,8,wing,thorn,dash,ParticleFX ange
 levia_spikes:act2,skill_levia_spikes_act2.webp,8,tail,thorn,arcWide,pipoya slash/claw25/戦闘エフェクトアニメ25/m/pipo-btleffect122.png (GitHub asset/VFX),尾の大薙ぎ,54610
 levia_spikes:act3,skill_levia_spikes_act3.webp,8,thorn,thorn,flurryProj,pipoya dark/dark-thorn48/戦闘エフェクトアニメ48/png/pipo-btleffect176_480.png (GitHub asset/VFX),棘連射,31482
 levia_spikes:act4,skill_levia_spikes_act4.webp,8,thorn,thorn,nova,pipoya dark/dark-thorn48/戦闘エフェクトアニメ48/png/pipo-btleffect175_480.png (GitHub asset/VFX),棘の大散華,51306
-levia_spikes:cap,skill_levia_spikes_cap.webp,8,whirlwind,thorn,novaBig,pipoya slash/slash48/戦闘エフェクトアニメ13/640×480/pipo-btleffect089a.png (GitHub asset/VFX),棘翼奥義・朽翼の嵐,78072
+levia_spikes:cap,skill_levia_spikes_cap.webp,8,whirlwind,thorn,novaBig,ParticleFX生成 Whirlwind Tornado (builds枠で生成・書き出し済み),棘翼奥義・朽翼の嵐,90136
 levia_spikes:trans0,skill_levia_spikes_trans0.webp,8,poisonmist,slasharc,tailArc,pipoya particle/smoke7/戦闘エフェクトアニメ７/640×480/pipo-btleffect059.png (GitHub asset/VFX),麻痺毒の棘,36004
 levia_spikes:trans1,skill_levia_spikes_trans1.webp,8,thorn,slasharc,tailArc,pipoya nature/crystal/クリスタルエフェクトアニメ/240/pipo-mapeffect012j.png (GitHub asset/VFX),裂傷の棘,40262
 levia_spikes:toggle,skill_levia_spikes_toggle.webp,10,wing,thorn,field,ParticleFX angelic-wings (GitHub asset/VFX/particlefx),翼の構え,47068
@@ -428,7 +428,7 @@ naia_mimic:summonmode-volley,skill_naia_mimic_summonmode-volley.webp,8,projstrea
 naia_mimic:summonmode-nova,skill_naia_mimic_summonmode-nova.webp,8,ringwave,petals,nova,pipoya barrier-aura/barrier18/戦闘エフェクトアニメ18/240/透過背景/pipo-btleffect110e.png (GitHub asset/VFX),分身の演技,33014
 naia_mimic:summonmode-splitSummon,skill_naia_mimic_summonmode-splitSummon.webp,8,mask,petals,summon,pipoya nature/moon/流れ星3種と月セット/png/pipo-mapeffect019_480.png (GitHub asset/VFX),分身の増殖,27496
 hit:physical,hit_physical.webp,5,fist,,wps,pipoya basic/basic1/戦闘エフェクトアニメ1/640×480/pipo-btleffect001.png (GitHub asset/VFX),physical hit,15484
-hit:slash,hit_slash.webp,5,slasharc,,wps,ParticleFX sword-slash-arc (GitHub asset/VFX/particlefx),slash hit,18146
+hit:slash,hit_slash.webp,5,slasharc,,wps,ParticleFX生成 Crescent Slash (builds枠で生成・書き出し済み),slash hit,17966
 hit:blunt,hit_blunt.webp,5,shockwave,,wps,pipoya basic/basic2/戦闘エフェクトアニメ２/640×480/pipo-btleffect023.png (GitHub asset/VFX),blunt hit,22380
 hit:pierce,hit_pierce.webp,5,thorn,,wps,pipoya nature/crystal/クリスタルエフェクトアニメ/240/pipo-mapeffect012b.png (GitHub asset/VFX),pierce hit,17644
 hit:shot,hit_shot.webp,5,target,,wps,pipoya slash/knife-arrow51/戦闘エフェクトアニメ51/png/pipo-btleffect196_480.png (GitHub asset/VFX),shot hit,20554
@@ -436,7 +436,7 @@ hit:magic,hit_magic.webp,5,orb,,wps,pipoya particle/orb24/戦闘エフェクト�
 hit:fire,hit_fire.webp,5,flame,,wps,ParticleFX soul-fire (GitHub asset/VFX/particlefx),fire hit,15302
 hit:lightning,hit_lightning.webp,5,lightning,,wps,ParticleFX thunder-god-strike (GitHub asset/VFX/particlefx),lightning hit,19910
 hit:ice,hit_ice.webp,5,icecrystal,,wps,ParticleFX ice-crystal-growth (GitHub asset/VFX/particlefx),ice hit,19696
-hit:light,hit_light.webp,5,cross,,wps,pipoya holy/groundlight8/戦闘エフェクトアニメ８/640×480/pipo-btleffect068.png (GitHub asset/VFX),light hit,17604
+hit:light,hit_light.webp,5,cross,,wps,ParticleFX生成 Cross Slash (builds枠で生成・書き出し済み),light hit,17792
 hit:dark,hit_dark.webp,5,vortex,,wps,ParticleFX black-hole-vortex (GitHub asset/VFX/particlefx),dark hit,19976
 hit:hell,hit_hell.webp,5,horn,,wps,pipoya fire/flame14/戦闘エフェクトアニメ14/640×480/pipo-btleffect104e.png (GitHub asset/VFX),hell hit,17102
 hit:sound,hit_sound.webp,5,note,,wps,pipoya particle/disc46/戦闘エフェクトアニメ46/png/pipo-btleffect167_1280.png (GitHub asset/VFX),sound hit,17282
@@ -461,20 +461,20 @@ sys:roll,sys_roll.webp,8,windblade,,dash,pipoya particle/speedline36/戦闘エ�
 sys:treasure,sys_treasure.webp,8,chest,,nova,pipoya celebration/treasure-open/宝箱オープンエフェクトアニメ/png/480x480/pipofm-topen02_480.png (GitHub asset/VFX),treasure,42146
 sys:celestial,sys_celestial.webp,8,starfield,,nova,pipoya nature/star19/戦闘エフェクトアニメ19/240/pipo-btleffect112d.png (GitHub asset/VFX),celestial,50300
 sys:summon,sys_summon.webp,8,summoncircle,,summon,pipoya magic-circle/bigmagic26/戦闘エフェクトアニメ26/m減色前/pipo-btleffect129.png (GitHub asset/VFX),summon,67728
-whirlwind:fire,enemy_whirlwind_fire.webp,5,whirlwind,,nova,pipoya slash/slash48/戦闘エフェクトアニメ13/640×480/pipo-btleffect085b.png (GitHub asset/VFX),enemy motif,19032
-whirlwind:ice,enemy_whirlwind_ice.webp,5,whirlwind,,nova,pipoya slash/slash48/戦闘エフェクトアニメ13/640×480/pipo-btleffect089b.png (GitHub asset/VFX),enemy motif,18866
-whirlwind:lightning,enemy_whirlwind_lightning.webp,5,whirlwind,,nova,pipoya slash/slash48/戦闘エフェクトアニメ13/640×480/pipo-btleffect088a.png (GitHub asset/VFX),enemy motif,19348
-whirlwind:light,enemy_whirlwind_light.webp,5,whirlwind,,nova,pipoya slash/slash48/戦闘エフェクトアニメ13/320×240/pipo-btleffect092a.png (GitHub asset/VFX),enemy motif,19400
-whirlwind:dark,enemy_whirlwind_dark.webp,5,whirlwind,,nova,pipoya slash/slash48/戦闘エフェクトアニメ13/640×480/pipo-btleffect086a.png (GitHub asset/VFX),enemy motif,18276
-whirlwind:poison,enemy_whirlwind_poison.webp,5,whirlwind,,nova,pipoya slash/slash48/戦闘エフェクトアニメ13/320×240/pipo-btleffect091.png (GitHub asset/VFX),enemy motif,19144
-whirlwind:arcane,enemy_whirlwind_arcane.webp,5,whirlwind,,nova,pipoya slash/slash48/戦闘エフェクトアニメ13/640×480/pipo-btleffect086b.png (GitHub asset/VFX),enemy motif,18844
-slasharc:fire,enemy_slasharc_fire.webp,5,slasharc,,nova,ParticleFX sword-slash-arc (GitHub asset/VFX/particlefx),enemy motif,16926
-slasharc:ice,enemy_slasharc_ice.webp,5,slasharc,,nova,ParticleFX sword-slash-arc (GitHub asset/VFX/particlefx),enemy motif,17356
-slasharc:lightning,enemy_slasharc_lightning.webp,5,slasharc,,nova,pipoya slash/slash48/戦闘エフェクトアニメ13/640×480/pipo-btleffect089a.png (GitHub asset/VFX),enemy motif,19262
-slasharc:light,enemy_slasharc_light.webp,5,slasharc,,nova,ParticleFX sword-slash-arc (GitHub asset/VFX/particlefx),enemy motif,17802
-slasharc:dark,enemy_slasharc_dark.webp,5,slasharc,,nova,ParticleFX sword-slash-arc (GitHub asset/VFX/particlefx),enemy motif,15906
-slasharc:poison,enemy_slasharc_poison.webp,5,slasharc,,nova,ParticleFX sword-slash-arc (GitHub asset/VFX/particlefx),enemy motif,17200
-slasharc:arcane,enemy_slasharc_arcane.webp,5,slasharc,,nova,ParticleFX sword-slash-arc (GitHub asset/VFX/particlefx),enemy motif,17852
+whirlwind:fire,enemy_whirlwind_fire.webp,5,whirlwind,,nova,ParticleFX生成 Whirlwind Tornado (builds枠で生成・書き出し済み),enemy motif,19478
+whirlwind:ice,enemy_whirlwind_ice.webp,5,whirlwind,,nova,ParticleFX生成 Whirlwind Tornado (builds枠で生成・書き出し済み),enemy motif,19230
+whirlwind:lightning,enemy_whirlwind_lightning.webp,5,whirlwind,,nova,ParticleFX生成 Whirlwind Tornado (builds枠で生成・書き出し済み),enemy motif,19704
+whirlwind:light,enemy_whirlwind_light.webp,5,whirlwind,,nova,ParticleFX生成 Whirlwind Tornado (builds枠で生成・書き出し済み),enemy motif,19656
+whirlwind:dark,enemy_whirlwind_dark.webp,5,whirlwind,,nova,ParticleFX生成 Whirlwind Tornado (builds枠で生成・書き出し済み),enemy motif,18586
+whirlwind:poison,enemy_whirlwind_poison.webp,5,whirlwind,,nova,ParticleFX生成 Whirlwind Tornado (builds枠で生成・書き出し済み),enemy motif,19742
+whirlwind:arcane,enemy_whirlwind_arcane.webp,5,whirlwind,,nova,ParticleFX生成 Whirlwind Tornado (builds枠で生成・書き出し済み),enemy motif,19304
+slasharc:fire,enemy_slasharc_fire.webp,5,slasharc,,nova,ParticleFX生成 Crescent Slash (builds枠で生成・書き出し済み),enemy motif,16924
+slasharc:ice,enemy_slasharc_ice.webp,5,slasharc,,nova,ParticleFX生成 Crescent Slash (builds枠で生成・書き出し済み),enemy motif,17948
+slasharc:lightning,enemy_slasharc_lightning.webp,5,slasharc,,nova,ParticleFX生成 Crescent Slash (builds枠で生成・書き出し済み),enemy motif,18904
+slasharc:light,enemy_slasharc_light.webp,5,slasharc,,nova,ParticleFX生成 Crescent Slash (builds枠で生成・書き出し済み),enemy motif,18074
+slasharc:dark,enemy_slasharc_dark.webp,5,slasharc,,nova,ParticleFX生成 Crescent Slash (builds枠で生成・書き出し済み),enemy motif,15722
+slasharc:poison,enemy_slasharc_poison.webp,5,slasharc,,nova,ParticleFX生成 Crescent Slash (builds枠で生成・書き出し済み),enemy motif,17350
+slasharc:arcane,enemy_slasharc_arcane.webp,5,slasharc,,nova,ParticleFX生成 Crescent Slash (builds枠で生成・書き出し済み),enemy motif,17218
 claw:fire,enemy_claw_fire.webp,5,claw,,nova,pipoya slash/claw25/戦闘エフェクトアニメ25/m/pipo-btleffect123.png (GitHub asset/VFX),enemy motif,18956
 claw:ice,enemy_claw_ice.webp,5,claw,,nova,pipoya slash/claw25/戦闘エフェクトアニメ25/m/pipo-btleffect122.png (GitHub asset/VFX),enemy motif,19202
 claw:lightning,enemy_claw_lightning.webp,5,claw,,nova,pipoya slash/claw25/戦闘エフェクトアニメ25/m/pipo-btleffect123.png (GitHub asset/VFX),enemy motif,19768
